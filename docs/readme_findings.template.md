@@ -1,0 +1,6 @@
+- **Playing style is stable.** {{kept_share}} of players kept the same role from {{earlier_season}} to {{main_season}}, against {{chance_kept}} by chance.
+- **Roles are a sliding scale, not separate types.** Role groups overlap a lot (silhouette {{silhouette_range}}, where 1 is perfect separation).
+- **The closest match is usually abroad.** For {{other_league}} of players in {{main_season}}, the most similar player is in another league.
+- **Shot projections beat simple averages, but only slightly.** Log loss is {{model_gain}} better than a season average for shots in {{main_season}}. The average miss is a tie.
+- **The shot chances are realistic.** When the model says about 70% for at least one shot, it happens {{happened_70}} of the time.
+- **{{last_season}} really does have more shots.** Matches average {{last_shots}} shots, against {{main_shots}} in {{main_season}}, and the official counts agree.

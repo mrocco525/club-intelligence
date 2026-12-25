@@ -1,0 +1,39 @@
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets
+.env
+.env.*
+.Renviron
+.streamlit/secrets.toml
+
+# Local tooling and notes
+.claude/
+CLAUDE.md
+evals/
+docs/project_inventory.md
+
+# Logs and part-written files
+*.log
+*.part
+*.bak
+export_log.txt
+.Rhistory
+.RData
+Rplots.pdf
+
+# Local API responses
+responses/
+
+# Local exports
+output/
+
+# Raw API responses for the player tables (rebuilt by R/fetch_players.R)
+data/raw/
