@@ -1,0 +1,823 @@
+match_id,date,opponent,venue,side,team_id,shot_id,period,minute,minute_added,x,y,xg,xgot,outcome,is_goal,situation,shot_type,is_inside_box,is_on_target,player,goal_crossed_y,own_goal
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_1HYwOb,FirstHalf,4,,79.78,38.96,0.02,0.16,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Jean-Philippe Krasso,37.05,False
+m_11A4fF,2025-08-17,Angers,away,against,t_0ZkdUF,s_0MWBTn,FirstHalf,7,,97.96,26.4,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Estéban Lepaul,51.99,False
+m_11A4fF,2025-08-17,Angers,away,against,t_0ZkdUF,s_1zIU0f,FirstHalf,7,,100.64,40.22,0.14,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Sidiki Cherif,35.91,False
+m_11A4fF,2025-08-17,Angers,away,against,t_0ZkdUF,s_0VuPyr,FirstHalf,9,,90.8,33.77,0.38,0.37,Goal,True,RegularPlay,RightFoot,True,True,Estéban Lepaul,34.53,False
+m_11A4fF,2025-08-17,Angers,away,against,t_0ZkdUF,s_2uowUL,FirstHalf,12,,78.88,22.25,0.04,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Lilian Rao-Lisoa,33.77,False
+m_11A4fF,2025-08-17,Angers,away,against,t_0ZkdUF,s_2p8qet,FirstHalf,14,,92,48.91,0.03,0.03,AttemptSaved,False,RegularPlay,RightFoot,True,True,Sidiki Cherif,34.76,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_0DvmAK,FirstHalf,22,,91.7,18.25,0.02,0.66,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Ilan Kebbal,36.67,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_43A1km,FirstHalf,23,,76.29,32.93,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Moses Simon,47.5,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_4YfYoq,FirstHalf,30,,84.62,27.45,0.03,0,Miss,False,SetPiece,LeftFoot,False,False,Lohann Doucet,42.87,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_0oXE4q,FirstHalf,34,,87.1,32.86,0.05,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Moses Simon,34.69,False
+m_11A4fF,2025-08-17,Angers,away,against,t_0ZkdUF,s_1OON2o,FirstHalf,38,,84.62,21.41,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Louis Mouton,49.05,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_1b3wYP,FirstHalf,45,3,94.96,30.27,0.19,0.3,AttemptSaved,False,RegularPlay,Header,True,True,Jean-Philippe Krasso,33.62,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_3PX5e1,FirstHalf,45,4,92,15.38,0.02,0.02,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Ilan Kebbal,34.92,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_2ubEMC,SecondHalf,47,,80.12,18.95,0.01,0,Miss,False,RegularPlay,LeftFoot,False,False,Ilan Kebbal,42.87,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_0fRW61,SecondHalf,56,,99.88,25.53,0.16,0.42,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jean-Philippe Krasso,31.03,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_1U0DEH,SecondHalf,68,,76.07,41.71,0.02,0.03,AttemptSaved,False,RegularPlay,RightFoot,False,True,Maxime Lopez,35.6,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_34sOc9,SecondHalf,69,,90.4,27.11,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Vincent Marchetti,34.99,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_2YGoRZ,SecondHalf,70,,83.16,24.84,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ilan Kebbal,32.93,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_3OiDxt,SecondHalf,76,,81.13,39.55,0.03,0.13,AttemptSaved,False,RegularPlay,RightFoot,False,True,Mathieu Cafaro,31.56,False
+m_11A4fF,2025-08-17,Angers,away,against,t_0ZkdUF,s_060Z1q,SecondHalf,78,,86.03,32.86,0.08,0,Miss,False,RegularPlay,RightFoot,False,False,Jim Allevinah,25.65,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_2KRjHO,SecondHalf,80,,79.44,33.7,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Mathieu Cafaro,32.78,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_3F43rz,SecondHalf,82,,81.02,19.59,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Vincent Marchetti,29.38,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_1mdvzd,SecondHalf,89,,81.81,36.29,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Maxime Lopez,33.62,False
+m_11A4fF,2025-08-17,Angers,away,for,t_0LMnwp,s_1LmNZM,SecondHalf,90,0,87,34.23,0.17,0,Miss,False,FreeKick,RightFoot,False,False,Mathieu Cafaro,38.45,False
+m_11A4fF,2025-08-17,Angers,away,against,t_0ZkdUF,s_3SkNRr,SecondHalf,90,7,91.6,31.41,0.18,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jim Allevinah,33.62,False
+m_2ciZ1L,2025-08-23,Marseille,away,for,t_0LMnwp,s_2uFNnj,FirstHalf,5,,94.19,29.88,0.07,0,Post,False,RegularPlay,Header,True,False,Willem Geubbels,30.26,False
+m_2ciZ1L,2025-08-23,Marseille,away,against,t_2s2eyG,s_4PuRB5,FirstHalf,13,,97.96,29.72,0.68,0,Post,False,RegularPlay,RightFoot,True,False,Pierre-Emerick Aubameyang,37.73,False
+m_2ciZ1L,2025-08-23,Marseille,away,against,t_2s2eyG,s_2w0ZaG,FirstHalf,18,,94,34,0.79,0.8,Goal,True,Penalty,RightFoot,True,True,Mason Greenwood,31.25,False
+m_2ciZ1L,2025-08-23,Marseille,away,for,t_0LMnwp,s_3HgPB4,FirstHalf,19,,94.19,39.38,0.16,0,Miss,False,RegularPlay,RightFoot,True,False,Vincent Marchetti,28.54,False
+m_2ciZ1L,2025-08-23,Marseille,away,against,t_2s2eyG,s_3LuAPv,FirstHalf,24,,98.63,31.87,0.14,0.79,Goal,True,FromCorner,LeftFoot,True,True,Pierre-Emerick Aubameyang,36.14,False
+m_2ciZ1L,2025-08-23,Marseille,away,for,t_0LMnwp,s_26t03j,FirstHalf,28,,92.3,18.95,0.03,0.75,Goal,True,RegularPlay,LeftFoot,True,True,Ilan Kebbal,36.97,False
+m_2ciZ1L,2025-08-23,Marseille,away,for,t_0LMnwp,s_25ZIH6,FirstHalf,37,,90.8,51.15,0.02,0.14,AttemptSaved,False,RegularPlay,RightFoot,True,True,Moses Simon,31.41,False
+m_2ciZ1L,2025-08-23,Marseille,away,for,t_0LMnwp,s_3OzkdN,FirstHalf,37,,77.3,42.18,0.01,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Vincent Marchetti,31.48,False
+m_2ciZ1L,2025-08-23,Marseille,away,against,t_2s2eyG,s_1JPSlt,FirstHalf,45,0,102.44,28.12,0.12,0.26,AttemptSaved,False,RegularPlay,RightFoot,True,True,Amine Gouiri,31.56,False
+m_2ciZ1L,2025-08-23,Marseille,away,against,t_2s2eyG,s_0hUlm1,FirstHalf,45,2,76.52,32.7,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Ulisses Garcia,29.13,False
+m_2ciZ1L,2025-08-23,Marseille,away,for,t_0LMnwp,s_2r3OnB,SecondHalf,55,,98.92,34.99,0.32,0,Miss,False,RegularPlay,Header,True,False,Moses Simon,36.21,False
+m_2ciZ1L,2025-08-23,Marseille,away,for,t_0LMnwp,s_23E4Dk,SecondHalf,58,,95.35,27.11,0.4,0.4,Goal,True,RegularPlay,RightFoot,True,True,Moses Simon,35.68,False
+m_2ciZ1L,2025-08-23,Marseille,away,against,t_2s2eyG,s_0JBXcz,SecondHalf,61,,96.41,35.6,0.07,0.08,AttemptSaved,False,FromCorner,Header,True,True,Leonardo Balerdi,33.01,False
+m_2ciZ1L,2025-08-23,Marseille,away,for,t_0LMnwp,s_1nL84d,SecondHalf,65,,71.67,22.25,0.06,0,Miss,False,RegularPlay,LeftFoot,False,False,Ilan Kebbal,34.69,False
+m_2ciZ1L,2025-08-23,Marseille,away,against,t_2s2eyG,s_2x4bje,SecondHalf,71,,96.51,42.81,0.01,0,Miss,False,FromCorner,Header,True,False,Pierre-Emile Højbjerg,0.46,False
+m_2ciZ1L,2025-08-23,Marseille,away,against,t_2s2eyG,s_4DOZuf,SecondHalf,73,,89.6,37.72,0.15,0.36,Goal,True,RegularPlay,RightFoot,True,True,Pierre-Emerick Aubameyang,31.87,False
+m_2ciZ1L,2025-08-23,Marseille,away,against,t_2s2eyG,s_0CHfd7,SecondHalf,81,,76.63,32.4,0.02,0.12,Goal,True,RegularPlay,RightFoot,False,True,Pierre-Emile Højbjerg,36.75,False
+m_2ciZ1L,2025-08-23,Marseille,away,against,t_2s2eyG,s_49jiJZ,SecondHalf,85,,94,34,0.79,0,Miss,False,Penalty,RightFoot,True,False,Mason Greenwood,39.21,False
+m_2ciZ1L,2025-08-23,Marseille,away,against,t_2s2eyG,s_2iRX7l,SecondHalf,90,6,98.25,18.18,0.02,0.06,Goal,True,RegularPlay,RightFoot,True,True,Robinio Vaz,31.79,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_3RfTuB,FirstHalf,3,,85.28,43.72,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ilan Kebbal,32.7,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_0mZvQe,FirstHalf,4,,95.64,31.41,0.04,0,AttemptSaved,False,FromCorner,Header,True,False,Samir Chergui,32.7,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_1gO5Wx,FirstHalf,10,,101.4,36.59,0.55,0,Miss,False,FromCorner,RightFoot,True,False,Jean-Philippe Gbamin,40.47,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_0CMpR8,FirstHalf,10,,96.51,29.8,0.06,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Idrissa Gueye,33.01,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_0zvO98,FirstHalf,12,,101.87,26.4,0.07,0,Miss,False,FromCorner,RightFoot,True,False,Benjamin Stambouli,28.12,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_1F1clx,FirstHalf,16,,80.46,37.05,0.05,0.01,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Vincent Marchetti,34,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_1kTo7O,FirstHalf,16,,91.4,30.65,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Adama Camara,33.54,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_2xl3rw,FirstHalf,22,,95.25,30.22,0.11,0.52,Goal,True,FromCorner,LeftFoot,True,True,Sadibou Sané,31.87,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_1E2UDw,FirstHalf,25,,83.95,38.79,0.06,0,Miss,False,RegularPlay,LeftFoot,False,False,Vincent Marchetti,32.25,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_02r5O2,FirstHalf,25,,90.5,30.29,0.13,0,Miss,False,RegularPlay,LeftFoot,True,False,Giorgi Tsitaishvili,36.75,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_1X4KUb,FirstHalf,28,,99.59,22.88,0.07,0.21,AttemptSaved,False,FromCorner,RightFoot,True,True,Mamadou Mbow,30.8,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_0U43K2,FirstHalf,28,,97.47,29.72,0.05,0,Miss,False,FromCorner,Header,True,False,Otávio,48.13,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_4POW1g,FirstHalf,28,,77.53,33.16,0.01,0,Miss,False,FromCorner,LeftFoot,False,False,Vincent Marchetti,49.75,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_2sOz7C,FirstHalf,29,,77.87,23.02,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Giorgi Abuashvili,28.12,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_2WDZqX,FirstHalf,33,,92.6,21.13,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Giorgi Tsitaishvili,35.07,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_3zTula,FirstHalf,34,,91.4,20.71,0.02,0,Post,False,RegularPlay,RightFoot,True,False,Willem Geubbels,37.73,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_3D22qj,FirstHalf,37,,89.9,21.83,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Idrissa Gueye,31.25,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_1Nimfs,FirstHalf,39,,94.77,30.34,0.07,0,Miss,False,FromCorner,RightFoot,True,False,Mamadou Mbow,49.96,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_2rbJNA,FirstHalf,45,3,94,34,0.79,0.8,Goal,True,Penalty,LeftFoot,True,True,Ilan Kebbal,31.1,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_22CBaV,SecondHalf,46,,92.7,45.75,0.02,0,Miss,False,RegularPlay,RightFoot,True,False,Moses Simon,29.21,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_00TDMy,SecondHalf,50,,100.16,29.63,0.14,0,Miss,False,FromCorner,LeftFoot,True,False,Thibault De Smet,0.52,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_20pgR4,SecondHalf,51,,90.8,19.3,0.03,0,Miss,False,FromCorner,RightFoot,True,False,Moses Simon,41.77,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_1eeD19,SecondHalf,52,,101.11,30.26,0.47,0.91,Goal,True,RegularPlay,RightFoot,True,True,Ilan Kebbal,31.1,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_4LcFbr,SecondHalf,54,,96.12,31.1,0.46,0.99,Goal,True,RegularPlay,RightFoot,True,True,Boubacar Traoré,35.22,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_1R9tlp,SecondHalf,56,,77.53,34.23,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Giorgi Abuashvili,41.6,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_20dpFr,SecondHalf,57,,92.5,26.52,0.19,0.17,AttemptSaved,False,RegularPlay,RightFoot,True,True,Samir Chergui,35.14,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_16VCO3,SecondHalf,58,,91.3,49.89,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Maxime Lopez,33.08,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_45CjG5,SecondHalf,59,,89.2,29.38,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Adama Camara,33.92,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_28EvLH,SecondHalf,61,,94.29,30.72,0.05,0,Miss,False,RegularPlay,Header,True,False,Giorgi Tsitaishvili,32.63,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_21U0RU,SecondHalf,66,,95.93,36.59,0.19,0,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,False,Morgan Bokele,34.61,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_2NFUpJ,SecondHalf,67,,93,40.89,0.22,0.77,Goal,True,FastBreak,LeftFoot,True,True,Moses Simon,31.03,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_4NEe5X,SecondHalf,84,,99.02,24.28,0.34,0.28,AttemptSaved,False,FastBreak,LeftFoot,True,True,Jean-Philippe Krasso,32.47,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_1k94xr,SecondHalf,90,3,90.3,47.99,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Mathieu Cafaro,26.23,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_0OpExz,SecondHalf,90,4,75.95,38.12,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Jessy Deminguet,33.7,False
+m_1S5XLV,2025-08-31,Metz,home,against,t_0YXPxP,s_3NRkpx,SecondHalf,90,4,83.84,33.16,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Gauthier Hein,32.55,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_3FAgDo,SecondHalf,90,5,88.29,22.11,0.05,0,Miss,False,FastBreak,RightFoot,False,False,Nouha Dicko,36.21,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_0OBqAL,SecondHalf,90,6,95.64,22.6,0.11,0.32,AttemptSaved,False,FastBreak,RightFoot,True,True,Maxime Lopez,35.3,False
+m_1S5XLV,2025-08-31,Metz,home,for,t_0LMnwp,s_1sSymD,SecondHalf,90,6,93.2,26.4,0.2,0.46,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ilan Kebbal,35.45,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_4KaHqK,FirstHalf,1,,86.57,41.37,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Mama Baldé,34.46,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_2ogbli,FirstHalf,9,,77.75,37.43,0.01,0,Miss,False,IndividualPlay,RightFoot,False,False,Hamidou Makalou,28.79,False
+m_08GWr2,2025-09-14,Brest,away,for,t_0LMnwp,s_1BvAW0,FirstHalf,11,,80.12,22.6,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Vincent Marchetti,33.62,False
+m_08GWr2,2025-09-14,Brest,away,for,t_0LMnwp,s_1oPBiT,FirstHalf,14,,93.8,37.05,0.37,0.85,Goal,True,RegularPlay,RightFoot,True,True,Willem Geubbels,31.41,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_1sTDKR,FirstHalf,23,,97.76,35.75,0.21,0.39,AttemptSaved,False,SetPiece,Header,True,True,Brendan Chardonnet,35.83,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_3oOwJf,FirstHalf,23,,103.67,39.71,0.06,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Mama Baldé,36.06,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_28oqA5,FirstHalf,25,,102.06,19.09,0.04,0.07,AttemptSaved,False,RegularPlay,RightFoot,True,True,Brendan Chardonnet,33.39,False
+m_08GWr2,2025-09-14,Brest,away,for,t_0LMnwp,s_1enlTr,FirstHalf,29,,101.97,29.3,0.41,0,Miss,False,RegularPlay,RightFoot,True,False,Ilan Kebbal,42.29,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_3r9GQE,FirstHalf,32,,92.7,37.28,0.18,0.32,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Romain Del Castillo,33.31,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_1yp2xU,FirstHalf,32,,98.34,29.46,0.41,0,Miss,False,RegularPlay,LeftFoot,True,False,Ludovic Ajorque,29.13,False
+m_08GWr2,2025-09-14,Brest,away,for,t_0LMnwp,s_46XUfJ,FirstHalf,34,,96.8,36.52,0.22,0.18,AttemptSaved,False,RegularPlay,RightFoot,True,True,Vincent Marchetti,35.37,False
+m_08GWr2,2025-09-14,Brest,away,for,t_0LMnwp,s_2T4ohI,FirstHalf,34,,102.63,34.76,0.57,0.8,Goal,True,RegularPlay,RightFoot,True,True,Vincent Marchetti,32.86,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_2ex3Bp,FirstHalf,37,,89.7,34.38,0.01,0.15,AttemptSaved,False,FromCorner,Header,True,True,Brendan Chardonnet,37.36,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_2EOOAA,FirstHalf,40,,68.75,18.25,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Joris Chotard,36.36,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_2N9nKI,FirstHalf,40,,82.03,19.3,0.01,0,Miss,False,RegularPlay,LeftFoot,False,False,Romain Del Castillo,41.31,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_3PDIui,FirstHalf,43,,96.03,27.78,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Kenny Lala,35.45,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_1VHiEU,FirstHalf,43,,99.88,29.72,0.1,0.07,AttemptSaved,False,FromCorner,Header,True,True,Brendan Chardonnet,34.69,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_0uAgui,FirstHalf,43,,101.4,36.14,0.3,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Mama Baldé,35.45,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_07zfzI,FirstHalf,43,,100.26,38.45,0.15,0,AttemptSaved,False,FromCorner,RightFoot,True,True,Mama Baldé,35.75,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_47ein5,FirstHalf,44,,82.71,29.72,0.02,0,Miss,False,SetPiece,RightFoot,False,False,Hamidou Makalou,41.48,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_2ryWU0,SecondHalf,47,,95.74,35.6,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Pathé Mboup,25.82,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_1zFvEN,SecondHalf,52,,94,34,0.79,0.77,Goal,True,Penalty,LeftFoot,True,True,Romain Del Castillo,36.59,False
+m_08GWr2,2025-09-14,Brest,away,for,t_0LMnwp,s_274xYf,SecondHalf,68,,99.21,25.53,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Ilan Kebbal,32.93,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_14CeQX,SecondHalf,77,,89.6,37.78,0.01,0,AttemptSaved,False,SetPiece,Header,True,False,Junior Dina Ebimbe,34.31,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_1tMIuF,SecondHalf,81,,84.62,29.21,0.02,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Joris Chotard,34.53,False
+m_08GWr2,2025-09-14,Brest,away,for,t_0LMnwp,s_4cKe5j,SecondHalf,82,,87.21,48.55,0.04,0.07,AttemptSaved,False,RegularPlay,RightFoot,False,True,Maxime Lopez,34.46,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_0EipRP,SecondHalf,86,,80.23,43.23,0.05,0,Miss,False,FreeKick,LeftFoot,False,False,Romain Del Castillo,38.45,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_20z4cu,SecondHalf,90,4,88.29,29.55,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Kenny Lala,33.7,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_14UsSA,SecondHalf,90,5,81.47,33.47,0.03,0.03,AttemptSaved,False,FromCorner,RightFoot,False,True,Joris Chotard,33.01,False
+m_08GWr2,2025-09-14,Brest,away,against,t_0EMLtg,s_2rutMG,SecondHalf,90,5,95.35,37.51,0.05,0,Miss,False,FromCorner,RightFoot,True,False,Michel Diaz,25.94,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_3c3yDu,FirstHalf,2,,85.71,51.57,0.02,0.22,AttemptSaved,False,RegularPlay,RightFoot,False,True,Moses Simon,31.56,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_42ckb2,FirstHalf,2,,83.84,31.79,0.04,0.07,AttemptSaved,False,RegularPlay,RightFoot,False,True,Pierre Lees-Melou,32.25,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_3N3wPl,FirstHalf,19,,91.4,40.55,0.1,0,Miss,False,RegularPlay,LeftFoot,True,False,Adama Camara,28.54,False
+m_29P9Df,2025-09-21,Strasbourg,home,against,t_1p1AQf,s_3xREci,FirstHalf,27,,98.63,37.2,0.22,0.91,Goal,True,RegularPlay,Header,True,True,Kendry Páez,31.1,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_4W9ukx,FirstHalf,29,,96.03,25.19,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Hamari Traoré,33.31,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_0zeKnD,FirstHalf,34,,91.9,46.59,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Moses Simon,35.07,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_13qSjJ,FirstHalf,35,,89.3,32.4,0.05,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Hamari Traoré,34.15,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_2oFBHk,FirstHalf,39,,92.5,41.83,0.02,0.05,AttemptSaved,False,RegularPlay,Header,True,True,Willem Geubbels,32.32,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_2jcETv,FirstHalf,41,,97.38,35.45,0.09,0,Miss,False,RegularPlay,Header,True,False,Willem Geubbels,36.52,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_3x76A1,FirstHalf,45,2,99.02,36.21,0.5,0,Miss,False,RegularPlay,RightFoot,True,False,Willem Geubbels,26.23,False
+m_29P9Df,2025-09-21,Strasbourg,home,against,t_1p1AQf,s_44KeTR,SecondHalf,48,,76.29,30.22,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Diego Moreira,35.22,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_0ttsW0,SecondHalf,52,,90.8,22.88,0.04,0.34,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Ilan Kebbal,36.52,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_1LNEGb,SecondHalf,57,,77.53,29.38,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Ilan Kebbal,30.05,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_21fw9N,SecondHalf,60,,87.96,33.85,0.08,0,Miss,False,SetPiece,RightFoot,False,False,Moses Simon,30.87,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_3Z7Sfl,SecondHalf,62,,92.8,17.34,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Alimami Gory,47.64,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_2N2OW3,SecondHalf,68,,87.1,49.82,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Moses Simon,2.1,False
+m_29P9Df,2025-09-21,Strasbourg,home,against,t_1p1AQf,s_287yhq,SecondHalf,68,,96.22,47.08,0.07,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Emanuel Emegha,36.67,False
+m_29P9Df,2025-09-21,Strasbourg,home,against,t_1p1AQf,s_4VygFd,SecondHalf,76,,91.4,30.24,0.17,0,Miss,False,RegularPlay,RightFoot,True,False,Mathis Amougou,29.38,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_3QXFlC,SecondHalf,77,,80.35,38.79,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Thibault De Smet,27.95,False
+m_29P9Df,2025-09-21,Strasbourg,home,against,t_1p1AQf,s_3fUl1z,SecondHalf,78,,96.12,39.97,0.29,0,AttemptSaved,False,FastBreak,RightFoot,True,True,Emanuel Emegha,30.49,False
+m_29P9Df,2025-09-21,Strasbourg,home,against,t_1p1AQf,s_0kVzP9,SecondHalf,78,,103.01,30.65,0.96,0.99,Goal,True,FastBreak,RightFoot,True,True,Guéla Doué,33.7,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_0hdnXL,SecondHalf,81,,97.47,37.68,0.13,0.12,Goal,True,RegularPlay,Header,True,True,Nouha Dicko,33.01,False
+m_29P9Df,2025-09-21,Strasbourg,home,against,t_1p1AQf,s_1LyBzw,SecondHalf,87,,97.96,31.41,0.19,0,Miss,False,SetPiece,Header,True,False,Ismaël Doukouré,25.71,False
+m_29P9Df,2025-09-21,Strasbourg,home,against,t_1p1AQf,s_2rbeAT,SecondHalf,87,,103.29,29.63,0.44,0.86,Goal,True,SetPiece,RightFoot,True,True,Emanuel Emegha,31.41,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_0nyF09,SecondHalf,90,4,95.06,36.14,0.15,0,Miss,False,RegularPlay,LeftFoot,True,False,Nouha Dicko,20.15,False
+m_29P9Df,2025-09-21,Strasbourg,home,for,t_0LMnwp,s_0dbUGb,SecondHalf,90,4,98.44,25.36,0.17,0.23,Goal,True,RegularPlay,RightFoot,True,True,Alimami Gory,34.23,False
+m_3uh3vO,2025-09-28,Nice,away,against,t_0QUJ2Y,s_2B9Wwz,FirstHalf,3,,93.3,40.39,0.02,0.05,AttemptSaved,False,FromCorner,Header,True,True,Terem Moffi,35.22,False
+m_3uh3vO,2025-09-28,Nice,away,against,t_0QUJ2Y,s_3HvV5M,FirstHalf,15,,85.82,34.38,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Charles Vanhoutte,31.48,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_1HH7BD,FirstHalf,33,,92.2,23.02,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Willem Geubbels,34.69,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_1TSyhs,FirstHalf,34,,82.82,36.14,0.1,0.07,AttemptSaved,False,RegularPlay,RightFoot,False,True,Moses Simon,36.14,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_20dmxn,FirstHalf,38,,82.15,34.53,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Adama Camara,34.61,False
+m_3uh3vO,2025-09-28,Nice,away,against,t_0QUJ2Y,s_31QJdQ,FirstHalf,40,,96.51,25.3,0.46,0.31,Goal,True,RegularPlay,RightFoot,True,True,Sofiane Diop,33.62,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_1dZsWH,FirstHalf,44,,82.48,35.6,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Pierre Lees-Melou,34.46,False
+m_3uh3vO,2025-09-28,Nice,away,against,t_0QUJ2Y,s_2xVEcU,FirstHalf,45,0,95.74,28.96,0.14,0.19,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jonathan Clauss,34.76,False
+m_3uh3vO,2025-09-28,Nice,away,against,t_0QUJ2Y,s_0dAwTH,FirstHalf,45,1,91.1,44.07,0.03,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Sofiane Diop,32.93,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_0Ave52,SecondHalf,53,,97.86,28.88,0.11,0,Miss,False,RegularPlay,LeftFoot,True,False,Willem Geubbels,39.8,False
+m_3uh3vO,2025-09-28,Nice,away,against,t_0QUJ2Y,s_2bKm1T,SecondHalf,54,,78.32,44.42,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Kojo Peprah Oppong,33.77,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_19sdUy,SecondHalf,55,,87.64,37.76,0.18,0.2,AttemptSaved,False,FastBreak,RightFoot,False,True,Willem Geubbels,32.32,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_269TXS,SecondHalf,55,,95.35,26.17,0.22,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Willem Geubbels,36.44,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_39JIoA,SecondHalf,56,,101.4,27.78,0.09,0,Miss,False,FromCorner,Header,True,False,Willem Geubbels,43.04,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_42fkng,SecondHalf,56,,96.8,33.92,0.06,0,Miss,False,FromCorner,Header,True,False,Mamadou Mbow,36.21,False
+m_3uh3vO,2025-09-28,Nice,away,against,t_0QUJ2Y,s_39KpV3,SecondHalf,58,,94.87,38.7,0.02,0,Miss,False,FromCorner,Header,True,False,Sofiane Diop,67.02,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_3Y5oza,SecondHalf,60,,101.87,38.79,0.18,0,AttemptSaved,False,RegularPlay,Header,True,False,Moses Simon,35.45,False
+m_3uh3vO,2025-09-28,Nice,away,against,t_0QUJ2Y,s_3JzQUm,SecondHalf,60,,89.5,52.62,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Melvin Bard,31.71,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_16gSab,SecondHalf,66,,55.55,27.95,0.02,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Pierre Lees-Melou,33.08,False
+m_3uh3vO,2025-09-28,Nice,away,against,t_0QUJ2Y,s_23rvtZ,SecondHalf,72,,96.61,32.86,0.13,0,Miss,False,RegularPlay,RightFoot,True,False,Hicham Boudaoui,43.65,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_3zBy9Z,SecondHalf,87,,96.89,31.1,0.02,0,AttemptSaved,False,RegularPlay,OtherBodyParts,True,False,Jean-Philippe Krasso,32.86,False
+m_3uh3vO,2025-09-28,Nice,away,for,t_0LMnwp,s_3kKpru,SecondHalf,88,,94,34,0.79,0.81,Goal,True,Penalty,LeftFoot,True,True,Jean-Philippe Krasso,36.36,False
+m_3uh3vO,2025-09-28,Nice,away,against,t_0QUJ2Y,s_0ZlrhD,SecondHalf,90,1,76.63,28.79,0.01,0.04,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Antoine Mendy,31.94,False
+m_3uh3vO,2025-09-28,Nice,away,against,t_0QUJ2Y,s_2xFZif,SecondHalf,90,4,94.39,30.29,0.07,0.61,AttemptSaved,False,RegularPlay,Header,True,True,Isak Jansson,37.05,False
+m_2jPLdt,2025-10-03,Lorient,home,for,t_0LMnwp,s_3EKolz,FirstHalf,9,,77.75,39.8,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Ilan Kebbal,33.54,False
+m_2jPLdt,2025-10-03,Lorient,home,for,t_0LMnwp,s_1PMDKW,FirstHalf,11,,92.2,47.22,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Moses Simon,30.34,False
+m_2jPLdt,2025-10-03,Lorient,home,for,t_0LMnwp,s_2VDCtL,FirstHalf,15,,57.28,46.38,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Otávio,33.39,False
+m_2jPLdt,2025-10-03,Lorient,home,for,t_0LMnwp,s_4LQJj6,FirstHalf,25,,94.1,38.2,0.28,0.82,Goal,True,RegularPlay,LeftFoot,True,True,Ilan Kebbal,31.33,False
+m_2jPLdt,2025-10-03,Lorient,home,for,t_0LMnwp,s_0lonYd,FirstHalf,30,,102.44,39.04,0.15,0.54,Goal,True,RegularPlay,LeftFoot,True,True,Jean-Philippe Krasso,36.44,False
+m_2jPLdt,2025-10-03,Lorient,home,against,t_2lHmy6,s_1In2Wl,FirstHalf,36,,86.57,33.92,0.08,0.26,AttemptSaved,False,RegularPlay,RightFoot,False,True,Pablo Pagis,31.71,False
+m_2jPLdt,2025-10-03,Lorient,home,against,t_2lHmy6,s_2xWC0d,FirstHalf,36,,96.22,31.33,0.18,0,Miss,False,FromCorner,RightFoot,True,False,Laurent Abergel,33.7,False
+m_2jPLdt,2025-10-03,Lorient,home,for,t_0LMnwp,s_0hsph0,FirstHalf,41,,82.71,25.71,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Pierre Lees-Melou,34.46,False
+m_2jPLdt,2025-10-03,Lorient,home,against,t_2lHmy6,s_1FryVH,FirstHalf,43,,92.2,37.73,0.25,0,Miss,False,RegularPlay,RightFoot,True,False,Pablo Pagis,35.37,False
+m_2jPLdt,2025-10-03,Lorient,home,for,t_0LMnwp,s_29TbsJ,SecondHalf,52,,97.28,29.88,0.11,0,Miss,False,RegularPlay,LeftFoot,True,False,Jean-Philippe Krasso,28.71,False
+m_2jPLdt,2025-10-03,Lorient,home,for,t_0LMnwp,s_32KmfN,SecondHalf,67,,96.51,44.42,0.1,0,Miss,False,RegularPlay,LeftFoot,True,False,Jean-Philippe Krasso,42.99,False
+m_2jPLdt,2025-10-03,Lorient,home,against,t_2lHmy6,s_2uV5oD,SecondHalf,77,,94.1,24.56,0.03,0,Miss,False,SetPiece,LeftFoot,True,False,Montassar Talbi,43.72,False
+m_2jPLdt,2025-10-03,Lorient,home,for,t_0LMnwp,s_3ZrPzV,SecondHalf,78,,95.74,24.7,0.16,0,Miss,False,FastBreak,RightFoot,True,False,Willem Geubbels,45.05,False
+m_2jPLdt,2025-10-03,Lorient,home,against,t_2lHmy6,s_06ba1e,SecondHalf,81,,83.27,46.03,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Aiyegun Tosin,7.48,False
+m_2jPLdt,2025-10-03,Lorient,home,against,t_2lHmy6,s_3u9vZ2,SecondHalf,83,,86.89,34.76,0.08,0,AttemptSaved,False,FastBreak,LeftFoot,False,False,Joel Mvuka,34.46,False
+m_2jPLdt,2025-10-03,Lorient,home,against,t_2lHmy6,s_0ZY21u,SecondHalf,84,,96.22,36.36,0.04,0.03,AttemptSaved,False,FromCorner,Header,True,True,Bamba Dieng,33.7,False
+m_2jPLdt,2025-10-03,Lorient,home,for,t_0LMnwp,s_3XrDYN,SecondHalf,87,,95.45,25.24,0.12,0,Miss,False,RegularPlay,LeftFoot,True,False,Nhoa Sangui,27.11,False
+m_2jPLdt,2025-10-03,Lorient,home,against,t_2lHmy6,s_1pfqsh,SecondHalf,90,5,78.66,39.38,0.06,0.02,AttemptSaved,False,FreeKick,RightFoot,False,True,Bamba Dieng,34.15,False
+m_4RJZXw,2025-10-19,Lens,away,against,t_38NVJO,s_4alRaN,FirstHalf,1,,94.48,33.39,0.03,0,Miss,False,FromCorner,Header,True,False,Samson Baidoo,61.64,False
+m_4RJZXw,2025-10-19,Lens,away,for,t_0LMnwp,s_2Zxtdh,FirstHalf,4,,99.69,40.97,0.05,0,AttemptSaved,False,FromCorner,Header,True,False,Samir Chergui,35.6,False
+m_4RJZXw,2025-10-19,Lens,away,against,t_38NVJO,s_37zmjP,FirstHalf,9,,94,34,0.79,0.76,AttemptSaved,False,Penalty,LeftFoot,True,True,Florian Thauvin,36.21,False
+m_4RJZXw,2025-10-19,Lens,away,against,t_38NVJO,s_0tDTjU,FirstHalf,17,,96.51,34.23,0.06,0.19,Goal,True,FromCorner,Header,True,True,Odsonne Édouard,35.75,False
+m_4RJZXw,2025-10-19,Lens,away,for,t_0LMnwp,s_1jvLxH,FirstHalf,27,,90.4,30.32,0.11,0.66,Goal,True,FastBreak,RightFoot,True,True,Pierre Lees-Melou,36.75,False
+m_4RJZXw,2025-10-19,Lens,away,for,t_0LMnwp,s_49hlYE,FirstHalf,30,,97.76,40.97,0.04,0,Miss,False,RegularPlay,Header,True,False,Pierre Lees-Melou,24,False
+m_4RJZXw,2025-10-19,Lens,away,for,t_0LMnwp,s_3xyhkE,FirstHalf,40,,87.53,47.15,0.03,0.08,AttemptSaved,False,RegularPlay,RightFoot,False,True,Maxime Lopez,32.93,False
+m_4RJZXw,2025-10-19,Lens,away,against,t_38NVJO,s_3VPDgm,FirstHalf,42,,78.32,42.29,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Malang Sarr,36.14,False
+m_4RJZXw,2025-10-19,Lens,away,against,t_38NVJO,s_1YOvhL,FirstHalf,45,2,90.1,32.25,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Mamadou Sangaré,33.62,False
+m_4RJZXw,2025-10-19,Lens,away,for,t_0LMnwp,s_1bh2gC,SecondHalf,47,,91.9,36.52,0.12,0.26,AttemptSaved,False,FastBreak,RightFoot,True,True,Adama Camara,36.21,False
+m_4RJZXw,2025-10-19,Lens,away,for,t_0LMnwp,s_1rZzlj,SecondHalf,52,,97.18,41.66,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Adama Camara,35.98,False
+m_4RJZXw,2025-10-19,Lens,away,for,t_0LMnwp,s_42vdFl,SecondHalf,53,,93.4,19.87,0.03,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Hamari Traoré,35.3,False
+m_4RJZXw,2025-10-19,Lens,away,against,t_38NVJO,s_2BvEUm,SecondHalf,64,,97.96,21.41,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Florian Thauvin,33.92,False
+m_4RJZXw,2025-10-19,Lens,away,against,t_38NVJO,s_4J71in,SecondHalf,64,,96.32,35.98,0.18,0.83,Goal,True,FromCorner,Header,True,True,Samson Baidoo,37.05,False
+m_4RJZXw,2025-10-19,Lens,away,against,t_38NVJO,s_1rhP36,SecondHalf,68,,99.59,38.28,0.1,0,Miss,False,FromCorner,Header,True,False,Samson Baidoo,38.45,False
+m_4RJZXw,2025-10-19,Lens,away,against,t_38NVJO,s_2j1QI4,SecondHalf,81,,99.02,39.29,0.06,0,AttemptSaved,False,FromCorner,Header,True,False,Samson Baidoo,36.59,False
+m_4RJZXw,2025-10-19,Lens,away,against,t_38NVJO,s_2LdQ3N,SecondHalf,81,,94.48,32.7,0.05,0,Miss,False,FromCorner,LeftFoot,True,False,Wesley Saïd,37.74,False
+m_4RJZXw,2025-10-19,Lens,away,for,t_0LMnwp,s_3UfRsD,SecondHalf,84,,87.21,22.18,0.05,0,Miss,False,FastBreak,RightFoot,False,False,Willem Geubbels,40.89,False
+m_4RJZXw,2025-10-19,Lens,away,against,t_38NVJO,s_4GwFjL,SecondHalf,90,5,98.73,24.77,0.24,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Adrien Thomasson,34.08,False
+m_4RJZXw,2025-10-19,Lens,away,for,t_0LMnwp,s_0jSQFM,SecondHalf,90,6,89.4,37.2,0.01,0,AttemptSaved,False,RegularPlay,Header,True,False,Samir Chergui,33.85,False
+m_3ARuyL,2025-10-24,Nantes,home,against,t_0JtwBe,s_1GWRS5,FirstHalf,2,,84.17,43.04,0.03,0.1,Goal,True,RegularPlay,RightFoot,False,True,Youssef El Arabi,36.75,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_4HdF58,FirstHalf,9,,86.67,17.83,0.02,0.03,AttemptSaved,False,IndividualPlay,LeftFoot,False,True,Pierre Lees-Melou,35.37,False
+m_3ARuyL,2025-10-24,Nantes,home,against,t_0JtwBe,s_1RMYQK,FirstHalf,11,,92.9,22.6,0.11,0,Miss,False,FastBreak,RightFoot,True,False,Junior Mwanga,27.28,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_3f0vHx,FirstHalf,15,,89.2,34.08,0.06,0,Miss,False,FromCorner,LeftFoot,True,False,Pierre Lees-Melou,43.51,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_2kFw2W,FirstHalf,15,,97.38,37.71,0.35,0.94,Goal,True,FromCorner,RightFoot,True,True,Samir Chergui,31.25,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_2zS2jv,FirstHalf,29,,90.7,44.28,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Moses Simon,35.14,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_0oXIlw,FirstHalf,34,,92.5,17.97,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Ilan Kebbal,33.16,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_0cNawW,FirstHalf,35,,94.77,20.43,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Vincent Marchetti,33.92,False
+m_3ARuyL,2025-10-24,Nantes,home,against,t_0JtwBe,s_122omg,FirstHalf,38,,83.61,21.13,0.01,0.11,Goal,True,FromCorner,RightFoot,False,True,Matthis Abline,35.68,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_1penSa,FirstHalf,41,,91.7,30.34,0.22,0.23,AttemptSaved,False,FastBreak,LeftFoot,True,True,Ilan Kebbal,33.24,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_4SfOHz,FirstHalf,43,,87.21,43.04,0.04,0,Miss,False,SetPiece,LeftFoot,False,False,Moses Simon,42.35,False
+m_3ARuyL,2025-10-24,Nantes,home,against,t_0JtwBe,s_3I7Hfr,FirstHalf,45,0,92.3,25.3,0.11,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Bahereba Guirassy,34.23,False
+m_3ARuyL,2025-10-24,Nantes,home,against,t_0JtwBe,s_0B5DaR,FirstHalf,45,2,85.06,24.96,0.09,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Matthis Abline,34.92,False
+m_3ARuyL,2025-10-24,Nantes,home,against,t_0JtwBe,s_2pj5k7,FirstHalf,45,2,92.2,37.68,0.05,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Junior Mwanga,35.3,False
+m_3ARuyL,2025-10-24,Nantes,home,against,t_0JtwBe,s_12j2xK,SecondHalf,47,,76.63,36.59,0.04,0,Miss,False,FastBreak,LeftFoot,False,False,Dehmaine Tabibou,39.46,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_0OOB5M,SecondHalf,61,,87.21,24.42,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Ilan Kebbal,68,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_0MgLfj,SecondHalf,65,,90.8,29.38,0.18,0,Miss,False,RegularPlay,LeftFoot,True,False,Ilan Kebbal,32.55,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_3x4MGS,SecondHalf,68,,97.18,33.92,0.09,0,Miss,False,RegularPlay,Header,True,False,Samir Chergui,42.47,False
+m_3ARuyL,2025-10-24,Nantes,home,against,t_0JtwBe,s_0jVOUD,SecondHalf,74,,96.8,35.3,0.24,0,Miss,False,FastBreak,Header,True,False,Bahereba Guirassy,0.13,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_1Jo2TK,SecondHalf,77,,93.3,22.25,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Ilan Kebbal,31.41,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_3jj5K6,SecondHalf,82,,96.51,32.7,0.05,0,Miss,False,FromCorner,Header,True,False,Mamadou Mbow,19.8,False
+m_3ARuyL,2025-10-24,Nantes,home,against,t_0JtwBe,s_3P0rJH,SecondHalf,84,,79.89,30.22,0.04,0.06,AttemptSaved,False,FastBreak,RightFoot,False,True,Bahmed Deuff,35.53,False
+m_3ARuyL,2025-10-24,Nantes,home,against,t_0JtwBe,s_0lWwhT,SecondHalf,86,,96.51,18.95,0.12,0,Post,False,FastBreak,RightFoot,True,False,Bahereba Guirassy,30.28,False
+m_3ARuyL,2025-10-24,Nantes,home,for,t_0LMnwp,s_0uNzi8,SecondHalf,89,,74.83,46.17,0.01,0,Miss,False,SetPiece,LeftFoot,False,False,Otávio,45.05,False
+m_3ARuyL,2025-10-24,Nantes,home,against,t_0JtwBe,s_1immMM,SecondHalf,90,10,84.17,47.01,0.05,0,Miss,False,FreeKick,RightFoot,False,False,Matthis Abline,34.23,False
+m_2VQwYP,2025-10-29,Lyon,home,against,t_0xMlRV,s_1vC2F1,FirstHalf,5,,93.2,39.55,0.07,0.67,Goal,True,RegularPlay,LeftFoot,True,True,Corentin Tolisso,30.8,False
+m_2VQwYP,2025-10-29,Lyon,home,against,t_0xMlRV,s_2btGD4,FirstHalf,27,,75.73,38.28,0.03,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Tyler Morton,32.7,False
+m_2VQwYP,2025-10-29,Lyon,home,against,t_0xMlRV,s_0GZK0P,FirstHalf,29,,84.29,34.38,0.02,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Tyler Morton,34.69,False
+m_2VQwYP,2025-10-29,Lyon,home,for,t_0LMnwp,s_3bmv3q,FirstHalf,39,,93,25.42,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Pierre Lees-Melou,34.46,False
+m_2VQwYP,2025-10-29,Lyon,home,for,t_0LMnwp,s_0Ohx1m,SecondHalf,48,,98.73,30.32,0.12,0,Miss,False,SetPiece,Header,True,False,Willem Geubbels,36.14,False
+m_2VQwYP,2025-10-29,Lyon,home,against,t_0xMlRV,s_21NsiN,SecondHalf,51,,101.4,31.87,0.94,0.99,Goal,True,FastBreak,RightFoot,True,True,Pavel Šulc,33.16,False
+m_2VQwYP,2025-10-29,Lyon,home,for,t_0LMnwp,s_0JjMBe,SecondHalf,56,,96.61,29.72,0.04,0,Miss,False,FromCorner,Header,True,False,Otávio,29.63,False
+m_2VQwYP,2025-10-29,Lyon,home,against,t_0xMlRV,s_2iNW1K,SecondHalf,58,,90,31.71,0.12,0.46,Goal,True,RegularPlay,RightFoot,True,True,Pavel Šulc,35.68,False
+m_2VQwYP,2025-10-29,Lyon,home,against,t_0xMlRV,s_2bTITL,SecondHalf,60,,83.95,28.71,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Mathys de Carvalho,26.69,False
+m_2VQwYP,2025-10-29,Lyon,home,for,t_0LMnwp,s_2vDp35,SecondHalf,64,,101.87,45.75,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Moses Simon,31.71,False
+m_2VQwYP,2025-10-29,Lyon,home,for,t_0LMnwp,s_1XtoNT,SecondHalf,64,,75.16,31.56,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Samir Chergui,33.85,False
+m_2VQwYP,2025-10-29,Lyon,home,for,t_0LMnwp,s_0fZflD,SecondHalf,65,,95.35,35.22,0.23,0.85,Goal,True,FromCorner,RightFoot,True,True,Adama Camara,36.75,False
+m_2VQwYP,2025-10-29,Lyon,home,for,t_0LMnwp,s_3gsuEs,SecondHalf,76,,77.53,47.43,0.01,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Otávio,35.3,False
+m_2VQwYP,2025-10-29,Lyon,home,for,t_0LMnwp,s_1G1tOP,SecondHalf,76,,78.32,46.17,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Tuomas Ollila,35.37,False
+m_2VQwYP,2025-10-29,Lyon,home,for,t_0LMnwp,s_0u05sp,SecondHalf,77,,86.46,18.74,0.02,0.45,Goal,True,RegularPlay,LeftFoot,False,True,Ilan Kebbal,36.75,False
+m_2VQwYP,2025-10-29,Lyon,home,for,t_0LMnwp,s_1dXy7B,SecondHalf,84,,86.46,30.8,0.08,0.62,Goal,True,RegularPlay,RightFoot,False,True,Vincent Marchetti,36.75,False
+m_2VQwYP,2025-10-29,Lyon,home,for,t_0LMnwp,s_1ErU3q,SecondHalf,86,,50.37,37.7,0.01,0,Miss,False,FastBreak,LeftFoot,False,False,Jean-Philippe Krasso,42.76,False
+m_2VQwYP,2025-10-29,Lyon,home,against,t_0xMlRV,s_0ZhikO,SecondHalf,90,5,96.32,38.54,0.04,0.53,AttemptSaved,False,FromCorner,Header,True,True,Nicolás Tagliafico,37.13,False
+m_3hzMXG,2025-11-01,Monaco,away,against,t_13gLEF,s_0Kz58M,FirstHalf,4,,79.67,28.45,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Aleksandr Golovin,29.38,False
+m_3hzMXG,2025-11-01,Monaco,away,against,t_13gLEF,s_4d1ISZ,FirstHalf,10,,86.03,32.63,0.04,,AttemptSaved,False,RegularPlay,RightFoot,False,False,Mika Biereth,34.69,False
+m_3hzMXG,2025-11-01,Monaco,away,against,t_13gLEF,s_3m3KVP,FirstHalf,14,,95.83,40.3,0.09,,Miss,False,RegularPlay,LeftFoot,True,False,Aleksandr Golovin,40.64,False
+m_3hzMXG,2025-11-01,Monaco,away,for,t_0LMnwp,s_1x2M7E,FirstHalf,15,,74.94,36.75,0.02,,Miss,False,RegularPlay,RightFoot,False,False,Pierre Lees-Melou,25.01,False
+m_3hzMXG,2025-11-01,Monaco,away,against,t_13gLEF,s_3cVNjK,FirstHalf,22,,91,19.66,0.04,,Miss,False,RegularPlay,LeftFoot,True,False,Krépin Diatta,40.05,False
+m_3hzMXG,2025-11-01,Monaco,away,against,t_13gLEF,s_0GJJSr,FirstHalf,28,,85.71,35.75,0.04,,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Maghnes Akliouche,35.14,False
+m_3hzMXG,2025-11-01,Monaco,away,for,t_0LMnwp,s_2WuCQO,FirstHalf,31,,101.68,42.06,0.07,0,Post,False,FromCorner,LeftFoot,True,False,Jean-Philippe Krasso,37.72,False
+m_3hzMXG,2025-11-01,Monaco,away,for,t_0LMnwp,s_4gEJ9w,FirstHalf,31,,95.83,33.7,0.07,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Samir Chergui,32.4,False
+m_3hzMXG,2025-11-01,Monaco,away,for,t_0LMnwp,s_4VbDIl,FirstHalf,31,,101.87,28.03,0.12,,Miss,False,FromCorner,Header,True,False,Mamadou Mbow,24.49,False
+m_3hzMXG,2025-11-01,Monaco,away,against,t_13gLEF,s_15876Q,SecondHalf,46,,79.33,27.61,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Krépin Diatta,30.57,False
+m_3hzMXG,2025-11-01,Monaco,away,for,t_0LMnwp,s_2bStl0,SecondHalf,53,,97.76,31.87,0.47,0.94,Goal,True,RegularPlay,RightFoot,True,True,Moses Simon,34.23,False
+m_3hzMXG,2025-11-01,Monaco,away,for,t_0LMnwp,s_280Y8p,SecondHalf,57,,98.25,29.63,0.06,0,AttemptSaved,False,SetPiece,Header,True,False,Samir Chergui,35.22,False
+m_3hzMXG,2025-11-01,Monaco,away,for,t_0LMnwp,s_2KztAv,SecondHalf,58,,100.45,19.87,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Ilan Kebbal,29.63,False
+m_3hzMXG,2025-11-01,Monaco,away,against,t_13gLEF,s_49f0dG,SecondHalf,58,,92.2,37.76,0.36,0.27,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Maghnes Akliouche,36.59,False
+m_3hzMXG,2025-11-01,Monaco,away,against,t_13gLEF,s_01O3Zc,SecondHalf,64,,86.89,33.01,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ansu Fati,35.75,False
+m_3hzMXG,2025-11-01,Monaco,away,against,t_13gLEF,s_0qw1rn,SecondHalf,64,,85.39,40.55,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Folarin Balogun,26.86,False
+m_3hzMXG,2025-11-01,Monaco,away,for,t_0LMnwp,s_38HMoS,SecondHalf,76,,93.6,42.47,0.12,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Pierre Lees-Melou,34.53,False
+m_3hzMXG,2025-11-01,Monaco,away,for,t_0LMnwp,s_49huVl,SecondHalf,77,,87.21,42.93,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Pierre Lees-Melou,33.7,False
+m_3hzMXG,2025-11-01,Monaco,away,against,t_13gLEF,s_11JlOX,SecondHalf,90,7,92,30.49,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Takumi Minamino,41.06,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_3V4xmo,FirstHalf,23,,57.07,30.22,0.01,0,Miss,False,FastBreak,LeftFoot,False,False,Ilan Kebbal,27.11,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_1TDShU,FirstHalf,32,,98.63,35.91,0.13,0.23,AttemptSaved,False,FromCorner,Header,True,True,Mamadou Mbow,33.54,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_45o8Jz,FirstHalf,35,,97.67,23.3,0.05,0.07,AttemptSaved,False,RegularPlay,RightFoot,True,True,Pierre Lees-Melou,31.94,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_2e08vw,FirstHalf,39,,101.02,23.72,0.17,0.24,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Jean-Philippe Krasso,32.02,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_39UFxa,FirstHalf,39,,97.18,35.3,0.07,0,AttemptSaved,False,FromCorner,Header,True,False,Adama Camara,33.7,False
+m_17XlF8,2025-11-07,Rennes,home,against,t_3Ng6PH,s_05QuMW,FirstHalf,41,,100.07,44.56,0.01,0,Miss,False,FromCorner,Header,True,False,Estéban Lepaul,36.52,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_4RkG3U,FirstHalf,42,,98.34,21.13,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Pierre Lees-Melou,32.78,False
+m_17XlF8,2025-11-07,Rennes,home,against,t_3Ng6PH,s_4e68vP,FirstHalf,45,0,91.6,22.04,0.08,0.05,AttemptSaved,False,FastBreak,RightFoot,True,True,Mohamed Meïté,34.84,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_0cwoJP,SecondHalf,46,,90.7,24.49,0.11,0,Miss,False,FastBreak,LeftFoot,True,False,Ilan Kebbal,39.04,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_2fDWDp,SecondHalf,47,,97.09,19.59,0.04,0.13,AttemptSaved,False,RegularPlay,RightFoot,True,True,Samir Chergui,31.03,False
+m_17XlF8,2025-11-07,Rennes,home,against,t_3Ng6PH,s_1Xz60y,SecondHalf,50,,98.34,17.83,0.04,0,Miss,False,SetPiece,RightFoot,True,False,Estéban Lepaul,25.42,False
+m_17XlF8,2025-11-07,Rennes,home,against,t_3Ng6PH,s_26dzDv,SecondHalf,56,,76.97,22.6,0.03,0.19,AttemptSaved,False,FreeKick,RightFoot,False,True,Djaoui Cissé,31.33,False
+m_17XlF8,2025-11-07,Rennes,home,against,t_3Ng6PH,s_3GTAIV,SecondHalf,61,,95.54,32.4,0.06,0,Miss,False,FromCorner,RightFoot,True,False,Mohamed Meïté,0.52,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_1uWt3W,SecondHalf,65,,101.21,33.47,0.64,0,Post,False,RegularPlay,RightFoot,True,False,Samir Chergui,30.22,False
+m_17XlF8,2025-11-07,Rennes,home,against,t_3Ng6PH,s_3Mw9ta,SecondHalf,67,,87.96,35.07,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ludovic Blas,31.03,False
+m_17XlF8,2025-11-07,Rennes,home,against,t_3Ng6PH,s_3a5Bib,SecondHalf,68,,86.03,37.66,0.15,0,Miss,False,FreeKick,LeftFoot,False,False,Ludovic Blas,31.41,False
+m_17XlF8,2025-11-07,Rennes,home,against,t_3Ng6PH,s_2XBN35,SecondHalf,70,,96.89,39.71,0.05,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Jérémy Jacquet,31.25,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_1zXNXj,SecondHalf,73,,90.4,32.55,0.03,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Otávio,31.1,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_2hSFb0,SecondHalf,73,,85.49,41.83,0.03,0,Miss,False,FromCorner,LeftFoot,False,False,Moses Simon,41.31,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_0zxv7Z,SecondHalf,76,,91,19.45,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Ilan Kebbal,37.13,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_00MVl4,SecondHalf,77,,82.48,43.44,0.02,0,Post,False,RegularPlay,LeftFoot,False,False,Thibault De Smet,37.72,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_1dcfYM,SecondHalf,77,,90.5,44.77,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Willem Geubbels,36.52,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_4OZZDE,SecondHalf,78,,93.3,39.55,0.05,0,Miss,False,RegularPlay,Header,True,False,Willem Geubbels,46.24,False
+m_17XlF8,2025-11-07,Rennes,home,against,t_3Ng6PH,s_1XidUX,SecondHalf,81,,93.5,29.38,0.3,0.71,Goal,True,RegularPlay,RightFoot,True,True,Breel Embolo,36.75,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_0Dvs3f,SecondHalf,84,,87.21,48.84,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Ilan Kebbal,16.5,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_3bj0ch,SecondHalf,85,,79.22,33.92,0.01,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Thibault De Smet,30.49,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_2SyK32,SecondHalf,89,,86.89,34.92,0.13,0,Miss,False,RegularPlay,LeftFoot,False,False,Vincent Marchetti,26.11,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_3lRx1U,SecondHalf,90,2,90.2,27.61,0.08,0,AttemptSaved,False,SetPiece,LeftFoot,True,False,Vincent Marchetti,31.48,False
+m_17XlF8,2025-11-07,Rennes,home,for,t_0LMnwp,s_1nCK6X,SecondHalf,90,3,101.97,36.52,0.28,0,Miss,False,SetPiece,RightFoot,True,False,Willem Geubbels,40.64,False
+m_17XlF8,2025-11-07,Rennes,home,against,t_3Ng6PH,s_4Zkc3g,SecondHalf,90,4,91.7,42.29,0.33,0,Miss,False,FastBreak,LeftFoot,True,False,Quentin Merlin,37.13,False
+m_3DW9Dx,2025-11-23,Lille,away,for,t_0LMnwp,s_2fcqMA,FirstHalf,11,,77.87,29.21,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Vincent Marchetti,33.31,False
+m_3DW9Dx,2025-11-23,Lille,away,for,t_0LMnwp,s_0eAvb7,FirstHalf,11,,97.67,38.03,0.64,0.6,Goal,True,RegularPlay,RightFoot,True,True,Willem Geubbels,33.01,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_14DRH4,FirstHalf,16,,99.78,33.92,0.23,0.35,AttemptSaved,False,RegularPlay,Header,True,True,Olivier Giroud,32.78,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_1xZt31,FirstHalf,16,,86.89,46.73,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Félix Correia,32.93,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_3vzeCY,FirstHalf,17,,89.9,50.17,0.03,0.02,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Romain Perraud,33.01,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_4Vtr3I,FirstHalf,23,,94.96,30.87,0.03,0,Miss,False,FromCorner,Header,True,False,Hamza Igamane,43.04,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_0RbdQb,FirstHalf,25,,93.8,30.05,0.06,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Hamza Igamane,34.61,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_2Zhpyh,FirstHalf,40,,95.54,37.58,0.26,0.95,Goal,True,RegularPlay,LeftFoot,True,True,Olivier Giroud,30.72,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_1ZegIy,FirstHalf,42,,97.38,32.02,0.54,0.52,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Olivier Giroud,34.46,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_2fTkui,FirstHalf,45,0,94.77,29.38,0.09,0.16,AttemptSaved,False,RegularPlay,RightFoot,True,True,Hamza Igamane,33.08,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_3qfGnj,FirstHalf,45,0,101.11,28.71,0.18,0,Miss,False,RegularPlay,LeftFoot,True,False,Hamza Igamane,44.07,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_3VpwQF,FirstHalf,45,0,81.7,22.18,0.01,0.03,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Nabil Bentaleb,35.45,False
+m_3DW9Dx,2025-11-23,Lille,away,for,t_0LMnwp,s_2g67fX,SecondHalf,47,,96.7,22.11,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Willem Geubbels,27.36,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_1uY1U2,SecondHalf,54,,83.95,49.61,0.02,0,Miss,False,FromCorner,LeftFoot,False,False,Nabil Bentaleb,35.22,False
+m_3DW9Dx,2025-11-23,Lille,away,for,t_0LMnwp,s_49LQ4F,SecondHalf,58,,83.5,26.29,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Vincent Marchetti,34.38,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_1Kbyt6,SecondHalf,61,,97.57,37.13,0.11,0.3,AttemptSaved,False,FromCorner,Header,True,True,Chancel Mbemba,32.55,False
+m_3DW9Dx,2025-11-23,Lille,away,for,t_0LMnwp,s_2DDgVE,SecondHalf,70,,95.45,28.45,0.49,0.34,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vincent Marchetti,33.24,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_2dMs3w,SecondHalf,77,,94,34,0.79,0.83,Goal,True,Penalty,LeftFoot,True,True,Olivier Giroud,32.47,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_43VLBo,SecondHalf,79,,90.6,29.63,0.11,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Ayyoub Bouaddi,34.31,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_4PXn3Z,SecondHalf,80,,101.97,30.65,0.73,0.99,Goal,True,FromCorner,Header,True,True,Aïssa Mandi,33.24,False
+m_3DW9Dx,2025-11-23,Lille,away,for,t_0LMnwp,s_2UC0IZ,SecondHalf,84,,100.64,30.33,0.27,0.95,Goal,True,RegularPlay,RightFoot,True,True,Lohann Doucet,36.52,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_2c8XKp,SecondHalf,90,4,87.21,24.7,0.06,0,AttemptSaved,False,FastBreak,LeftFoot,False,False,Marius Broholm,33.08,False
+m_3DW9Dx,2025-11-23,Lille,away,against,t_0tnX1I,s_0YUz5A,SecondHalf,90,6,94,34,0.79,0.98,Goal,True,Penalty,LeftFoot,True,True,Marius Broholm,36.36,False
+m_3nkZnq,2025-11-29,Auxerre,home,against,t_2Vc7mg,s_3s1Nwe,FirstHalf,5,,94.1,31.25,0.31,0,Miss,False,FastBreak,LeftFoot,True,False,Kévin Danois,37.13,False
+m_3nkZnq,2025-11-29,Auxerre,home,against,t_2Vc7mg,s_0c8mZk,FirstHalf,9,,83.5,41.71,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Kévin Danois,33.77,False
+m_3nkZnq,2025-11-29,Auxerre,home,against,t_2Vc7mg,s_0wnE3X,FirstHalf,10,,83.72,23.09,0.04,0.07,AttemptSaved,False,FastBreak,LeftFoot,False,True,Lassine Sinayoko,35.45,False
+m_3nkZnq,2025-11-29,Auxerre,home,for,t_0LMnwp,s_3qJf5l,FirstHalf,23,,86.14,33.54,0.06,0,Miss,False,RegularPlay,LeftFoot,False,False,Jean-Philippe Krasso,37.28,False
+m_3nkZnq,2025-11-29,Auxerre,home,for,t_0LMnwp,s_2q2LS6,FirstHalf,26,,94.58,24.49,0.07,0,Miss,False,RegularPlay,LeftFoot,True,False,Ilan Kebbal,12,False
+m_3nkZnq,2025-11-29,Auxerre,home,for,t_0LMnwp,s_2VoydB,FirstHalf,32,,94,34,0.79,0.63,Goal,True,Penalty,LeftFoot,True,True,Ilan Kebbal,36.21,False
+m_3nkZnq,2025-11-29,Auxerre,home,against,t_2Vc7mg,s_0UFRsl,FirstHalf,37,,97.47,24.56,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Danny Namaso,33.92,False
+m_3nkZnq,2025-11-29,Auxerre,home,for,t_0LMnwp,s_3OactD,FirstHalf,38,,94.77,17.76,0.02,0,Miss,False,RegularPlay,RightFoot,True,False,Alimami Gory,33.31,False
+m_3nkZnq,2025-11-29,Auxerre,home,against,t_2Vc7mg,s_0tIfih,FirstHalf,40,,101.21,35.6,0.29,0.22,Goal,True,SetPiece,Header,True,True,Sinaly Diomandé,34.46,False
+m_3nkZnq,2025-11-29,Auxerre,home,against,t_2Vc7mg,s_0Zzz0y,FirstHalf,45,3,85.28,33.92,0.09,0.33,AttemptSaved,False,FastBreak,LeftFoot,False,True,Sékou Mara,36.21,False
+m_3nkZnq,2025-11-29,Auxerre,home,against,t_2Vc7mg,s_2LBqs1,SecondHalf,48,,95.54,31.25,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Sékou Mara,36.9,False
+m_3nkZnq,2025-11-29,Auxerre,home,for,t_0LMnwp,s_2ZUhUw,SecondHalf,48,,91.1,37.36,0.47,0,Miss,False,RegularPlay,LeftFoot,True,False,Adama Camara,29.63,False
+m_3nkZnq,2025-11-29,Auxerre,home,against,t_2Vc7mg,s_0voEzi,SecondHalf,65,,86.25,36.9,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Sékou Mara,36.97,False
+m_3nkZnq,2025-11-29,Auxerre,home,against,t_2Vc7mg,s_2ucfnR,SecondHalf,68,,94.77,30.29,0.05,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Danny Namaso,34.69,False
+m_3nkZnq,2025-11-29,Auxerre,home,against,t_2Vc7mg,s_30q5zg,SecondHalf,69,,98.73,47.01,0.03,0,AttemptSaved,False,IndividualPlay,LeftFoot,True,False,Danny Namaso,37.43,False
+m_3nkZnq,2025-11-29,Auxerre,home,for,t_0LMnwp,s_4e5Bb3,SecondHalf,74,,77.64,40.97,0.01,0,Miss,False,SetPiece,LeftFoot,False,False,Vincent Marchetti,28.96,False
+m_3nkZnq,2025-11-29,Auxerre,home,against,t_2Vc7mg,s_1BOBS0,SecondHalf,76,,86.25,26.34,0.09,0,Miss,False,RegularPlay,RightFoot,False,False,Ibrahim Osman,29.21,False
+m_3nkZnq,2025-11-29,Auxerre,home,for,t_0LMnwp,s_3k8qxe,SecondHalf,77,,94.77,37.05,0.19,0.28,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Jean-Philippe Krasso,35.22,False
+m_3nkZnq,2025-11-29,Auxerre,home,for,t_0LMnwp,s_3YewIP,SecondHalf,82,,91.1,29.55,0.1,0,Miss,False,RegularPlay,LeftFoot,True,False,Jonathan Ikoné,27.78,False
+m_3nkZnq,2025-11-29,Auxerre,home,for,t_0LMnwp,s_21oXis,SecondHalf,84,,97.96,38.28,0.06,0,Miss,False,FromCorner,Header,True,False,Willem Geubbels,33.54,False
+m_3nkZnq,2025-11-29,Auxerre,home,for,t_0LMnwp,s_2mOepJ,SecondHalf,88,,95.64,26.57,0.02,0,AttemptSaved,False,FromCorner,Header,True,False,Otávio,33.31,False
+m_3nkZnq,2025-11-29,Auxerre,home,for,t_0LMnwp,s_3LCMXz,SecondHalf,88,,79.22,39.21,0.01,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Mathieu Cafaro,36.67,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_0ODpaM,FirstHalf,5,,92,51.64,0.03,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Moses Simon,35.53,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_3EmfZm,FirstHalf,6,,91.7,28.88,0.02,0,AttemptSaved,False,RegularPlay,Header,True,False,Mbwana Samatta,33.92,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_2Ri4Do,FirstHalf,9,,95.74,20.5,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Ilan Kebbal,33.77,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_4VLlWx,FirstHalf,11,,82.26,44.07,0.02,0,Post,False,RegularPlay,RightFoot,False,False,Tuomas Ollila,30.29,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_3A9PcZ,FirstHalf,12,,73.7,32.86,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Issa Soumaré,44.07,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_0HyeiQ,FirstHalf,16,,94.1,44.28,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Rassoul Ndiaye,33.31,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_0flTXu,FirstHalf,24,,90,20.92,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Ilan Kebbal,42.87,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_0O8Ss8,FirstHalf,28,,79.33,41.83,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Rassoul Ndiaye,43.65,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_1Al5Rx,FirstHalf,32,,91.6,46.03,0.09,0,Miss,False,RegularPlay,LeftFoot,True,False,Jean-Philippe Krasso,39.8,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_0UWKsT,FirstHalf,39,,87.21,43.72,0.03,0,Post,False,RegularPlay,LeftFoot,False,False,Tuomas Ollila,30.29,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_2Eiz3A,FirstHalf,40,,84.85,39.97,0.02,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Moses Simon,34.61,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_0A096Z,SecondHalf,47,,96.41,37.13,0.19,0,Miss,False,RegularPlay,Header,True,False,Mbwana Samatta,27.78,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_44gckD,SecondHalf,54,,98.44,38.79,0.34,0,Miss,False,RegularPlay,LeftFoot,True,False,Yassine Kechta,39.8,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_0nkEBC,SecondHalf,56,,90.5,32.02,0.12,0.05,AttemptSaved,False,RegularPlay,RightFoot,True,True,Adama Camara,33.77,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_2OzMps,SecondHalf,56,,77.98,39.38,0.04,0.26,AttemptSaved,False,RegularPlay,RightFoot,False,True,Issa Soumaré,31.79,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_4WSxF8,SecondHalf,56,,93.5,47.85,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Moses Simon,0.13,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_14k1ps,SecondHalf,58,,89.4,40.39,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Yassine Kechta,35.68,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_2XnxDm,SecondHalf,63,,100.45,31.87,0.19,0,Post,False,FromCorner,Header,True,False,Mbwana Samatta,32.78,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_0ozg7W,SecondHalf,64,,96.8,37.51,0.09,0.08,AttemptSaved,False,FromCorner,Header,True,True,Issa Soumaré,34.53,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_05PCYM,SecondHalf,71,,85.92,33.77,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Jonathan Ikoné,36.59,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_25XMJa,SecondHalf,79,,94,34,0.79,0,Miss,False,Penalty,RightFoot,True,False,Issa Soumaré,28.54,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_0nr596,SecondHalf,81,,98.34,33.77,0.35,0,Miss,False,RegularPlay,OtherBodyParts,True,False,Alimami Gory,36.59,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_3iAQqZ,SecondHalf,87,,97.67,38.79,0.36,0,Miss,False,RegularPlay,RightFoot,True,False,Alimami Gory,39.63,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_2ypqgu,SecondHalf,88,,81.36,23.86,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Younes Namli,28.71,False
+m_1l7Thp,2025-12-07,Le Havre,away,for,t_0LMnwp,s_1dtSOC,SecondHalf,90,3,89.9,42.58,0.06,0.03,AttemptSaved,False,RegularPlay,RightFoot,True,True,Nouha Dicko,34.08,False
+m_1l7Thp,2025-12-07,Le Havre,away,against,t_4BCeSu,s_1yFbVT,SecondHalf,90,3,92.7,50.24,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Issa Soumaré,34.84,False
+m_1OYFrU,2025-12-13,Toulouse,home,for,t_0LMnwp,s_2dTPQ1,FirstHalf,1,,75.16,22.53,0.02,0.22,AttemptSaved,False,FastBreak,LeftFoot,False,True,Ilan Kebbal,36.36,False
+m_1OYFrU,2025-12-13,Toulouse,home,for,t_0LMnwp,s_4fNJpF,FirstHalf,5,,54.94,20.78,0.01,0,Miss,False,FastBreak,LeftFoot,False,False,Vincent Marchetti,43.37,False
+m_1OYFrU,2025-12-13,Toulouse,home,against,t_3t6spd,s_29gCjS,FirstHalf,13,,91.9,36.06,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Santiago Hidalgo,41.6,False
+m_1OYFrU,2025-12-13,Toulouse,home,against,t_3t6spd,s_0wxFsU,FirstHalf,15,,96.41,46.03,0.15,0,Miss,False,FastBreak,LeftFoot,True,False,Emersonn,39.04,False
+m_1OYFrU,2025-12-13,Toulouse,home,against,t_3t6spd,s_32VlZp,FirstHalf,19,,94,34,0.79,0.85,AttemptSaved,False,Penalty,RightFoot,True,True,Djibril Sidibé,36.82,False
+m_1OYFrU,2025-12-13,Toulouse,home,for,t_0LMnwp,s_3nwvA2,FirstHalf,26,,93.7,28.96,0.02,0,Miss,False,FromCorner,Header,True,False,Adama Camara,44,False
+m_1OYFrU,2025-12-13,Toulouse,home,against,t_3t6spd,s_0vVfjQ,FirstHalf,29,,101.49,32.93,0.75,0.99,Goal,True,RegularPlay,RightFoot,True,True,Santiago Hidalgo,33.77,False
+m_1OYFrU,2025-12-13,Toulouse,home,against,t_3t6spd,s_2jQShJ,FirstHalf,37,,91.2,38.7,0.17,0.44,Goal,True,RegularPlay,RightFoot,True,True,Yann Gboho,31.87,False
+m_1OYFrU,2025-12-13,Toulouse,home,for,t_0LMnwp,s_0WtVt2,FirstHalf,40,,82.71,25.88,0.02,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Jonathan Ikoné,35.6,False
+m_1OYFrU,2025-12-13,Toulouse,home,for,t_0LMnwp,s_195Y9T,FirstHalf,43,,87,31.41,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Adama Camara,33.47,False
+m_1OYFrU,2025-12-13,Toulouse,home,for,t_0LMnwp,s_3y6sk8,FirstHalf,44,,85.17,42.58,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Ilan Kebbal,26.4,False
+m_1OYFrU,2025-12-13,Toulouse,home,for,t_0LMnwp,s_06ZQPt,SecondHalf,48,,98.73,30.49,0.21,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Jonathan Ikoné,32.47,False
+m_1OYFrU,2025-12-13,Toulouse,home,for,t_0LMnwp,s_0vOA2h,SecondHalf,53,,87.32,30.32,0.09,0,Miss,False,FastBreak,RightFoot,False,False,Adama Camara,42.35,False
+m_1OYFrU,2025-12-13,Toulouse,home,for,t_0LMnwp,s_3IliJT,SecondHalf,62,,94.77,39.04,0.03,0,AttemptSaved,False,RegularPlay,Header,True,False,Vincent Marchetti,34.61,False
+m_1OYFrU,2025-12-13,Toulouse,home,against,t_3t6spd,s_3hiBp5,SecondHalf,69,,95.06,28.96,0.57,0.35,Goal,True,RegularPlay,RightFoot,True,True,Yann Gboho,33.54,False
+m_1OYFrU,2025-12-13,Toulouse,home,against,t_3t6spd,s_13quWU,SecondHalf,90,3,92.8,32.86,0.03,0,Miss,False,RegularPlay,Header,True,False,Noah Edjouma,5.71,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_1GfgfZ,FirstHalf,3,,79.67,26.77,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Vítinha,29.13,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,for,t_0LMnwp,s_1wnQW1,FirstHalf,4,,80.01,38.12,0.02,0,Miss,False,FromCorner,LeftFoot,False,False,Alimami Gory,24.49,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_2MBCoR,FirstHalf,16,,77.19,43.86,0.02,0,Miss,False,FromCorner,LeftFoot,False,False,Nuno Mendes,34.69,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_3Xv48m,FirstHalf,23,,87.86,20.43,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ousmane Dembélé,36.14,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_4Wym7F,FirstHalf,29,,91.3,13.12,0.04,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Nuno Mendes,34.53,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_0tj0Ti,FirstHalf,31,,102.53,22.81,0.05,0.06,AttemptSaved,False,RegularPlay,RightFoot,True,True,Senny Mayulu,34,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_1ePejN,FirstHalf,32,,84.62,20.99,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Ousmane Dembélé,45.61,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_1z0SkH,FirstHalf,36,,92,46.87,0.02,0.04,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Fabián Ruiz,35.3,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_45Gx4C,FirstHalf,40,,91.3,48.27,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Désiré Doué,27.95,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_34gBqa,FirstHalf,41,,86.14,34.61,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Senny Mayulu,47.85,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_1uzAWi,FirstHalf,43,,97.18,26.86,0.03,0,AttemptSaved,False,FromCorner,Header,True,False,João Neves,35.83,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_0eXHHh,FirstHalf,43,,91,45.61,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Désiré Doué,32.02,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_00kNy4,FirstHalf,45,0,94.96,38.12,0.59,0.84,Goal,True,RegularPlay,RightFoot,True,True,Désiré Doué,34.76,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_369gyh,FirstHalf,45,2,95.74,13.18,0.02,0.02,AttemptSaved,False,FromCorner,RightFoot,False,True,Désiré Doué,34.61,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_2LUGIf,FirstHalf,45,2,97.76,31.71,0.23,0,Miss,False,FromCorner,LeftFoot,True,False,Fabián Ruiz,46.66,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_3BtBJK,FirstHalf,45,2,84.85,42.87,0.03,0,Miss,False,FromCorner,LeftFoot,False,False,Nuno Mendes,30.34,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_47LbrT,FirstHalf,45,4,97.67,35.98,0.09,0,Miss,False,FromCorner,Header,True,False,Willian Pacho,38.2,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,for,t_0LMnwp,s_3tTRfn,SecondHalf,51,,94,34,0.79,0.72,Goal,True,Penalty,RightFoot,True,True,Willem Geubbels,31.1,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_0jpi9K,SecondHalf,53,,89.9,20.15,0.03,0.17,Goal,True,RegularPlay,LeftFoot,True,True,Ousmane Dembélé,32.4,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,for,t_0LMnwp,s_3Ulh5O,SecondHalf,63,,81.36,33.24,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Adama Camara,30.49,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_1cjX3N,SecondHalf,67,,97.18,47.43,0.05,0.03,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Nuno Mendes,34.23,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_3uKdMM,SecondHalf,67,,101.87,33.16,0.32,0,Miss,False,FromCorner,OtherBodyParts,True,False,Willian Pacho,1.57,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,for,t_0LMnwp,s_2mFkMS,SecondHalf,77,,95.35,29.72,0.04,0.07,AttemptSaved,False,RegularPlay,Header,True,True,Willem Geubbels,36.14,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,for,t_0LMnwp,s_2FavvO,SecondHalf,77,,92.1,37.86,0.11,0.1,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vincent Marchetti,35.45,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,against,t_41iFW3,s_2C3p3D,SecondHalf,79,,77.75,23.37,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Senny Mayulu,66.69,False
+m_2mv3m6,2026-01-04,Paris Saint-Germain,away,for,t_0LMnwp,s_0z5ErB,SecondHalf,90,6,77.87,43.51,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Mathieu Cafaro,42.76,False
+m_174M82,2026-01-18,Nantes,away,for,t_0LMnwp,s_1Cp3iZ,FirstHalf,6,,96.8,30.87,0.12,0.31,AttemptSaved,False,FromCorner,Header,True,True,Timothée Kolodziejczak,34.76,False
+m_174M82,2026-01-18,Nantes,away,for,t_0LMnwp,s_1MEumy,FirstHalf,6,,86.67,31.71,0.04,0.16,Goal,True,RegularPlay,LeftFoot,False,True,Ilan Kebbal,31.71,False
+m_174M82,2026-01-18,Nantes,away,for,t_0LMnwp,s_2agXSd,FirstHalf,17,,82.48,32.86,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Maxime Lopez,33.7,False
+m_174M82,2026-01-18,Nantes,away,for,t_0LMnwp,s_2gxPvy,FirstHalf,19,,81.81,20.99,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Ilan Kebbal,44.91,False
+m_174M82,2026-01-18,Nantes,away,for,t_0LMnwp,s_2G5VFu,FirstHalf,24,,94.96,42.06,0.02,0,Miss,False,RegularPlay,Header,True,False,Alimami Gory,42.87,False
+m_174M82,2026-01-18,Nantes,away,against,t_0JtwBe,s_4OKLlg,FirstHalf,30,,77.87,32.25,0.05,0,Miss,False,FreeKick,RightFoot,False,False,Matthis Abline,28.71,False
+m_174M82,2026-01-18,Nantes,away,against,t_0JtwBe,s_28MnCF,FirstHalf,44,,77.98,30.27,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Ibrahima Sissoko,33.54,False
+m_174M82,2026-01-18,Nantes,away,against,t_0JtwBe,s_3I7XqG,FirstHalf,45,0,91.1,31.79,0.07,0,Miss,False,RegularPlay,LeftFoot,True,False,Johann Lepenant,40.89,False
+m_174M82,2026-01-18,Nantes,away,against,t_0JtwBe,s_3Zce4V,SecondHalf,50,,94.96,23.58,0.18,0.76,Goal,True,RegularPlay,RightFoot,True,True,Matthis Abline,31.41,False
+m_174M82,2026-01-18,Nantes,away,for,t_0LMnwp,s_3VcwbA,SecondHalf,58,,91.3,15.52,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Hamari Traoré,34.31,False
+m_174M82,2026-01-18,Nantes,away,for,t_0LMnwp,s_3Qcwyp,SecondHalf,63,,92.1,16.71,0.02,0,AttemptSaved,False,SetPiece,LeftFoot,True,False,Ilan Kebbal,35.14,False
+m_174M82,2026-01-18,Nantes,away,for,t_0LMnwp,s_1BqAmG,SecondHalf,78,,100.45,37.76,0.45,0.98,Goal,True,RegularPlay,RightFoot,True,True,Luca Koleosho,36.75,False
+m_174M82,2026-01-18,Nantes,away,for,t_0LMnwp,s_4XTzZp,SecondHalf,83,,76.63,27.28,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Jean-Philippe Krasso,35.53,False
+m_174M82,2026-01-18,Nantes,away,for,t_0LMnwp,s_3ixiyD,SecondHalf,84,,83.27,43.86,0.03,0,AttemptSaved,False,SetPiece,LeftFoot,False,False,Vincent Marchetti,35.45,False
+m_174M82,2026-01-18,Nantes,away,against,t_0JtwBe,s_0RJ5U5,SecondHalf,90,2,82.94,14.26,0.01,0,Miss,False,RegularPlay,LeftFoot,False,False,Amady Camara,45.96,False
+m_2vZ4AG,2026-01-25,Angers,home,against,t_0ZkdUF,s_1VoIqd,FirstHalf,5,,90.7,36.52,0.12,0,Miss,False,RegularPlay,RightFoot,True,False,Amine Sbaï,22.74,False
+m_2vZ4AG,2026-01-25,Angers,home,against,t_0ZkdUF,s_2NfB2a,FirstHalf,12,,73.25,39.21,0.02,0.1,AttemptSaved,False,RegularPlay,RightFoot,False,True,Yassin Belkhdim,32.55,False
+m_2vZ4AG,2026-01-25,Angers,home,for,t_0LMnwp,s_2ygsv6,FirstHalf,16,,91.4,20.5,0.06,0,Miss,False,FastBreak,LeftFoot,True,False,Ilan Kebbal,41.14,False
+m_2vZ4AG,2026-01-25,Angers,home,for,t_0LMnwp,s_37vjk5,FirstHalf,41,,91.9,33.31,0.08,0,Miss,False,RegularPlay,LeftFoot,True,False,Jean-Philippe Krasso,35.37,False
+m_2vZ4AG,2026-01-25,Angers,home,for,t_0LMnwp,s_32qACw,FirstHalf,42,,96.89,29.21,0.05,0,AttemptSaved,False,RegularPlay,Header,True,False,Alimami Gory,34.15,False
+m_2vZ4AG,2026-01-25,Angers,home,for,t_0LMnwp,s_1LjKYf,SecondHalf,52,,88.8,33.92,0.11,0.06,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Adama Camara,34.23,False
+m_2vZ4AG,2026-01-25,Angers,home,against,t_0ZkdUF,s_2wVLAo,SecondHalf,62,,94.58,29.88,0.16,0,Miss,False,ThrowInSetPiece,LeftFoot,True,False,Jim Allevinah,28.2,False
+m_2vZ4AG,2026-01-25,Angers,home,against,t_0ZkdUF,s_1D5i39,SecondHalf,63,,100.16,32.7,0.23,0,AttemptSaved,False,SetPiece,Header,True,False,Prosper Peter,33.31,False
+m_2vZ4AG,2026-01-25,Angers,home,against,t_0ZkdUF,s_1Y8nA1,SecondHalf,73,,91.6,24,0.03,0,Post,False,RegularPlay,LeftFoot,True,False,Jim Allevinah,37.13,False
+m_2vZ4AG,2026-01-25,Angers,home,for,t_0LMnwp,s_4Os4mP,SecondHalf,78,,85.82,48.7,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Otávio,26.4,False
+m_2vZ4AG,2026-01-25,Angers,home,for,t_0LMnwp,s_0p4gZW,SecondHalf,79,,93.6,21.83,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Jonathan Ikoné,34.92,False
+m_2vZ4AG,2026-01-25,Angers,home,for,t_0LMnwp,s_0kO3wv,SecondHalf,86,,84.62,34.08,0.1,0,Post,False,RegularPlay,RightFoot,False,False,Luca Koleosho,30.28,False
+m_2vZ4AG,2026-01-25,Angers,home,for,t_0LMnwp,s_4XN1hH,SecondHalf,86,,98.25,34.92,0.31,0,Miss,False,ThrowInSetPiece,LeftFoot,True,False,Willem Geubbels,27.78,False
+m_2vZ4AG,2026-01-25,Angers,home,against,t_0ZkdUF,s_1UDwzo,SecondHalf,89,,79.33,33.77,0.03,0,Miss,False,IndividualPlay,RightFoot,False,False,Carlens Arcus,42.7,False
+m_2vZ4AG,2026-01-25,Angers,home,against,t_0ZkdUF,s_1bTgnD,SecondHalf,90,3,89.8,23.23,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Louis Mouton,35.07,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_3kfE3K,FirstHalf,2,,80.35,42.93,0.02,0,AttemptSaved,False,IndividualPlay,RightFoot,False,False,Pierre-Emile Højbjerg,32.02,False
+m_0LFqG8,2026-01-31,Marseille,home,for,t_0LMnwp,s_4Kuym6,FirstHalf,3,,48.64,30.27,0.01,0,Miss,False,FastBreak,LeftFoot,False,False,Jean-Philippe Krasso,46.8,False
+m_0LFqG8,2026-01-31,Marseille,home,for,t_0LMnwp,s_1CVUYA,FirstHalf,9,,89.5,18.32,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Ilan Kebbal,36.52,False
+m_0LFqG8,2026-01-31,Marseille,home,for,t_0LMnwp,s_4IqtIJ,FirstHalf,9,,93.8,40.55,0.02,0.14,AttemptSaved,False,FromCorner,Header,True,True,Otávio,31.71,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_17xGLi,FirstHalf,15,,102.53,39.55,0.12,0,Miss,False,FromCorner,Header,True,False,Mason Greenwood,38.45,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_3SbmUP,FirstHalf,15,,97.76,33.62,0.09,0,Miss,False,FromCorner,Header,True,False,Leonardo Balerdi,41.48,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_1MzjzV,FirstHalf,15,,95.06,32.55,0.05,0.13,AttemptSaved,False,FromCorner,Header,True,True,Leonardo Balerdi,31.64,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_2ZF5mL,FirstHalf,18,,94,34,0.79,0.9,Goal,True,Penalty,RightFoot,True,True,Mason Greenwood,37.05,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_1hQ9nI,FirstHalf,22,,92.6,24.84,0.06,0.07,AttemptSaved,False,RegularPlay,RightFoot,True,True,Timothy Weah,32.55,False
+m_0LFqG8,2026-01-31,Marseille,home,for,t_0LMnwp,s_0p2lhn,FirstHalf,26,,96.22,35.75,0.13,0,Miss,False,RegularPlay,LeftFoot,True,False,Jean-Philippe Krasso,36.75,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_4NkSkU,FirstHalf,38,,92.2,40.22,0.1,0,Miss,False,RegularPlay,LeftFoot,True,False,Ethan Nwaneri,39.88,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_3SCEF7,FirstHalf,40,,94.39,48.48,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Ethan Nwaneri,32.02,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_2FETEJ,FirstHalf,40,,84.85,19.09,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Timothy Weah,34.08,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_1LeROf,FirstHalf,41,,96.32,45.61,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Mason Greenwood,31.87,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_0KkzOr,FirstHalf,45,0,92.3,31.71,0.03,0,Miss,False,SetPiece,Header,True,False,Nayef Aguerd,25.82,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_3Q4UXW,SecondHalf,49,,91.1,33.47,0.15,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Ethan Nwaneri,32.09,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_1xo48Q,SecondHalf,49,,92.9,46.45,0.02,0,Miss,False,RegularPlay,RightFoot,True,False,Igor Paixão,29.13,False
+m_0LFqG8,2026-01-31,Marseille,home,for,t_0LMnwp,s_1HMTlz,SecondHalf,52,,88.5,24.42,0.04,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Marshall Munetsi,33.85,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_3jgUC5,SecondHalf,53,,102.53,36.75,0.85,0.99,Goal,True,RegularPlay,RightFoot,True,True,Pierre-Emerick Aubameyang,35.91,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_2lSF8R,SecondHalf,62,,75.84,46.45,0.03,0,Miss,False,FreeKick,RightFoot,False,False,Pierre-Emile Højbjerg,22.95,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_0KBQhD,SecondHalf,73,,92.9,21.55,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Mason Greenwood,34.31,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_3D2htu,SecondHalf,74,,96.7,30.72,0.05,0,Post,False,FromCorner,Header,True,False,Leonardo Balerdi,37.73,False
+m_0LFqG8,2026-01-31,Marseille,home,for,t_0LMnwp,s_3CYSjC,SecondHalf,76,,94.19,49.47,0.03,0.18,AttemptSaved,False,RegularPlay,RightFoot,True,True,Luca Koleosho,36.21,False
+m_0LFqG8,2026-01-31,Marseille,home,for,t_0LMnwp,s_1t5Mgo,SecondHalf,76,,96.89,34.53,0.16,0,Miss,False,FromCorner,Header,True,False,Marshall Munetsi,21.76,False
+m_0LFqG8,2026-01-31,Marseille,home,for,t_0LMnwp,s_1dYmnH,SecondHalf,82,,96.8,32.4,0.22,0.74,Goal,True,SetPiece,Header,True,True,Jonathan Ikoné,31.41,False
+m_0LFqG8,2026-01-31,Marseille,home,against,t_2s2eyG,s_3R8Z0c,SecondHalf,90,1,90.7,37.73,0.15,0,Miss,False,RegularPlay,RightFoot,True,False,Amine Gouiri,34.46,False
+m_0LFqG8,2026-01-31,Marseille,home,for,t_0LMnwp,s_1atA6r,SecondHalf,90,4,94,34,0.79,0.99,Goal,True,Penalty,LeftFoot,True,True,Ilan Kebbal,36.21,False
+m_1iGtHo,2026-02-08,Auxerre,away,for,t_0LMnwp,s_2EOz0p,FirstHalf,7,,96.22,38.87,0.08,0.13,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Ilan Kebbal,33.39,False
+m_1iGtHo,2026-02-08,Auxerre,away,for,t_0LMnwp,s_15jjF3,FirstHalf,11,,94.68,23.44,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Alimami Gory,45.61,False
+m_1iGtHo,2026-02-08,Auxerre,away,for,t_0LMnwp,s_1sYUqT,FirstHalf,20,,92.3,16.99,0.03,0.18,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Ilan Kebbal,31.87,False
+m_1iGtHo,2026-02-08,Auxerre,away,for,t_0LMnwp,s_1gxs7M,FirstHalf,20,,101.59,30.65,0.23,0.58,AttemptSaved,False,RegularPlay,Header,True,True,Ciro Immobile,32.55,False
+m_1iGtHo,2026-02-08,Auxerre,away,for,t_0LMnwp,s_0mMTd8,FirstHalf,30,,76.4,28.29,0.01,0,Miss,False,FromCorner,RightFoot,False,False,Moses Simon,40.47,False
+m_1iGtHo,2026-02-08,Auxerre,away,against,t_2Vc7mg,s_3J7hBH,FirstHalf,40,,95.45,27.87,0.47,0.39,AttemptSaved,False,RegularPlay,RightFoot,True,True,Lamine Sy,32.7,False
+m_1iGtHo,2026-02-08,Auxerre,away,against,t_2Vc7mg,s_1n5kPb,SecondHalf,46,,93.3,42.47,0.05,0.02,AttemptSaved,False,RegularPlay,RightFoot,True,True,Lassine Sinayoko,33.7,False
+m_1iGtHo,2026-02-08,Auxerre,away,against,t_2Vc7mg,s_3Pgiv9,SecondHalf,52,,85.39,34.61,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Josué Casimir,34.31,False
+m_1iGtHo,2026-02-08,Auxerre,away,against,t_2Vc7mg,s_0hy2Af,SecondHalf,55,,92.1,46.59,0.02,0,Miss,False,RegularPlay,LeftFoot,True,False,Lassine Sinayoko,39.21,False
+m_1iGtHo,2026-02-08,Auxerre,away,against,t_2Vc7mg,s_0xKdwD,SecondHalf,65,,101.97,42.93,0.03,0,Miss,False,RegularPlay,Header,True,False,Danny Namaso,34.31,False
+m_1iGtHo,2026-02-08,Auxerre,away,for,t_0LMnwp,s_4He9oo,SecondHalf,69,,90.7,33.47,0.16,0.21,AttemptSaved,False,FastBreak,LeftFoot,True,True,Jonathan Ikoné,35.14,False
+m_1iGtHo,2026-02-08,Auxerre,away,against,t_2Vc7mg,s_0j005M,SecondHalf,72,,91.1,43.04,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Lassine Sinayoko,35.83,False
+m_1iGtHo,2026-02-08,Auxerre,away,against,t_2Vc7mg,s_0knK3b,SecondHalf,74,,86.89,41.48,0.03,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Danny Namaso,33.92,False
+m_1iGtHo,2026-02-08,Auxerre,away,against,t_2Vc7mg,s_2TJRRH,SecondHalf,74,,98.44,37.78,0.1,0,Miss,False,FromCorner,Header,True,False,Lassine Sinayoko,26.4,False
+m_1iGtHo,2026-02-08,Auxerre,away,against,t_2Vc7mg,s_49sq33,SecondHalf,81,,97.38,29.88,0.05,0,Miss,False,FromCorner,Header,True,False,Sékou Mara,24.14,False
+m_1iGtHo,2026-02-08,Auxerre,away,against,t_2Vc7mg,s_1DtA7d,SecondHalf,83,,78.54,27.87,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Danny Namaso,34.23,False
+m_1iGtHo,2026-02-08,Auxerre,away,for,t_0LMnwp,s_3jd1rF,SecondHalf,87,,95.54,38.45,0.19,0,Miss,False,RegularPlay,LeftFoot,True,False,Jean-Philippe Krasso,41.77,False
+m_1iGtHo,2026-02-08,Auxerre,away,against,t_2Vc7mg,s_1VzEJj,SecondHalf,90,4,84.06,42.76,0.08,0,Miss,False,FreeKick,RightFoot,False,False,Lasso Coulibaly,34.61,False
+m_1iGtHo,2026-02-08,Auxerre,away,against,t_2Vc7mg,s_1q8sF1,SecondHalf,90,6,101.4,23.58,0.01,0,Miss,False,FromCorner,Header,True,False,Lassine Sinayoko,35.07,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_1DvDtU,FirstHalf,8,,90.8,31.71,0.18,0.14,AttemptSaved,False,RegularPlay,RightFoot,True,True,Florian Thauvin,34.23,False
+m_1DRPlo,2026-02-14,Lens,home,for,t_0LMnwp,s_1KXH8v,FirstHalf,10,,91.3,37.68,0.13,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Ilan Kebbal,33.47,False
+m_1DRPlo,2026-02-14,Lens,home,for,t_0LMnwp,s_4YSFRW,FirstHalf,10,,77.3,40.39,0.01,0.14,AttemptSaved,False,RegularPlay,RightFoot,False,True,Maxime Lopez,35.68,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_3bUUOt,FirstHalf,13,,96.61,24.96,0.1,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Florian Thauvin,36.36,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_2OHH5H,FirstHalf,13,,101.02,35.45,0.42,0,Post,False,FastBreak,RightFoot,True,False,Wesley Saïd,37.72,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_1qqncK,FirstHalf,13,,102.34,37.58,0.37,0,Miss,False,FastBreak,RightFoot,True,False,Odsonne Édouard,40.64,False
+m_1DRPlo,2026-02-14,Lens,home,for,t_0LMnwp,s_4PhQ6k,FirstHalf,16,,74.04,49.19,0.01,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Otávio,32.7,False
+m_1DRPlo,2026-02-14,Lens,home,for,t_0LMnwp,s_3PsePa,FirstHalf,23,,91.9,32.47,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Ciro Immobile,31.48,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_2A8ylc,FirstHalf,24,,92.2,36.59,0.17,0.82,Goal,True,RegularPlay,RightFoot,True,True,Wesley Saïd,30.65,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_2jqqrH,FirstHalf,31,,91.5,38.87,0.19,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Wesley Saïd,32.86,False
+m_1DRPlo,2026-02-14,Lens,home,for,t_0LMnwp,s_03IJqr,FirstHalf,33,,86.35,35.14,0.07,0.22,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Marshall Munetsi,35.98,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_0FDuwI,FirstHalf,38,,89.9,36.75,0.11,0.7,Goal,True,RegularPlay,RightFoot,True,True,Wesley Saïd,36.97,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_2dJbLM,FirstHalf,45,3,93.5,31.56,0.02,0,AttemptSaved,False,FromCorner,Header,True,False,Matthieu Udol,36.36,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_0ezFHi,FirstHalf,45,1,100.92,24.42,0.02,0,AttemptSaved,False,FromCorner,Header,True,False,Wesley Saïd,32.25,False
+m_1DRPlo,2026-02-14,Lens,home,for,t_0LMnwp,s_0xvtEf,SecondHalf,51,,77.53,51.85,0.01,0.17,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Otávio,36.82,False
+m_1DRPlo,2026-02-14,Lens,home,for,t_0LMnwp,s_0DINQe,SecondHalf,55,,81.36,46.87,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Ciro Immobile,28.54,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_19i6qb,SecondHalf,58,,94,34,0.79,0.85,Goal,True,Penalty,LeftFoot,True,True,Florian Thauvin,31.87,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_145WdO,SecondHalf,63,,97.09,48.41,0.06,0,Miss,False,RegularPlay,LeftFoot,True,False,Matthieu Udol,39.21,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_2wQ7b9,SecondHalf,68,,101.68,31.71,0.6,0,Miss,False,RegularPlay,Header,True,False,Odsonne Édouard,32.17,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_3mCSDA,SecondHalf,69,,90.5,47.01,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Allan Saint-Maximin,36.29,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_2u1x9a,SecondHalf,71,,98.05,38.45,0.05,0,Post,False,FromCorner,Header,True,False,Malang Sarr,30.29,False
+m_1DRPlo,2026-02-14,Lens,home,for,t_0LMnwp,s_1BHSii,SecondHalf,76,,84.51,31.56,0.07,0.27,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Ilan Kebbal,36.82,False
+m_1DRPlo,2026-02-14,Lens,home,for,t_0LMnwp,s_0cQqdN,SecondHalf,77,,84.51,47.57,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Vincent Marchetti,41.89,False
+m_1DRPlo,2026-02-14,Lens,home,for,t_0LMnwp,s_0SkQe3,SecondHalf,79,,85.49,49.75,0.03,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Moses Simon,33.08,False
+m_1DRPlo,2026-02-14,Lens,home,for,t_0LMnwp,s_3EHCKd,SecondHalf,80,,91.3,37.78,0.13,0.34,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Jean-Philippe Krasso,32.02,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_0pEVYH,SecondHalf,85,,90.4,45.61,0.01,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Allan Saint-Maximin,35.6,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_1BzXSX,SecondHalf,90,0,90.4,28.29,0.14,0.64,Goal,True,RegularPlay,RightFoot,True,True,Rayan Fofana,36.67,False
+m_1DRPlo,2026-02-14,Lens,home,against,t_38NVJO,s_3GXcOk,SecondHalf,90,5,95.74,36.14,0.65,0.92,Goal,True,FastBreak,LeftFoot,True,True,Rayan Fofana,36.97,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_4FqMWh,FirstHalf,6,,97.28,39.8,0.2,0.36,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Pape Demba Diop,35.75,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_2Ij5wm,FirstHalf,9,,95.74,43.04,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Emersonn,33.77,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_1FCP0T,FirstHalf,15,,84.06,37.73,0.05,0.21,AttemptSaved,False,IndividualPlay,RightFoot,False,True,Cristian Cásseres,31.64,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_13Qmdc,FirstHalf,15,,95.35,33.47,0.03,0,Miss,False,FromCorner,Header,True,False,Charlie Cresswell,29.97,False
+m_0QM0r0,2026-02-21,Toulouse,away,for,t_0LMnwp,s_4c9PMj,FirstHalf,30,,81.36,29.72,0.05,0.14,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Ilan Kebbal,32.02,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_1Bo8jj,FirstHalf,34,,86.57,30.3,0.03,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Dayann Méthalie,33.62,False
+m_0QM0r0,2026-02-21,Toulouse,away,for,t_0LMnwp,s_1QANts,FirstHalf,39,,97.09,28.79,0.65,0.26,Goal,True,RegularPlay,RightFoot,True,True,Marshall Munetsi,36.44,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_23m31C,FirstHalf,41,,96.89,30.95,0.52,0.31,AttemptSaved,False,RegularPlay,RightFoot,True,True,Emersonn,30.65,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_1ZKuKa,SecondHalf,50,,78.77,33.85,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Yann Gboho,40.05,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_308XMp,SecondHalf,53,,88.18,44.84,0.07,0,AttemptSaved,False,IndividualPlay,LeftFoot,False,False,Yann Gboho,34.69,False
+m_0QM0r0,2026-02-21,Toulouse,away,for,t_0LMnwp,s_42ERa3,SecondHalf,53,,78.54,35.98,0.01,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Pierre Lees-Melou,34.92,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_32P2qs,SecondHalf,56,,81.7,50.59,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Cristian Cásseres,35.53,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_1PQ6hl,SecondHalf,57,,100.83,33.7,0.26,0.31,AttemptSaved,False,FromCorner,LeftFoot,True,True,Yann Gboho,33.62,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_3yUuJD,SecondHalf,57,,100.92,36.75,0.19,0,AttemptSaved,False,FromCorner,Header,True,False,Charlie Cresswell,35.68,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_1yqoKp,SecondHalf,60,,93,47.92,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Yann Gboho,34.76,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_0NIskj,SecondHalf,61,,86.46,33.77,0.08,0.19,AttemptSaved,False,FromCorner,RightFoot,False,True,Pape Demba Diop,36.21,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_1UowrZ,SecondHalf,65,,91.3,35.98,0.03,0.05,AttemptSaved,False,SetPiece,LeftFoot,True,True,Santiago Hidalgo,34.99,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_2Xhfss,SecondHalf,66,,99.21,41.71,0.11,0,Miss,False,RegularPlay,Header,True,False,Jacen Russell-Rowe,39.46,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_1lFVB6,SecondHalf,71,,87.53,29.8,0.07,0,Miss,False,RegularPlay,RightFoot,False,False,Pape Demba Diop,48.84,False
+m_0QM0r0,2026-02-21,Toulouse,away,for,t_0LMnwp,s_43flka,SecondHalf,73,,87.43,29.38,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Pierre Lees-Melou,33.85,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_3e6Alx,SecondHalf,74,,80.46,42.47,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Cristian Cásseres,35.3,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_3TFx6z,SecondHalf,75,,84.17,38.28,0.03,0.03,AttemptSaved,False,FromCorner,RightFoot,False,True,Julián Vignolo,34.61,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_0UBkOG,SecondHalf,79,,84.74,24.9,0.08,0.43,AttemptSaved,False,FreeKick,RightFoot,False,True,Pape Demba Diop,37.13,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_30q2QN,SecondHalf,80,,101.78,23.44,0.04,0.08,AttemptSaved,False,RegularPlay,RightFoot,True,True,Santiago Hidalgo,32.4,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_134NRT,SecondHalf,81,,94.68,46.17,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Santiago Hidalgo,36.21,False
+m_0QM0r0,2026-02-21,Toulouse,away,for,t_0LMnwp,s_1yKV4B,SecondHalf,86,,89.9,35.3,0.11,0,Miss,False,FastBreak,LeftFoot,True,False,Jean-Philippe Krasso,39.21,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_0e8jn3,SecondHalf,87,,101.4,26.17,0.04,0,Miss,False,FromCorner,Header,True,False,Santiago Hidalgo,54.23,False
+m_0QM0r0,2026-02-21,Toulouse,away,against,t_3t6spd,s_2W8MHU,SecondHalf,87,,102.53,35.45,0.87,0.99,Goal,True,FromCorner,RightFoot,True,True,Julián Vignolo,35.98,False
+m_4KI7dC,2026-03-01,Nice,home,against,t_0QUJ2Y,s_3d9p7x,FirstHalf,3,,98.92,35.53,0.39,0,Miss,False,RegularPlay,RightFoot,True,False,Tom Louchet,39.29,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_4fB9pG,FirstHalf,8,,82.37,32.02,0.02,0,Miss,False,FromCorner,RightFoot,False,False,Pierre Lees-Melou,33.92,False
+m_4KI7dC,2026-03-01,Nice,home,against,t_0QUJ2Y,s_0djmns,FirstHalf,10,,90.8,36.75,0.01,0,AttemptSaved,False,FromCorner,Header,True,False,Mohamed-Ali Cho,35.22,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_0czruB,FirstHalf,13,,90.6,46.66,0.04,0.21,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ciro Immobile,32.32,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_2G0Nop,FirstHalf,26,,102.63,38.2,0.41,0.41,Goal,True,RegularPlay,LeftFoot,True,True,Marshall Munetsi,35.75,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_4J5PqO,FirstHalf,26,,86.57,50.59,0.01,0.12,AttemptSaved,False,RegularPlay,RightFoot,False,True,Moses Simon,37.36,False
+m_4KI7dC,2026-03-01,Nice,home,against,t_0QUJ2Y,s_4daXpy,FirstHalf,35,,96.61,34.31,0.07,0,AttemptSaved,False,SetPiece,Header,True,False,Kojo Peprah Oppong,34.15,False
+m_4KI7dC,2026-03-01,Nice,home,against,t_0QUJ2Y,s_29iRDS,FirstHalf,36,,99.88,30.26,0.47,0.47,AttemptSaved,False,RegularPlay,RightFoot,True,True,Kojo Peprah Oppong,34.76,False
+m_4KI7dC,2026-03-01,Nice,home,against,t_0QUJ2Y,s_0ikRHD,FirstHalf,36,,90.2,23.02,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Jonathan Clauss,34.99,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_3tnUxt,SecondHalf,51,,86.14,47.43,0.04,0,Miss,False,IndividualPlay,LeftFoot,False,False,Ilan Kebbal,38.62,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_3MZQY6,SecondHalf,52,,81.02,39.55,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Jonathan Ikoné,35.91,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_1btg8v,SecondHalf,52,,86.57,31.56,0.07,0.23,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Pierre Lees-Melou,36.44,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_0dyysh,SecondHalf,60,,91.4,35.91,0.08,0,Miss,False,FromCorner,RightFoot,True,False,Moses Simon,25.13,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_1BRrX5,SecondHalf,60,,97.18,32.55,0.21,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Marshall Munetsi,32.86,False
+m_4KI7dC,2026-03-01,Nice,home,against,t_0QUJ2Y,s_3zXKaf,SecondHalf,62,,79.89,31.1,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Morgan Sanson,31.1,False
+m_4KI7dC,2026-03-01,Nice,home,against,t_0QUJ2Y,s_29KdwV,SecondHalf,63,,95.25,36.9,0.07,0.04,AttemptSaved,False,FromCorner,LeftFoot,True,True,Mohamed-Ali Cho,33.85,False
+m_4KI7dC,2026-03-01,Nice,home,against,t_0QUJ2Y,s_2uOMkG,SecondHalf,68,,91.2,24.49,0.07,0.12,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Jonathan Clauss,32.02,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_20aCPa,SecondHalf,70,,92.2,42.47,0.1,0.06,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Jean-Philippe Krasso,33.7,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_2thNDz,SecondHalf,71,,85.92,46.31,0.02,0,Miss,False,FromCorner,LeftFoot,False,False,Pierre Lees-Melou,39.46,False
+m_4KI7dC,2026-03-01,Nice,home,against,t_0QUJ2Y,s_4QD0CL,SecondHalf,73,,92.1,15.94,0.02,0,Miss,False,FromCorner,LeftFoot,True,False,Gabin Bernardeau,41.31,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_1Ur44n,SecondHalf,78,,91.1,23.72,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Jonathan Ikoné,34.92,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_3wimCy,SecondHalf,85,,92.2,22.74,0.07,0,Post,False,RegularPlay,LeftFoot,True,False,Jean-Philippe Krasso,30.27,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_3rHyZA,SecondHalf,86,,77.53,33.16,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Jean-Philippe Krasso,35.07,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_3dbRyB,SecondHalf,87,,77.64,36.9,0.05,0.38,AttemptSaved,False,FreeKick,RightFoot,False,True,Pierre Lees-Melou,37.05,False
+m_4KI7dC,2026-03-01,Nice,home,for,t_0LMnwp,s_1sxJJt,SecondHalf,88,,85.49,25.19,0.03,0,Miss,False,FromCorner,RightFoot,False,False,Adama Camara,39.88,False
+m_4KI7dC,2026-03-01,Nice,home,against,t_0QUJ2Y,s_3J9vcK,SecondHalf,90,2,90.5,22.39,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Gabin Bernardeau,30.65,False
+m_4KI7dC,2026-03-01,Nice,home,against,t_0QUJ2Y,s_4cxGiG,SecondHalf,90,2,85.28,41.06,0.04,0,Miss,False,FromCorner,LeftFoot,False,False,Melvin Bard,39.29,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_1SF2mA,FirstHalf,2,,76.63,41.83,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Rémi Himbert,33.16,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_38JBZz,FirstHalf,10,,99.21,37.36,0.28,0,Miss,False,SetPiece,Header,True,False,Rémi Himbert,35.75,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_113VA4,FirstHalf,11,,90.8,30.28,0.1,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Pierre Lees-Melou,33.62,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_1j9DKH,FirstHalf,17,,81.36,25.07,0.07,0.06,AttemptSaved,False,RegularPlay,RightFoot,False,True,Tanner Tessmann,31.48,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_0tEo3H,FirstHalf,20,,96.51,32.25,0.21,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Rémi Himbert,34.23,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_1Em3r0,FirstHalf,23,,87,30.65,0.12,0,Miss,False,RegularPlay,RightFoot,False,False,Khalis Merah,37.68,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_26lf1o,FirstHalf,33,,93.9,37.2,0.26,0,Miss,False,RegularPlay,LeftFoot,True,False,Marshall Munetsi,23.65,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_2BUdM9,FirstHalf,38,,92,40.22,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Rémi Himbert,34.61,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_45JWpH,FirstHalf,40,,85.82,46.73,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Rémi Himbert,34.08,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_1x9S4h,FirstHalf,41,,99.5,18.53,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jonathan Ikoné,35.83,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_0f1XMn,FirstHalf,42,,93.6,42.18,0.02,0,Miss,False,FromCorner,Header,True,False,Adama Camara,22.39,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_3NJWKZ,FirstHalf,42,,89.5,48.91,0.02,0,Miss,False,FromCorner,LeftFoot,True,False,Pierre Lees-Melou,32.17,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_1MHJCF,FirstHalf,43,,91.4,30.95,0.02,0,Miss,False,RegularPlay,Header,True,False,Rémi Himbert,33.7,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_1TgN5J,SecondHalf,48,,95.74,20.85,0.08,0,Miss,False,RegularPlay,LeftFoot,True,False,Jean-Philippe Krasso,48.2,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_4W76P7,SecondHalf,50,,80.12,49.89,0.01,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Nhoa Sangui,34.23,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_02zZBO,SecondHalf,52,,92.7,48.91,0.03,0.08,AttemptSaved,False,FastBreak,LeftFoot,True,True,Moses Simon,31.87,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_21HfMs,SecondHalf,53,,87,31.71,0.08,0,Miss,False,FastBreak,LeftFoot,False,False,Jonathan Ikoné,40.64,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_1WAtEd,SecondHalf,54,,96.22,30.27,0.12,0,Miss,False,RegularPlay,Header,True,False,Abner,36.75,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_2OGQW0,SecondHalf,56,,101.3,21.41,0.05,0.15,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Adam Karabec,31.25,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_3Ac507,SecondHalf,58,,93.6,31.41,0.04,0,Miss,False,RegularPlay,Header,True,False,Marshall Munetsi,30.24,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_0zVmmY,SecondHalf,63,,90.5,24.56,0.01,0.05,AttemptSaved,False,FromCorner,RightFoot,True,True,Rudy Matondo,35.68,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_0vQoBX,SecondHalf,63,,100.64,36.14,0.71,0.46,Goal,True,FromCorner,RightFoot,True,True,Marshall Munetsi,35.22,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_3V8Tw2,SecondHalf,82,,81.7,16.57,0.01,0,Miss,False,SetPiece,LeftFoot,False,False,Endrick,41.6,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_2cnwtg,SecondHalf,90,0,95.25,25.94,0.23,0.66,AttemptSaved,False,FastBreak,RightFoot,True,True,Marshall Munetsi,32.63,False
+m_47bQxr,2026-03-08,Lyon,away,for,t_0LMnwp,s_0QPmOE,SecondHalf,90,0,96.8,30.65,0.16,0,Post,False,FastBreak,Header,True,False,Luca Koleosho,34.92,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_4fZpoD,SecondHalf,90,1,86.89,31.41,0.08,0.14,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Endrick,34.31,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_1YynC0,SecondHalf,90,6,94,34,0.79,0.79,Goal,True,Penalty,RightFoot,True,True,Corentin Tolisso,36.75,False
+m_47bQxr,2026-03-08,Lyon,away,against,t_0xMlRV,s_1u0ZN9,SecondHalf,90,8,88.18,36.75,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Endrick,31.64,False
+m_1RwY2t,2026-03-15,Strasbourg,away,for,t_0LMnwp,s_3tQwII,FirstHalf,2,,77.64,30.22,0.03,0,Miss,False,FastBreak,RightFoot,False,False,Marshall Munetsi,31.25,False
+m_1RwY2t,2026-03-15,Strasbourg,away,against,t_1p1AQf,s_0AZJ09,FirstHalf,7,,80.01,24.56,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Gessime Yassine,34.15,False
+m_1RwY2t,2026-03-15,Strasbourg,away,against,t_1p1AQf,s_2WhICA,FirstHalf,8,,99.02,35.53,0.18,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Martial Godo,35.45,False
+m_1RwY2t,2026-03-15,Strasbourg,away,against,t_1p1AQf,s_1ZxImm,FirstHalf,12,,94.48,36.9,0.25,0.45,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Abdoul Ouattara,35.98,False
+m_1RwY2t,2026-03-15,Strasbourg,away,for,t_0LMnwp,s_3ZoZgr,FirstHalf,13,,78.21,24.84,0.03,0,Miss,False,FastBreak,RightFoot,False,False,Ciro Immobile,28.54,False
+m_1RwY2t,2026-03-15,Strasbourg,away,against,t_1p1AQf,s_4avmY8,FirstHalf,14,,91.9,44.35,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Julio Enciso,32.78,False
+m_1RwY2t,2026-03-15,Strasbourg,away,against,t_1p1AQf,s_3F5Tdi,FirstHalf,15,,73.7,25.82,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Abdoul Ouattara,33.01,False
+m_1RwY2t,2026-03-15,Strasbourg,away,for,t_0LMnwp,s_26mgQU,FirstHalf,16,,76.63,30.49,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Rudy Matondo,34.61,False
+m_1RwY2t,2026-03-15,Strasbourg,away,against,t_1p1AQf,s_1RVCnR,FirstHalf,25,,95.25,13.84,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Abdoul Ouattara,26.94,False
+m_1RwY2t,2026-03-15,Strasbourg,away,against,t_1p1AQf,s_4FelC8,FirstHalf,34,,101.02,30.14,0.14,0.42,AttemptSaved,False,FromCorner,Header,True,True,Guéla Doué,32.93,False
+m_1RwY2t,2026-03-15,Strasbourg,away,for,t_0LMnwp,s_4L3I98,FirstHalf,44,,98.25,36.59,0.12,0,Miss,False,RegularPlay,Header,True,False,Marshall Munetsi,34.31,False
+m_1RwY2t,2026-03-15,Strasbourg,away,for,t_0LMnwp,s_4MDSmN,SecondHalf,48,,100.92,26.94,0.06,0,AttemptSaved,False,FromCorner,Header,True,False,Marshall Munetsi,31.03,False
+m_1RwY2t,2026-03-15,Strasbourg,away,against,t_1p1AQf,s_1YtBR3,SecondHalf,50,,93.4,29.04,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Gessime Yassine,35.14,False
+m_1RwY2t,2026-03-15,Strasbourg,away,against,t_1p1AQf,s_409Ak4,SecondHalf,53,,81.7,18.25,0.04,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Valentín Barco,35.3,False
+m_1RwY2t,2026-03-15,Strasbourg,away,against,t_1p1AQf,s_0ROJcQ,SecondHalf,56,,93.8,45.61,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Martial Godo,39.88,False
+m_1RwY2t,2026-03-15,Strasbourg,away,against,t_1p1AQf,s_27JeZ0,SecondHalf,57,,92.6,33.31,0.24,0.14,AttemptSaved,False,RegularPlay,RightFoot,True,True,Joaquin Panichelli,34.99,False
+m_1RwY2t,2026-03-15,Strasbourg,away,against,t_1p1AQf,s_3ezBpY,SecondHalf,62,,96.89,46.59,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Valentín Barco,36.21,False
+m_1RwY2t,2026-03-15,Strasbourg,away,for,t_0LMnwp,s_09BB3L,SecondHalf,65,,93.2,47.29,0.05,0.33,AttemptSaved,False,FastBreak,RightFoot,True,True,Luca Koleosho,36.97,False
+m_1RwY2t,2026-03-15,Strasbourg,away,for,t_0LMnwp,s_0tEt9T,SecondHalf,66,,91.7,23.3,0.04,0,Miss,False,FromCorner,RightFoot,True,False,Pierre Lees-Melou,66.23,False
+m_1RwY2t,2026-03-15,Strasbourg,away,for,t_0LMnwp,s_4Kt5vi,SecondHalf,75,,94.48,32.25,0.03,0,Miss,False,FromCorner,Header,True,False,Diego Coppola,27.78,False
+m_1RwY2t,2026-03-15,Strasbourg,away,for,t_0LMnwp,s_2tRDlr,SecondHalf,77,,94.96,47.29,0.07,0.08,AttemptSaved,False,FastBreak,RightFoot,True,True,Luca Koleosho,35.98,False
+m_1RwY2t,2026-03-15,Strasbourg,away,for,t_0LMnwp,s_3S0Pio,SecondHalf,83,,78.21,32.55,0.04,0,Miss,False,FastBreak,LeftFoot,False,False,Jean-Philippe Krasso,28.71,False
+m_1RwY2t,2026-03-15,Strasbourg,away,for,t_0LMnwp,s_4VREIv,SecondHalf,84,,82.03,44,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Luca Koleosho,33.08,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_2cwLAr,FirstHalf,1,,78.66,32.55,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Sofiane Boufal,27.78,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_15ij98,FirstHalf,6,,96.89,38.45,0.06,0.09,AttemptSaved,False,FromCorner,RightFoot,True,True,Marshall Munetsi,34.46,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_4EEW4i,FirstHalf,6,,96.89,34.23,0.09,0,Miss,False,FromCorner,LeftFoot,True,False,Diego Coppola,45.96,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_4cbNXO,FirstHalf,14,,89.8,30.65,0.12,0,Miss,False,RegularPlay,RightFoot,True,False,Simon Ebonog,43.65,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_00IGhp,FirstHalf,22,,91.5,33.85,0.23,0,Miss,False,RegularPlay,LeftFoot,True,False,Jonathan Ikoné,35.98,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_4DbYAX,FirstHalf,29,,97.67,41.71,0.19,0.78,Goal,True,FromCorner,RightFoot,True,True,Ciro Immobile,31.56,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_2SzpUm,FirstHalf,32,,96.8,44,0.27,0.25,AttemptSaved,False,RegularPlay,RightFoot,True,True,Moses Simon,33.39,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_48MUA7,FirstHalf,33,,94.77,23.02,0.05,0,Miss,False,FromCorner,RightFoot,True,False,Pierre Lees-Melou,40.3,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_4BCeSu,s_1mtOQW,FirstHalf,33,,100.35,33.39,0,,OwnGoal,True,FromCorner,LeftFoot,True,True,Ayumu Seko,36.21,True
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_0tfEXC,FirstHalf,34,,91.3,21.83,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Rudy Matondo,34.23,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_01jtUv,FirstHalf,35,,95.74,39.04,0.05,0,Miss,False,FromCorner,Header,True,False,Ciro Immobile,26.86,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_3iMS5I,FirstHalf,36,,79.56,32.25,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Arouna Sangante,34.08,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_02vwHA,FirstHalf,40,,88.6,12.92,0.01,0.11,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Enzo Koffi,31.03,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_4PHwNv,FirstHalf,41,,79.22,25.42,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Simon Ebonog,42.7,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_0wDz3O,FirstHalf,42,,85.92,43.16,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Nhoa Sangui,25.94,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_22wKoP,FirstHalf,45,1,96.61,30.42,0.07,0,Miss,False,RegularPlay,Header,True,False,Jonathan Ikoné,44,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_3qDPsT,FirstHalf,45,5,91.6,34.23,0.24,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Ciro Immobile,34.38,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_0kUrwI,FirstHalf,45,5,90.8,33.62,0.07,0,Post,False,RegularPlay,RightFoot,True,False,Ciro Immobile,36.75,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_1YWzHD,FirstHalf,45,6,91.4,32.02,0.11,0,Miss,False,RegularPlay,LeftFoot,True,False,Issa Soumaré,34.69,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_1xktLh,SecondHalf,48,,97.67,25.94,0.16,0,Miss,False,ThrowInSetPiece,RightFoot,True,False,Rassoul Ndiaye,27.36,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_37qMhd,SecondHalf,49,,82.71,42.7,0.02,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Timothée Pembélé,34,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_4UC38w,SecondHalf,55,,98.25,47.85,0.04,0.06,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Timothée Pembélé,35.45,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_0UnPOE,SecondHalf,59,,97.09,29.55,0.07,0,Miss,False,RegularPlay,Header,True,False,Issa Soumaré,26.52,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_0vkMOu,SecondHalf,61,,97.18,32.02,0.09,0.64,Goal,True,RegularPlay,Header,True,True,Rassoul Ndiaye,31.1,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_2xJNo7,SecondHalf,62,,76.29,34.38,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Lucas Gourna-Douath,41.43,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_2ouDaw,SecondHalf,63,,91.5,51.22,0.02,0,Miss,False,RegularPlay,RightFoot,True,False,Sofiane Boufal,26.69,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_1BYo9k,SecondHalf,68,,91.6,38.2,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Simon Ebonog,44,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_0BD8E4,SecondHalf,73,,95.54,33.47,0.04,0,Miss,False,FromCorner,Header,True,False,Mamadou Mbow,29.38,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_28xnpq,SecondHalf,77,,97.47,28.29,0.07,0.08,AttemptSaved,False,RegularPlay,Header,True,True,Mbwana Samatta,33.01,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_1kazXV,SecondHalf,79,,93.8,32.02,0.07,0,Miss,False,RegularPlay,Header,True,False,Issa Soumaré,0.52,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_2Kvm8W,SecondHalf,82,,92,16.43,0.02,0,Miss,False,FromCorner,RightFoot,True,False,Pierre Lees-Melou,20.36,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_1YyTCy,SecondHalf,82,,100.64,32.02,0.25,0,Miss,False,RegularPlay,Header,True,False,Timothée Pembélé,32.25,False
+m_4axwU3,2026-03-22,Le Havre,home,for,t_0LMnwp,s_1i69Rk,SecondHalf,86,,101.59,27.61,0.6,0.96,Goal,True,FastBreak,RightFoot,True,True,Alimami Gory,33.16,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_0S3lpj,SecondHalf,89,,98.82,33.24,0.18,0,Miss,False,RegularPlay,Header,True,False,Mbwana Samatta,40.89,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_385Hjl,SecondHalf,90,2,98.25,28.62,0.04,0,Miss,False,FromCorner,Header,True,False,Mbwana Samatta,44.91,False
+m_4axwU3,2026-03-22,Le Havre,home,against,t_4BCeSu,s_1gyQKO,SecondHalf,90,2,102.25,35.83,0.63,0.96,Goal,True,FromCorner,Header,True,True,Godson Kyeremeh,35.14,False
+m_1s5qS4,2026-04-05,Lorient,away,against,t_2lHmy6,s_1ebI1G,FirstHalf,1,,97.09,30.05,0.51,0,Miss,False,RegularPlay,RightFoot,True,False,Bamba Dieng,39.8,False
+m_1s5qS4,2026-04-05,Lorient,away,against,t_2lHmy6,s_2afuVE,FirstHalf,24,,91.1,37.66,0.1,0,Miss,False,FromCorner,LeftFoot,True,False,Abdoulaye Faye,24.84,False
+m_1s5qS4,2026-04-05,Lorient,away,against,t_2lHmy6,s_2C4Xsq,FirstHalf,31,,87.32,37.28,0.11,0,Miss,False,FastBreak,RightFoot,False,False,Pablo Pagis,32.78,False
+m_1s5qS4,2026-04-05,Lorient,away,against,t_2lHmy6,s_4ad68D,FirstHalf,33,,91.9,44.98,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Jean-Victor Makengo,33.31,False
+m_1s5qS4,2026-04-05,Lorient,away,against,t_2lHmy6,s_13v0Uh,FirstHalf,34,,98.05,28.45,0.15,0.09,AttemptSaved,False,FromCorner,RightFoot,True,True,Théo Le Bris,31.1,False
+m_1s5qS4,2026-04-05,Lorient,away,against,t_2lHmy6,s_3aOAxD,FirstHalf,45,0,87.1,37.36,0.02,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Arthur Avom,36.97,False
+m_1s5qS4,2026-04-05,Lorient,away,for,t_0LMnwp,s_2eaShv,FirstHalf,45,0,92,39.55,0.24,0.27,AttemptSaved,False,FastBreak,LeftFoot,True,True,Jonathan Ikoné,36.97,False
+m_1s5qS4,2026-04-05,Lorient,away,for,t_0LMnwp,s_4OH2Vl,FirstHalf,45,0,101.21,43.58,0.09,0.16,AttemptSaved,False,FastBreak,LeftFoot,True,True,Nhoa Sangui,35.68,False
+m_1s5qS4,2026-04-05,Lorient,away,for,t_0LMnwp,s_0WaOlk,SecondHalf,47,,92.6,23.16,0.02,0,Miss,False,RegularPlay,LeftFoot,True,False,Jonathan Ikoné,43.86,False
+m_1s5qS4,2026-04-05,Lorient,away,against,t_2lHmy6,s_2ulmgm,SecondHalf,54,,91.6,35.22,0.07,0.07,Goal,True,FromCorner,RightFoot,True,True,Bamba Dieng,35.14,False
+m_1s5qS4,2026-04-05,Lorient,away,for,t_0LMnwp,s_4SC2iT,SecondHalf,60,,96.51,32.63,0.22,0,Miss,False,RegularPlay,LeftFoot,True,False,Jonathan Ikoné,43.65,False
+m_1s5qS4,2026-04-05,Lorient,away,against,t_2lHmy6,s_0PfKao,SecondHalf,66,,86.46,31.25,0.07,0,Post,False,FastBreak,LeftFoot,False,False,Jean-Victor Makengo,37.71,False
+m_1s5qS4,2026-04-05,Lorient,away,for,t_0LMnwp,s_2Wy2zl,SecondHalf,74,,96.32,29.88,0.03,0.13,AttemptSaved,False,FromCorner,Header,True,True,Diego Coppola,32.7,False
+m_1s5qS4,2026-04-05,Lorient,away,for,t_0LMnwp,s_0Y6Hqa,SecondHalf,74,,100.83,32.32,0.22,0.59,Goal,True,FromCorner,OtherBodyParts,True,True,Marshall Munetsi,35.07,False
+m_1s5qS4,2026-04-05,Lorient,away,against,t_2lHmy6,s_1onWvs,SecondHalf,85,,78.66,41.89,0.02,0.03,AttemptSaved,False,RegularPlay,RightFoot,False,True,Noah Cadiou,34.84,False
+m_1s5qS4,2026-04-05,Lorient,away,against,t_2lHmy6,s_4OxOlq,SecondHalf,88,,94.39,40.55,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Aiyegun Tosin,40.64,False
+m_1s5qS4,2026-04-05,Lorient,away,for,t_0LMnwp,s_490Hve,SecondHalf,90,7,91.1,34.61,0.15,0.06,AttemptSaved,False,RegularPlay,RightFoot,True,True,Samir Chergui,34,False
+m_2kzuZH,2026-04-10,Monaco,home,for,t_0LMnwp,s_0uCi1e,FirstHalf,4,,100.45,31.41,0.4,0.33,Goal,True,RegularPlay,RightFoot,True,True,Jonathan Ikoné,33.39,False
+m_2kzuZH,2026-04-10,Monaco,home,for,t_0LMnwp,s_1GlKLa,FirstHalf,8,,92.9,31.87,0.29,0.31,Goal,True,RegularPlay,RightFoot,True,True,Ciro Immobile,33.24,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_3bcfrv,FirstHalf,11,,82.03,22.39,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Lamine Camara,32.7,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_1vuc3q,FirstHalf,12,,93.6,33.24,0.02,0,Miss,False,FromCorner,Header,True,False,Wout Faes,21.76,False
+m_2kzuZH,2026-04-10,Monaco,home,for,t_0LMnwp,s_06jK8R,FirstHalf,14,,96.61,34.69,0.56,0.31,AttemptSaved,False,FastBreak,RightFoot,True,True,Maxime Lopez,33.77,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_306iDm,FirstHalf,15,,96.61,24.56,0.18,0,Miss,False,RegularPlay,RightFoot,True,False,Lamine Camara,44.21,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_2Fuc5P,FirstHalf,15,,98.34,33.16,0.11,0,AttemptSaved,False,FromCorner,Header,True,False,Folarin Balogun,33.62,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_14JhNn,FirstHalf,16,,97.47,16.43,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jordan Teze,31.1,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_1YCXju,FirstHalf,20,,86.25,34.53,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Ansu Fati,34.69,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_2mTmfh,FirstHalf,20,,97.47,46.45,0.12,0.07,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Simon Adingra,33.39,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_3IZO0K,FirstHalf,21,,98.54,46.03,0.07,0.12,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ansu Fati,35.22,False
+m_2kzuZH,2026-04-10,Monaco,home,for,t_0LMnwp,s_190mrl,FirstHalf,21,,95.64,30.29,0.48,0.89,Goal,True,FastBreak,LeftFoot,True,True,Jonathan Ikoné,31.64,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_1L1zkd,FirstHalf,21,,96.89,37.76,0.06,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Folarin Balogun,35.68,False
+m_2kzuZH,2026-04-10,Monaco,home,for,t_0LMnwp,s_07OpH3,FirstHalf,23,,91.3,35.75,0.12,0,Miss,False,RegularPlay,RightFoot,True,False,Maxime Lopez,31.25,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_4U7xM0,FirstHalf,34,,101.87,29.55,0.37,0,Miss,False,RegularPlay,RightFoot,True,False,Folarin Balogun,34.08,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_4VSV1V,FirstHalf,36,,91.4,31.25,0.6,0.36,Goal,True,RegularPlay,RightFoot,True,True,Folarin Balogun,33.47,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_3XlNyW,FirstHalf,40,,98.25,35.3,0.1,0.07,AttemptSaved,False,FromCorner,Header,True,True,Aladji Bamba,34.08,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_2hlaXk,FirstHalf,45,0,90.4,29.72,0.12,0,Miss,False,RegularPlay,RightFoot,True,False,Mamadou Coulibaly,29.55,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_1FNFTY,FirstHalf,45,2,93.9,30.27,0.1,0.09,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ansu Fati,33.7,False
+m_2kzuZH,2026-04-10,Monaco,home,for,t_0LMnwp,s_0LOSjf,SecondHalf,47,,101.02,26.94,0.11,0.17,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Marshall Munetsi,32.63,False
+m_2kzuZH,2026-04-10,Monaco,home,for,t_0LMnwp,s_3PTDZs,SecondHalf,47,,97.38,31.87,0.14,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Ciro Immobile,32.55,False
+m_2kzuZH,2026-04-10,Monaco,home,for,t_0LMnwp,s_1wPEy1,SecondHalf,47,,95.54,28.71,0.09,0,Miss,False,RegularPlay,RightFoot,True,False,Jonathan Ikoné,66.69,False
+m_2kzuZH,2026-04-10,Monaco,home,for,t_0LMnwp,s_0x5Ogs,SecondHalf,49,,87.1,31.41,0.13,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Jonathan Ikoné,35.37,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_457eRM,SecondHalf,58,,101.49,22.18,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Ansu Fati,33.77,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_4KEDWA,SecondHalf,62,,97.47,28.79,0.06,0,AttemptSaved,False,RegularPlay,Header,True,False,Ansu Fati,33.7,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_0Q96gX,SecondHalf,63,,92.6,28.62,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Simon Adingra,34.76,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_2kmclx,SecondHalf,66,,97.67,30.26,0.08,0,Miss,False,RegularPlay,Header,True,False,Krépin Diatta,16.15,False
+m_2kzuZH,2026-04-10,Monaco,home,for,t_0LMnwp,s_2AVzpF,SecondHalf,71,,92.9,21.83,0.1,0,Miss,False,FastBreak,RightFoot,True,False,Luca Koleosho,47.29,False
+m_2kzuZH,2026-04-10,Monaco,home,for,t_0LMnwp,s_1Wv5Vs,SecondHalf,71,,86.25,24.7,0.06,0.65,Goal,True,FastBreak,RightFoot,False,True,Luca Koleosho,30.65,False
+m_2kzuZH,2026-04-10,Monaco,home,against,t_13gLEF,s_4SgLl1,SecondHalf,74,,95.54,23.44,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Folarin Balogun,30.34,False
+m_2kzuZH,2026-04-10,Monaco,home,for,t_0LMnwp,s_1grdjO,SecondHalf,90,1,94.39,20.01,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Alimami Gory,29.97,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_33yxCJ,FirstHalf,4,,88.5,24.28,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Koffi Kouao,34.69,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_4XCaga,FirstHalf,21,,84.62,30.05,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Ciro Immobile,25.24,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_4TGeNZ,FirstHalf,21,,91.9,32.25,0.21,0.26,Goal,True,RegularPlay,LeftFoot,True,True,Alimami Gory,35.6,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_1N1Lnc,FirstHalf,31,,92.2,29.38,0.36,0.22,Goal,True,RegularPlay,RightFoot,True,True,Giorgi Kvilitaia,34.76,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_4RjDPw,FirstHalf,36,,78.32,34.69,0.01,0,Miss,False,FromCorner,RightFoot,False,False,Rudy Matondo,41.31,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_1siXKR,FirstHalf,39,,83.84,58.55,0.03,0.06,AttemptSaved,False,FreeKick,RightFoot,False,True,Luca Koleosho,36.67,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_0q5As0,FirstHalf,40,,94.48,29.88,0.04,0.4,AttemptSaved,False,RegularPlay,Header,True,True,Giorgi Kvilitaia,30.8,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_3hlXvQ,FirstHalf,45,0,91.1,38.28,0.15,0.27,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ciro Immobile,35.98,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_4BIiTn,SecondHalf,49,,73.25,34.08,0.01,0,Miss,False,RegularPlay,LeftFoot,False,False,Ilan Kebbal,31.41,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_41WQ1t,SecondHalf,50,,96.12,35.75,0.08,0.67,AttemptSaved,False,RegularPlay,Header,True,True,Rudy Matondo,37.43,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_3fMuu8,SecondHalf,51,,78.99,18.67,0.02,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Giorgi Kvilitaia,34.15,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_1XCWCn,SecondHalf,54,,90,53.25,0.01,0,Miss,False,RegularPlay,LeftFoot,True,False,Giorgi Tsitaishvili,24.35,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_2qDEmb,SecondHalf,69,,97.47,37.7,0.32,0.84,Goal,True,SetPiece,RightFoot,True,True,Otávio,35.91,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_4D0zAL,SecondHalf,71,,85.71,34,0.06,0,Miss,False,RegularPlay,LeftFoot,False,False,Vincent Marchetti,27.36,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_164Euh,SecondHalf,72,,81.02,45.19,0.03,0.24,AttemptSaved,False,FromCorner,RightFoot,False,True,Luca Koleosho,37.28,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_1s0FNO,SecondHalf,74,,83.5,41.48,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Nathan Mbala,38.87,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_3Bvfzg,SecondHalf,76,,90.1,23.02,0.04,0.02,AttemptSaved,False,FastBreak,LeftFoot,True,True,Giorgi Tsitaishvili,34.31,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_2WTJm1,SecondHalf,78,,96.8,32.55,0.47,0,Miss,False,RegularPlay,RightFoot,True,False,Willem Geubbels,41.06,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_0J8OuH,SecondHalf,79,,97.18,38.28,0.11,0,Miss,False,RegularPlay,Header,True,False,Lucas Michal,38.62,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_34Gm3v,SecondHalf,82,,97.38,18.25,0.03,0.02,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Giorgi Tsitaishvili,33.31,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_3chdc7,SecondHalf,83,,91.4,43.44,0.09,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Willem Geubbels,33.77,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_0nauru,SecondHalf,85,,95.25,27.61,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jahyann Pandore,33.24,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_4GBfpU,SecondHalf,89,,92.2,41.83,0.06,0.79,Goal,True,FromCorner,RightFoot,True,True,Ilan Kebbal,30.8,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_3tRwzr,SecondHalf,90,2,80.46,27.95,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Lucas Michal,34.38,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_0LVoca,SecondHalf,90,2,97.67,30.05,0.19,0,AttemptSaved,False,FromCorner,LeftFoot,True,True,Giorgi Kvilitaia,35.14,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_0qp8ot,SecondHalf,90,2,92.5,22.6,0.07,0,Miss,False,FastBreak,RightFoot,True,False,Willem Geubbels,31.79,False
+m_3Eteuk,2026-04-19,Metz,away,against,t_0YXPxP,s_0NYX1j,SecondHalf,90,2,92.9,42.52,0.02,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Jean-Philippe Gbamin,35.07,False
+m_3Eteuk,2026-04-19,Metz,away,for,t_0LMnwp,s_0peaAO,SecondHalf,90,6,92.2,30.95,0.11,0,Miss,False,FromCorner,RightFoot,True,False,Mathieu Cafaro,45.61,False
+m_0ukI1i,2026-04-26,Lille,home,against,t_0tnX1I,s_2WbBpU,FirstHalf,5,,85.49,29.97,0.06,0.09,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Hákon Arnar Haraldsson,35.75,False
+m_0ukI1i,2026-04-26,Lille,home,for,t_0LMnwp,s_1V4L0B,FirstHalf,6,,94.87,34,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Ciro Immobile,33.01,False
+m_0ukI1i,2026-04-26,Lille,home,against,t_0tnX1I,s_2YcktK,FirstHalf,8,,100.07,25.19,0.02,0,AttemptSaved,False,FromCorner,Header,True,False,Hákon Arnar Haraldsson,33.85,False
+m_0ukI1i,2026-04-26,Lille,home,against,t_0tnX1I,s_3wS0Pi,FirstHalf,14,,86.78,36.59,0.17,0,Miss,False,FreeKick,LeftFoot,False,False,Romain Perraud,35.07,False
+m_0ukI1i,2026-04-26,Lille,home,for,t_0LMnwp,s_1NgxlZ,FirstHalf,16,,94.1,35.14,0.02,0.29,AttemptSaved,False,FromCorner,Header,True,True,Mamadou Mbow,31.03,False
+m_0ukI1i,2026-04-26,Lille,home,against,t_0tnX1I,s_4YNjoG,FirstHalf,26,,94,34,0.79,0.79,Goal,True,Penalty,RightFoot,True,True,Matias Fernandez-Pardo,35.83,False
+m_0ukI1i,2026-04-26,Lille,home,against,t_0tnX1I,s_0fAYfS,SecondHalf,51,,100.92,24.28,0.12,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Matias Fernandez-Pardo,32.7,False
+m_0ukI1i,2026-04-26,Lille,home,against,t_0tnX1I,s_00H0aF,SecondHalf,52,,80.35,35.98,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Thomas Meunier,26.94,False
+m_0ukI1i,2026-04-26,Lille,home,against,t_0tnX1I,s_0ibfjO,SecondHalf,54,,97.28,32.25,0.07,0.03,AttemptSaved,False,FromCorner,Header,True,True,Benjamin André,33.85,False
+m_0ukI1i,2026-04-26,Lille,home,against,t_0tnX1I,s_2Wnla2,SecondHalf,67,,90.8,36.75,0.12,0,Post,False,RegularPlay,LeftFoot,True,False,Matias Fernandez-Pardo,37.05,False
+m_0ukI1i,2026-04-26,Lille,home,for,t_0LMnwp,s_3w0pUV,SecondHalf,70,,93,18.67,0.02,0,Miss,False,RegularPlay,LeftFoot,True,False,Jonathan Ikoné,35.83,False
+m_0ukI1i,2026-04-26,Lille,home,for,t_0LMnwp,s_0MQ4Kr,SecondHalf,74,,94,34,0.79,0,Post,False,Penalty,LeftFoot,True,False,Ilan Kebbal,30.28,False
+m_0ukI1i,2026-04-26,Lille,home,for,t_0LMnwp,s_0Z9lbJ,SecondHalf,74,,90.7,37.2,0.14,0.07,AttemptSaved,False,SetPiece,RightFoot,True,True,Luca Koleosho,35.14,False
+m_0ukI1i,2026-04-26,Lille,home,for,t_0LMnwp,s_2l6GAR,SecondHalf,76,,93,36.29,0.1,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Alimami Gory,34.61,False
+m_0ukI1i,2026-04-26,Lille,home,against,t_0tnX1I,s_2F96RS,SecondHalf,79,,100.64,39.04,0.21,0.28,AttemptSaved,False,SetPiece,Header,True,True,Benjamin André,34.76,False
+m_0ukI1i,2026-04-26,Lille,home,for,t_0LMnwp,s_0PZir0,SecondHalf,88,,94.1,37.36,0.03,0,AttemptSaved,False,SetPiece,Header,True,False,Mamadou Mbow,34.15,False
+m_0ukI1i,2026-04-26,Lille,home,against,t_0tnX1I,s_1BvPyn,SecondHalf,90,2,86.57,36.75,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Romain Perraud,33.85,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_1ZcKbf,FirstHalf,7,,83.16,28.79,0.03,0.03,AttemptSaved,False,RegularPlay,RightFoot,False,True,Rudy Matondo,35.22,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_3oF4V7,FirstHalf,9,,90.8,47.01,0.02,0,Miss,False,RegularPlay,RightFoot,True,False,Moses Simon,45.05,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_3IgZRW,FirstHalf,12,,91.3,20.57,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Jonathan Ikoné,34.76,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_3wmCbo,FirstHalf,13,,96.61,31.56,0.06,0,AttemptSaved,False,FromCorner,Header,True,False,Rudy Matondo,33.77,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_19C85x,FirstHalf,13,,99.11,33.39,0.18,0.42,Goal,True,FromCorner,RightFoot,True,True,Rudy Matondo,32.63,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_1czy82,FirstHalf,19,,82.94,27.19,0.03,0,Miss,False,FromCorner,RightFoot,False,False,Moses Simon,36.14,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_2exh2Y,FirstHalf,20,,92.7,24.56,0.28,0.77,Goal,True,FastBreak,RightFoot,True,True,Willem Geubbels,37.13,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_2UTeyx,FirstHalf,30,,95.25,34.38,0.04,0,Miss,False,FromCorner,Header,True,False,Mamadou Mbow,18.04,False
+m_41rhSn,2026-05-03,Brest,home,against,t_0EMLtg,s_0t8xHF,FirstHalf,36,,95.54,37.74,0.04,0,Miss,False,SetPiece,Header,True,False,Raphaël Le Guen,44.56,False
+m_41rhSn,2026-05-03,Brest,home,against,t_0EMLtg,s_21RVki,FirstHalf,41,,82.03,23.58,0.01,0,Miss,False,FromCorner,RightFoot,False,False,Luck Zogbé,16.71,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_3asynG,FirstHalf,42,,101.97,26.4,0.1,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Jonathan Ikoné,36.97,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_3c1Wk3,FirstHalf,43,,81.81,30.8,0.04,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Moses Simon,37.13,False
+m_41rhSn,2026-05-03,Brest,home,against,t_0EMLtg,s_1NquUT,SecondHalf,49,,91,42,0.11,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Romain Del Castillo,36.59,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_34t3d6,SecondHalf,52,,81.13,43.1,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Moses Simon,27.36,False
+m_41rhSn,2026-05-03,Brest,home,against,t_0EMLtg,s_1kmyu1,SecondHalf,54,,86.46,30.32,0.11,0,Miss,False,RegularPlay,RightFoot,False,False,Lucas Tousart,29.13,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_31OjpB,SecondHalf,57,,79.56,29.72,0.03,0,Miss,False,SetPiece,LeftFoot,False,False,Ilan Kebbal,44.56,False
+m_41rhSn,2026-05-03,Brest,home,against,t_0EMLtg,s_0M3NFL,SecondHalf,58,,93.9,24.56,0.27,0,Miss,False,RegularPlay,LeftFoot,True,False,Rémy Lascary,41.31,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_1gcyEh,SecondHalf,67,,93.3,21.13,0.12,0.06,AttemptSaved,False,FastBreak,RightFoot,True,True,Luca Koleosho,33.92,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_2NLV1R,SecondHalf,67,,95.54,29.3,0.04,0.1,AttemptSaved,False,FromCorner,RightFoot,True,True,Diego Coppola,34.08,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_3alit4,SecondHalf,67,,100.16,30.8,0.37,0.86,Goal,True,FromCorner,RightFoot,True,True,Rudy Matondo,31.56,False
+m_41rhSn,2026-05-03,Brest,home,against,t_0EMLtg,s_27ZkBe,SecondHalf,70,,97.09,33.24,0.07,0,Miss,False,FromCorner,Header,True,False,Raphaël Le Guen,27.7,False
+m_41rhSn,2026-05-03,Brest,home,against,t_0EMLtg,s_22OSjv,SecondHalf,81,,83.61,22.67,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Mama Baldé,34.38,False
+m_41rhSn,2026-05-03,Brest,home,against,t_0EMLtg,s_1RN1Kh,SecondHalf,82,,82.71,31.71,0.05,0.03,AttemptSaved,False,RegularPlay,RightFoot,False,True,Joris Chotard,33.24,False
+m_41rhSn,2026-05-03,Brest,home,against,t_0EMLtg,s_0Nj1ve,SecondHalf,86,,91.1,22.11,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Pathé Mboup,35.75,False
+m_41rhSn,2026-05-03,Brest,home,against,t_0EMLtg,s_2dV92N,SecondHalf,86,,84.96,38.79,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Junior Dina Ebimbe,34.23,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_2BJfH5,SecondHalf,89,,97.28,28.29,0.38,0.45,Goal,True,RegularPlay,RightFoot,True,True,Luca Koleosho,35.3,False
+m_41rhSn,2026-05-03,Brest,home,for,t_0LMnwp,s_0enxUG,SecondHalf,90,2,80.8,30.32,0.07,0.12,AttemptSaved,False,FastBreak,LeftFoot,False,True,Tuomas Ollila,36.06,False
+m_42BVTE,2026-05-10,Rennes,away,for,t_0LMnwp,s_4gcnNG,FirstHalf,6,,84.85,19.73,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Pierre Lees-Melou,40.72,False
+m_42BVTE,2026-05-10,Rennes,away,for,t_0LMnwp,s_2iL1KR,FirstHalf,6,,97.18,32.7,0.22,0,Miss,False,RegularPlay,LeftFoot,True,False,Willem Geubbels,41.31,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_2BiSL5,FirstHalf,12,,90.7,30.95,0.16,0,Miss,False,RegularPlay,RightFoot,True,False,Ludovic Blas,32.17,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_2taaq4,FirstHalf,16,,87.53,18.53,0.04,0,Miss,False,FastBreak,LeftFoot,False,False,Mousa Al Tamari,42.35,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_0d9TQJ,FirstHalf,19,,96.32,22.39,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Mousa Al Tamari,26.94,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_20GPen,FirstHalf,27,,92,30.32,0.1,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Ludovic Blas,31.18,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_04aC4h,FirstHalf,28,,94.1,31.71,0.02,0,Miss,False,FromCorner,Header,True,False,Abdelhamid Aït Boudlal,48.48,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_3mN41S,FirstHalf,28,,99.78,33.62,0.31,0,Miss,False,FromCorner,Header,True,False,Anthony Rouault,29.97,False
+m_42BVTE,2026-05-10,Rennes,away,for,t_0LMnwp,s_48fJL5,FirstHalf,34,,87.75,34.76,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Alimami Gory,33.7,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_1SyjiC,FirstHalf,36,,100.64,35.6,0.66,0.34,AttemptSaved,False,RegularPlay,RightFoot,True,True,Estéban Lepaul,34.31,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_09sfI1,FirstHalf,36,,80.12,24.56,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Abdelhamid Aït Boudlal,42.47,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_0BG8Lz,FirstHalf,42,,79.67,32.02,0.04,0.22,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Sebastian Szymański,31.56,False
+m_42BVTE,2026-05-10,Rennes,away,for,t_0LMnwp,s_22mOPK,FirstHalf,45,1,91.4,35.45,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Alimami Gory,35.98,False
+m_42BVTE,2026-05-10,Rennes,away,for,t_0LMnwp,s_1Iqg5U,SecondHalf,46,,92.2,33.47,0.2,0,Miss,False,RegularPlay,LeftFoot,True,False,Maxime Lopez,28.12,False
+m_42BVTE,2026-05-10,Rennes,away,for,t_0LMnwp,s_4NN8Dr,SecondHalf,49,,97.18,22.88,0.08,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Alimami Gory,34.61,False
+m_42BVTE,2026-05-10,Rennes,away,for,t_0LMnwp,s_49kII0,SecondHalf,50,,84.29,25.3,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Maxime Lopez,35.6,False
+m_42BVTE,2026-05-10,Rennes,away,for,t_0LMnwp,s_0xBBu9,SecondHalf,53,,99.88,23.16,0.04,0.1,Goal,True,RegularPlay,RightFoot,True,True,Willem Geubbels,32.32,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_1pNCIt,SecondHalf,59,,97.18,27.61,0.04,0.38,AttemptSaved,False,ThrowInSetPiece,Header,True,True,Estéban Lepaul,31.79,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_0Na4Bd,SecondHalf,74,,98.44,29.72,0.07,0.12,Goal,True,FromCorner,Header,True,True,Estéban Lepaul,32.47,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_0LMnwp,s_2Jxx4W,SecondHalf,75,,98.34,36.9,0,0.79,OwnGoal,True,RegularPlay,RightFoot,True,True,Diego Coppola,31.41,True
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_2ajbI6,SecondHalf,84,,85.82,42.47,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Arnaud Nordin,28.96,False
+m_42BVTE,2026-05-10,Rennes,away,for,t_0LMnwp,s_3nCETD,SecondHalf,86,,84.62,27.28,0.08,0,Miss,False,RegularPlay,RightFoot,False,False,Luca Koleosho,38.37,False
+m_42BVTE,2026-05-10,Rennes,away,for,t_0LMnwp,s_3jhu9O,SecondHalf,88,,86.67,45.89,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Luca Koleosho,35.6,False
+m_42BVTE,2026-05-10,Rennes,away,against,t_3Ng6PH,s_0j8ToL,SecondHalf,90,1,82.26,20.36,0.05,0,Miss,False,FreeKick,LeftFoot,False,False,Quentin Merlin,31.25,False
+m_42BVTE,2026-05-10,Rennes,away,for,t_0LMnwp,s_3T7jBk,SecondHalf,90,2,101.59,37.76,0.3,0,Miss,False,RegularPlay,RightFoot,True,False,Ciro Immobile,36.52,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_4NE2tm,FirstHalf,2,,102.06,30.28,0.19,0.19,AttemptSaved,False,FromCorner,Header,True,True,Adama Camara,34.15,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,against,t_41iFW3,s_1Gu8ZM,FirstHalf,2,,92.5,26.05,0.13,0.33,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Bradley Barcola,32.17,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_4eN8sK,FirstHalf,6,,100.64,26.05,0.13,0.24,AttemptSaved,False,RegularPlay,RightFoot,True,True,Willem Geubbels,32.47,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_2GZGgA,FirstHalf,6,,101.97,20.57,0.06,0.22,AttemptSaved,False,RegularPlay,RightFoot,True,True,Marshall Munetsi,34.69,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_21ydsN,FirstHalf,8,,90.7,42.29,0.07,0.07,AttemptSaved,False,RegularPlay,RightFoot,True,True,Moses Simon,33.16,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_06mxqu,FirstHalf,9,,95.35,42.58,0.02,0,Miss,False,FromCorner,Header,True,False,Samir Chergui,24.49,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_4V9auk,FirstHalf,12,,98.63,26.63,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Marshall Munetsi,27.7,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,against,t_41iFW3,s_3GAPbc,FirstHalf,15,,80.35,39.29,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Vítinha,36.21,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_2qN3CX,FirstHalf,18,,96.61,30.26,0.08,0.28,AttemptSaved,False,SetPiece,Header,True,True,Diego Coppola,35.45,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,against,t_41iFW3,s_2wJp0A,FirstHalf,32,,87.75,11.09,0.04,0,Miss,False,FreeKick,RightFoot,False,False,Vítinha,34.46,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_2LdDd6,FirstHalf,38,,91,23.65,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Jonathan Ikoné,36.52,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_08G4Me,FirstHalf,40,,92,45.96,0.08,0,Miss,False,RegularPlay,LeftFoot,True,False,Marshall Munetsi,0.46,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,against,t_41iFW3,s_3LX11M,SecondHalf,50,,99.02,29.88,0.27,0.63,Goal,True,RegularPlay,RightFoot,True,True,Bradley Barcola,31.79,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_4G6Sm6,SecondHalf,58,,83.39,23.65,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Jonathan Ikoné,35.68,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_2nnD4h,SecondHalf,73,,96.22,15.24,0.03,0.05,AttemptSaved,False,FastBreak,RightFoot,True,True,Alimami Gory,35.22,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_2oIzC9,SecondHalf,76,,91.9,49.75,0.03,0,Miss,False,SetPiece,LeftFoot,True,False,Pierre Lees-Melou,23.93,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_4XligK,SecondHalf,76,,97.38,35.22,0.41,0.97,Goal,True,SetPiece,RightFoot,True,True,Alimami Gory,31.03,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_3Mk7Wv,SecondHalf,78,,80.8,15.8,0.02,0.22,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Ilan Kebbal,36.97,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_16balu,SecondHalf,79,,96.32,23.58,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Maxime Lopez,31.03,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_1z2mIq,SecondHalf,83,,92.2,47.01,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Luca Koleosho,31.94,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,against,t_41iFW3,s_2m97to,SecondHalf,83,,85.17,21.13,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Gonçalo Ramos,32.4,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,against,t_41iFW3,s_1nIfYz,SecondHalf,83,,95.54,43.3,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,João Neves,29.8,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,against,t_41iFW3,s_1GfEpo,SecondHalf,85,,91.4,44.7,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Ibrahim Mbaye,33.92,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,against,t_41iFW3,s_1doy9R,SecondHalf,90,0,92.6,41.89,0.1,0,Miss,False,RegularPlay,LeftFoot,True,False,Fabián Ruiz,34.31,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,against,t_41iFW3,s_1pyYIq,SecondHalf,90,3,96.8,23.72,0.02,0,AttemptSaved,False,FromCorner,Header,True,False,Marquinhos,33.24,False
+m_41Ecf8,2026-05-17,Paris Saint-Germain,home,for,t_0LMnwp,s_0ca5TF,SecondHalf,90,4,100.16,31.25,0.88,0.99,Goal,True,FastBreak,RightFoot,True,True,Alimami Gory,32.32,False

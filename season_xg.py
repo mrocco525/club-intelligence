@@ -7,7 +7,7 @@ written only when every finished match has exactly one numeric full-match xG per
 Run:  .venv\\Scripts\\python.exe season_xg.py --team barcelona
       .venv\\Scripts\\python.exe season_xg.py --competition premier-league-2025-26 --team arsenal
       .venv\\Scripts\\python.exe season_xg.py --competition ligue-1-2025-26 --team-id t_xxx
-Output: output/<competition>/<team>_xg.csv (gitignored)
+Output: output/<competition>/<team>_xg.csv
 """
 
 from __future__ import annotations

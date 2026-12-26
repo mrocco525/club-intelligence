@@ -1,0 +1,77 @@
+match_id,date,opponent,venue,side,scoreline_goals_fixtures,shot_goals_shots,own_goals_credited,goal_status,match_xg_stats,shot_xg_shots,xg_diff_shots_minus_stats,rounding_tolerance,shots_stats,shots_shots,open_xg_stats,open_xg_shots,set_xg_stats,set_xg_shots,pen_xg_stats,pen_xg_shots,xg_status
+m_19p2mk,2025-08-18,Elche,away,for,1,1,0,equal,1.86,1.86,0.0,0.065,12.0,12,1.78,1.78,0.08,0.08,0.0,0,equal
+m_19p2mk,2025-08-18,Elche,away,against,1,1,0,equal,0.64,0.64,0.0,0.035,6.0,6,0.64,0.64,0.0,0,0.0,0,equal
+m_2mgluZ,2025-08-22,Deportivo Alavés,home,for,1,1,0,equal,1.95,1.95,0.0,0.085,16.0,16,1.74,1.75,0.21,0.2,0.0,0,equal
+m_2mgluZ,2025-08-22,Deportivo Alavés,home,against,0,0,0,equal,1.12,1.12,0.0,0.06,11.0,11,0.85,0.84,0.27,0.28,0.0,0,equal
+m_3xHloy,2025-08-27,Celta Vigo,away,for,1,1,0,equal,0.33,0.34,0.01,0.04,7.0,7,0.26,0.26,0.08,0.08,0.0,0,within rounding tolerance
+m_3xHloy,2025-08-27,Celta Vigo,away,against,1,1,0,equal,0.83,0.85,0.02,0.075,14.0,14,0.42,0.42,0.42,0.43,0.0,0,within rounding tolerance
+m_39aXaz,2025-08-31,Athletic Club,home,for,1,1,0,equal,0.62,0.63,0.01,0.05,9.0,9,0.58,0.59,0.04,0.04,0.0,0,within rounding tolerance
+m_39aXaz,2025-08-31,Athletic Club,home,against,2,1,1,own goal (confirmed),1.11,1.13,0.02,0.08,15.0,15,0.67,0.69,0.43,0.44,0.0,0,within rounding tolerance
+m_1IzBm7,2025-09-14,Levante,away,for,2,2,0,equal,2.12,2.12,0.0,0.145,28.0,28,1.75,1.74,0.38,0.38,0.0,0,equal
+m_1IzBm7,2025-09-14,Levante,away,against,2,2,0,equal,0.73,0.82,0.09,0.03,5.0,5,0.73,0.82,0.0,0,0.0,0,unresolved: open play xG differs by +0.09; shot counts equal
+m_1U8UTA,2025-09-19,Real Sociedad,home,for,3,2,1,own goal (confirmed),2.47,2.26,-0.21,0.11,21.0,21,2.32,2.06,0.15,0.2,0.0,0,unresolved: open play xG differs by -0.26; shot counts equal
+m_1U8UTA,2025-09-19,Real Sociedad,home,against,1,1,0,equal,0.84,0.84,0.0,0.06,11.0,11,0.71,0.71,0.13,0.13,0.0,0,equal
+m_3975A1,2025-09-28,Osasuna,home,for,2,2,0,equal,0.76,0.76,0.0,0.065,12.0,12,0.75,0.75,0.01,0.01,0.0,0,equal
+m_3975A1,2025-09-28,Osasuna,home,against,0,0,0,equal,0.7,0.69,-0.01,0.065,12.0,12,0.59,0.59,0.1,0.1,0.0,0,within rounding tolerance
+m_2tHnwW,2025-10-05,Espanyol,away,for,2,2,0,equal,1.4,1.4,0.0,0.065,12.0,12,1.29,1.29,0.11,0.11,0.0,0,equal
+m_2tHnwW,2025-10-05,Espanyol,away,against,1,1,0,equal,2.28,2.28,0.0,0.075,14.0,14,1.04,1.04,0.44,0.45,0.79,0.79,equal
+m_1QoE99,2025-10-18,Villarreal,away,for,2,2,0,equal,1.18,1.2,0.02,0.085,16.0,16,0.86,0.88,0.32,0.32,0.0,0,within rounding tolerance
+m_1QoE99,2025-10-18,Villarreal,away,against,2,2,0,equal,0.66,0.66,0.0,0.04,7.0,7,0.56,0.56,0.11,0.1,0.0,0,equal
+m_0XsxBD,2025-10-27,Atlético Madrid,home,for,0,0,0,equal,1.07,1.06,-0.01,0.09,17.0,17,1.03,1.02,0.05,0.04,0.0,0,within rounding tolerance
+m_0XsxBD,2025-10-27,Atlético Madrid,home,against,2,2,0,equal,0.6,0.59,-0.01,0.05,9.0,9,0.51,0.5,0.09,0.09,0.0,0,within rounding tolerance
+m_2QS4gl,2025-11-02,Mallorca,home,for,3,3,0,equal,2.36,2.35,-0.01,0.08,15.0,15,2.33,2.32,0.03,0.03,0.0,0,within rounding tolerance
+m_2QS4gl,2025-11-02,Mallorca,home,against,0,0,0,equal,0.62,0.64,0.02,0.075,14.0,14,0.39,0.41,0.22,0.23,0.0,0,within rounding tolerance
+m_4fq6WR,2025-11-09,Valencia,away,for,1,1,0,equal,1.6,1.63,0.03,0.05,9.0,9,1.52,1.55,0.09,0.08,0.0,0,within rounding tolerance
+m_4fq6WR,2025-11-09,Valencia,away,against,1,1,0,equal,1.94,1.95,0.01,0.09,17.0,17,1.62,1.64,0.31,0.31,0.0,0,within rounding tolerance
+m_1gufR7,2025-11-23,Girona,home,for,1,1,0,equal,1.42,1.41,-0.01,0.12,23.0,23,1.07,1.05,0.36,0.36,0.0,0,within rounding tolerance
+m_1gufR7,2025-11-23,Girona,home,against,1,1,0,equal,1.46,1.78,0.32,0.06,11.0,11,1.44,1.75,0.03,0.03,0.0,0,unresolved: open play xG differs by +0.31; shot counts equal
+m_2h9mN3,2025-11-30,Sevilla,away,for,2,2,0,equal,1.1,1.11,0.01,0.05,9.0,9,0.9,0.91,0.2,0.2,0.0,0,within rounding tolerance
+m_2h9mN3,2025-11-30,Sevilla,away,against,0,0,0,equal,0.35,0.34,-0.01,0.05,9.0,9,0.24,0.24,0.1,0.1,0.0,0,within rounding tolerance
+m_0lquI9,2025-12-06,Barcelona,home,for,3,3,0,equal,2.51,2.52,0.01,0.09,17.0,17,0.78,0.78,0.95,0.95,0.79,0.79,within rounding tolerance
+m_0lquI9,2025-12-06,Barcelona,home,against,5,5,0,equal,2.83,2.83,0.0,0.085,16.0,16,1.96,1.96,0.08,0.08,0.79,0.79,equal
+m_3um1jI,2025-12-15,Rayo Vallecano,away,for,0,0,0,equal,0.81,0.8,-0.01,0.07,13.0,13,0.52,0.52,0.29,0.28,0.0,0,within rounding tolerance
+m_3um1jI,2025-12-15,Rayo Vallecano,away,against,0,0,0,equal,1.86,1.92,0.06,0.12,23.0,23,0.59,0.6,1.27,1.32,0.0,0,within rounding tolerance
+m_1DE6dL,2025-12-21,Getafe,home,for,4,4,0,equal,3.3,3.35,0.05,0.1,19.0,19,2.04,2.06,1.26,1.29,0.0,0,within rounding tolerance
+m_1DE6dL,2025-12-21,Getafe,home,against,0,0,0,equal,1.42,1.41,-0.01,0.08,15.0,15,0.44,0.43,0.19,0.19,0.79,0.79,within rounding tolerance
+m_0oBsaA,2026-01-04,Real Madrid,away,for,1,1,0,equal,1.06,1.05,-0.01,0.07,13.0,13,1.0,0.99,0.06,0.06,0.0,0,within rounding tolerance
+m_0oBsaA,2026-01-04,Real Madrid,away,against,5,5,0,equal,2.94,2.92,-0.02,0.1,19.0,19,1.67,2.17,1.27,0.75,0.0,0,within rounding tolerance
+m_3blaKl,2026-01-10,Real Oviedo,away,for,1,1,0,equal,2.24,2.26,0.02,0.08,15.0,15,2.17,2.2,0.07,0.06,0.0,0,within rounding tolerance
+m_3blaKl,2026-01-10,Real Oviedo,away,against,1,1,0,equal,1.24,1.08,-0.16,0.07,13.0,13,1.06,0.94,0.18,0.14,0.0,0,unresolved: open play xG differs by -0.12; shot counts equal
+m_3jy0c8,2026-01-17,Villarreal,home,for,2,2,0,equal,1.07,1.06,-0.01,0.08,15.0,15,0.89,0.88,0.18,0.18,0.0,0,within rounding tolerance
+m_3jy0c8,2026-01-17,Villarreal,home,against,0,0,0,equal,1.02,1.01,-0.01,0.05,9.0,9,0.97,0.96,0.05,0.05,0.0,0,within rounding tolerance
+m_3aLNUN,2026-01-25,Deportivo Alavés,away,for,1,1,0,equal,1.27,1.26,-0.01,0.095,18.0,18,0.89,0.88,0.38,0.38,0.0,0,within rounding tolerance
+m_3aLNUN,2026-01-25,Deportivo Alavés,away,against,2,2,0,equal,1.32,1.35,0.03,0.09,17.0,17,0.9,0.93,0.42,0.42,0.0,0,within rounding tolerance
+m_4gYBCK,2026-02-01,Valencia,home,for,2,2,0,equal,1.87,1.89,0.02,0.075,14.0,14,1.03,1.05,0.05,0.05,0.79,0.79,within rounding tolerance
+m_4gYBCK,2026-02-01,Valencia,home,against,1,1,0,equal,1.9,1.93,0.03,0.08,15.0,15,0.93,0.94,0.19,0.2,0.78,0.79,within rounding tolerance
+m_0FweDY,2026-02-08,Atlético Madrid,away,for,1,1,0,equal,0.7,0.7,0.0,0.045,8.0,8,0.63,0.63,0.07,0.07,0.0,0,equal
+m_0FweDY,2026-02-08,Atlético Madrid,away,against,0,0,0,equal,0.67,0.67,0.0,0.055,10.0,10,0.21,0.21,0.47,0.46,0.0,0,equal
+m_1n8nEe,2026-02-15,Mallorca,away,for,2,2,0,equal,2.04,2.15,0.11,0.09,17.0,17,1.62,1.74,0.42,0.41,0.0,0,unresolved: open play xG differs by +0.12; shot counts equal
+m_1n8nEe,2026-02-15,Mallorca,away,against,1,1,0,equal,1.1,1.12,0.02,0.075,14.0,14,0.39,0.46,0.71,0.66,0.0,0,within rounding tolerance
+m_44Fh6b,2026-02-21,Rayo Vallecano,home,for,1,1,0,equal,1.86,1.98,0.12,0.075,14.0,14,1.73,1.86,0.12,0.12,0.0,0,unresolved: open play xG differs by +0.13; shot counts equal
+m_44Fh6b,2026-02-21,Rayo Vallecano,home,against,1,1,0,equal,0.88,0.89,0.01,0.065,12.0,12,0.47,0.48,0.42,0.41,0.0,0,within rounding tolerance
+m_0mqc5W,2026-03-01,Sevilla,home,for,2,2,0,equal,1.59,1.57,-0.02,0.05,9.0,9,1.5,1.48,0.09,0.09,0.0,0,within rounding tolerance
+m_0mqc5W,2026-03-01,Sevilla,home,against,2,2,0,equal,0.87,0.86,-0.01,0.075,14.0,14,0.75,0.74,0.12,0.12,0.0,0,within rounding tolerance
+m_4RxygM,2026-03-08,Getafe,away,for,0,0,0,equal,1.38,1.39,0.01,0.075,14.0,14,0.93,0.93,0.45,0.46,0.0,0,within rounding tolerance
+m_4RxygM,2026-03-08,Getafe,away,against,2,2,0,equal,0.41,0.41,0.0,0.05,9.0,9,0.16,0.17,0.25,0.24,0.0,0,equal
+m_4U8aJM,2026-03-15,Celta Vigo,home,for,1,1,0,equal,1.47,1.47,0.0,0.1,19.0,19,0.8,0.8,0.67,0.67,0.0,0,equal
+m_4U8aJM,2026-03-15,Celta Vigo,home,against,1,1,0,equal,0.75,0.76,0.01,0.04,7.0,7,0.7,0.71,0.05,0.05,0.0,0,within rounding tolerance
+m_2qhRSY,2026-03-22,Athletic Club,away,for,1,1,0,equal,0.47,0.48,0.01,0.06,11.0,11,0.39,0.39,0.08,0.09,0.0,0,within rounding tolerance
+m_2qhRSY,2026-03-22,Athletic Club,away,against,2,2,0,equal,1.26,1.29,0.03,0.06,11.0,11,1.15,1.18,0.11,0.11,0.0,0,within rounding tolerance
+m_3TNrSD,2026-04-04,Espanyol,home,for,0,0,0,equal,1.38,1.49,0.11,0.1,19.0,19,1.23,1.35,0.15,0.14,0.0,0,unresolved: open play xG differs by +0.12; shot counts equal
+m_3TNrSD,2026-04-04,Espanyol,home,against,0,0,0,equal,0.2,0.24,0.04,0.045,8.0,8,0.14,0.18,0.06,0.06,0.0,0,within rounding tolerance
+m_0I9XFJ,2026-04-12,Osasuna,away,for,1,1,0,equal,0.41,0.56,0.15,0.045,8.0,8,0.32,0.3,0.09,0.26,0.0,0,unresolved: set play xG differs by +0.17; shot counts equal
+m_0I9XFJ,2026-04-12,Osasuna,away,against,1,1,0,equal,1.45,1.46,0.01,0.065,12.0,12,0.54,0.55,0.12,0.12,0.79,0.79,within rounding tolerance
+m_1qSAvk,2026-04-21,Girona,away,for,3,3,0,equal,1.04,1.04,0.0,0.04,7.0,7,0.74,0.74,0.3,0.3,0.0,0,equal
+m_1qSAvk,2026-04-21,Girona,away,against,2,2,0,equal,1.38,1.49,0.11,0.05,9.0,9,0.5,0.6,0.1,0.1,0.79,0.79,unresolved: open play xG differs by +0.10; shot counts equal
+m_1iSjF2,2026-04-24,Real Madrid,home,for,1,1,0,equal,1.08,1.08,0.0,0.1,19.0,19,0.71,0.7,0.37,0.38,0.0,0,equal
+m_1iSjF2,2026-04-24,Real Madrid,home,against,1,1,0,equal,1.19,1.22,0.03,0.065,12.0,12,1.18,1.21,0.01,0.01,0.0,0,within rounding tolerance
+m_4eRvhb,2026-05-03,Real Oviedo,home,for,3,3,0,equal,1.53,1.53,0.0,0.055,10.0,10,1.53,1.53,0.0,0,0.0,0,equal
+m_4eRvhb,2026-05-03,Real Oviedo,home,against,0,0,0,equal,1.59,1.6,0.01,0.09,17.0,17,1.21,1.21,0.38,0.39,0.0,0,within rounding tolerance
+m_00G2wC,2026-05-09,Real Sociedad,away,for,2,2,0,equal,1.94,1.95,0.01,0.075,14.0,14,1.76,1.95,0.18,0,0.0,0,within rounding tolerance
+m_00G2wC,2026-05-09,Real Sociedad,away,against,2,2,0,equal,2.4,2.47,0.07,0.075,14.0,14,1.6,1.67,0.01,0.01,0.79,0.79,within rounding tolerance
+m_4J9uFR,2026-05-12,Elche,home,for,2,2,0,equal,1.8,1.79,-0.01,0.085,16.0,16,1.07,1.07,0.72,0.72,0.0,0,within rounding tolerance
+m_4J9uFR,2026-05-12,Elche,home,against,1,1,0,equal,0.4,0.39,-0.01,0.045,8.0,8,0.34,0.33,0.06,0.06,0.0,0,within rounding tolerance
+m_28gY04,2026-05-17,Barcelona,away,for,1,1,0,equal,0.97,0.98,0.01,0.04,7.0,7,0.14,0.14,0.05,0.05,0.78,0.79,within rounding tolerance
+m_28gY04,2026-05-17,Barcelona,away,against,3,3,0,equal,1.12,1.12,0.0,0.08,15.0,15,1.05,1.05,0.07,0.07,0.0,0,equal
+m_3XiqKF,2026-05-23,Levante,home,for,2,2,0,equal,1.57,1.57,0.0,0.1,19.0,19,1.18,1.18,0.38,0.39,0.0,0,equal
+m_3XiqKF,2026-05-23,Levante,home,against,1,1,0,equal,2.53,2.78,0.25,0.08,15.0,15,2.0,2.25,0.53,0.53,0.0,0,unresolved: open play xG differs by +0.25; shot counts equal

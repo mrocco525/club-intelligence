@@ -1,0 +1,77 @@
+match_id,date,opponent,venue,side,scoreline_goals_fixtures,shot_goals_shots,own_goals_credited,goal_status,match_xg_stats,shot_xg_shots,xg_diff_shots_minus_stats,rounding_tolerance,shots_stats,shots_shots,open_xg_stats,open_xg_shots,set_xg_stats,set_xg_shots,pen_xg_stats,pen_xg_shots,xg_status
+m_0jzfbb,2025-08-15,Real Oviedo,home,for,2,2,0,equal,2.44,2.43,-0.01,0.13,25.0,25,1.62,1.62,0.82,0.81,0.0,0,within rounding tolerance
+m_0jzfbb,2025-08-15,Real Oviedo,home,against,0,0,0,equal,0.93,0.93,0.0,0.03,5.0,5,0.08,0.08,0.06,0.06,0.79,0.79,equal
+m_156AAl,2025-08-24,Girona,home,for,5,5,0,equal,2.3,2.3,0.0,0.1,19.0,19,2.01,2.02,0.28,0.28,0.0,0,equal
+m_156AAl,2025-08-24,Girona,home,against,0,0,0,equal,0.14,0.14,0.0,0.03,5.0,5,0.13,0.13,0.01,0.01,0.0,0,equal
+m_12Ai8Q,2025-08-31,Celta Vigo,away,for,1,1,0,equal,1.04,1.04,0.0,0.045,8.0,8,0.9,0.9,0.14,0.14,0.0,0,equal
+m_12Ai8Q,2025-08-31,Celta Vigo,away,against,1,1,0,equal,0.96,0.96,0.0,0.055,10.0,10,0.88,0.88,0.08,0.08,0.0,0,equal
+m_3CRhJ3,2025-09-13,Atlético Madrid,away,for,0,0,0,equal,1.03,1.03,0.0,0.045,8.0,8,0.7,0.7,0.33,0.33,0.0,0,equal
+m_3CRhJ3,2025-09-13,Atlético Madrid,away,against,2,2,0,equal,1.01,1.01,0.0,0.045,8.0,8,0.91,0.92,0.09,0.09,0.0,0,equal
+m_2SsLls,2025-09-20,Osasuna,home,for,2,2,0,equal,2.55,2.59,0.04,0.135,26.0,26,2.15,2.18,0.4,0.41,0.0,0,within rounding tolerance
+m_2SsLls,2025-09-20,Osasuna,home,against,1,1,0,equal,1.8,1.8,0.0,0.035,6.0,6,0.16,0.16,0.85,0.85,0.79,0.79,equal
+m_1b6Wi9,2025-09-23,Sevilla,away,for,2,2,0,equal,1.95,1.95,0.0,0.065,12.0,12,1.83,1.87,0.11,0.08,0.0,0,equal
+m_1b6Wi9,2025-09-23,Sevilla,away,against,1,1,0,equal,0.97,0.97,0.0,0.085,16.0,16,0.8,0.79,0.17,0.18,0.0,0,equal
+m_1zP481,2025-09-27,Athletic Club,home,for,1,1,0,equal,1.22,1.23,0.01,0.075,14.0,14,1.11,1.12,0.11,0.11,0.0,0,within rounding tolerance
+m_1zP481,2025-09-27,Athletic Club,home,against,0,0,0,equal,1.44,1.52,0.08,0.085,16.0,16,0.65,0.65,0.79,0.87,0.0,0,within rounding tolerance
+m_2vCYYT,2025-10-04,Real Madrid,away,for,1,1,0,equal,1.0,1.01,0.01,0.05,9.0,9,1.0,1.01,0.0,0,0.0,0,within rounding tolerance
+m_2vCYYT,2025-10-04,Real Madrid,away,against,3,3,0,equal,3.52,3.51,-0.01,0.135,26.0,26,2.29,2.29,0.43,0.43,0.79,0.79,within rounding tolerance
+m_1QoE99,2025-10-18,Real Betis,home,for,2,2,0,equal,0.66,0.66,0.0,0.04,7.0,7,0.56,0.56,0.11,0.1,0.0,0,equal
+m_1QoE99,2025-10-18,Real Betis,home,against,2,2,0,equal,1.18,1.2,0.02,0.085,16.0,16,0.86,0.88,0.32,0.32,0.0,0,within rounding tolerance
+m_0JU8Lg,2025-10-25,Valencia,away,for,2,2,0,equal,2.18,2.22,0.04,0.065,12.0,12,1.14,1.18,0.25,0.25,0.79,0.79,within rounding tolerance
+m_0JU8Lg,2025-10-25,Valencia,away,against,0,0,0,equal,0.8,0.79,-0.01,0.08,15.0,15,0.62,0.61,0.17,0.18,0.0,0,within rounding tolerance
+m_0fplYH,2025-11-01,Rayo Vallecano,home,for,4,4,0,equal,3.02,3.17,0.15,0.085,16.0,16,2.87,3.02,0.15,0.15,0.0,0,unresolved: open play xG differs by +0.15; shot counts equal
+m_0fplYH,2025-11-01,Rayo Vallecano,home,against,0,0,0,equal,1.02,0.99,-0.03,0.07,13.0,13,0.99,0.97,0.02,0.02,0.0,0,within rounding tolerance
+m_4CUytC,2025-11-08,Espanyol,away,for,2,2,0,equal,1.61,2.05,0.44,0.05,9.0,9,1.56,2.0,0.05,0.05,0.0,0,unresolved: open play xG differs by +0.44; shot counts equal
+m_4CUytC,2025-11-08,Espanyol,away,against,0,0,0,equal,0.5,0.5,0.0,0.075,14.0,14,0.44,0.44,0.06,0.06,0.0,0,equal
+m_0vZ9sc,2025-11-22,Mallorca,home,for,2,2,0,equal,2.23,2.22,-0.01,0.075,14.0,14,2.09,2.08,0.14,0.14,0.0,0,within rounding tolerance
+m_0vZ9sc,2025-11-22,Mallorca,home,against,1,1,0,equal,1.02,0.94,-0.08,0.05,9.0,9,0.96,0.88,0.06,0.06,0.0,0,unresolved: open play xG differs by -0.08; shot counts equal
+m_02O7cH,2025-11-30,Real Sociedad,away,for,3,3,0,equal,1.51,1.49,-0.02,0.055,10.0,10,1.39,1.39,0.12,0.1,0.0,0,within rounding tolerance
+m_02O7cH,2025-11-30,Real Sociedad,away,against,2,2,0,equal,1.02,1.02,0.0,0.095,18.0,18,0.43,0.43,0.59,0.59,0.0,0,equal
+m_3jcLL6,2025-12-06,Getafe,home,for,2,2,0,equal,0.61,0.61,0.0,0.055,10.0,10,0.38,0.39,0.23,0.22,0.0,0,equal
+m_3jcLL6,2025-12-06,Getafe,home,against,0,0,0,equal,0.22,0.28,0.06,0.035,6.0,6,0.1,0.1,0.12,0.18,0.0,0,unresolved: set play xG differs by +0.06; shot counts equal
+m_2YmoFZ,2025-12-21,Barcelona,home,for,0,0,0,equal,1.66,1.74,0.08,0.075,14.0,14,1.5,1.56,0.16,0.18,0.0,0,unresolved: open play xG differs by +0.06; shot counts equal
+m_2YmoFZ,2025-12-21,Barcelona,home,against,2,2,0,equal,2.72,2.74,0.02,0.1,19.0,19,1.84,1.86,0.09,0.09,0.79,0.79,within rounding tolerance
+m_3ATChK,2026-01-03,Elche,away,for,3,3,0,equal,1.74,1.75,0.01,0.065,12.0,12,1.34,1.34,0.41,0.41,0.0,0,within rounding tolerance
+m_3ATChK,2026-01-03,Elche,away,against,1,1,0,equal,1.32,1.31,-0.01,0.085,16.0,16,1.14,1.13,0.18,0.18,0.0,0,within rounding tolerance
+m_1bCOpK,2026-01-10,Deportivo Alavés,home,for,3,3,0,equal,1.5,1.54,0.04,0.06,11.0,11,1.49,1.53,0.01,0.01,0.0,0,within rounding tolerance
+m_1bCOpK,2026-01-10,Deportivo Alavés,home,against,1,1,0,equal,0.94,0.95,0.01,0.085,16.0,16,0.79,0.8,0.15,0.15,0.0,0,within rounding tolerance
+m_3jy0c8,2026-01-17,Real Betis,away,for,0,0,0,equal,1.02,1.01,-0.01,0.05,9.0,9,0.97,0.96,0.05,0.05,0.0,0,within rounding tolerance
+m_3jy0c8,2026-01-17,Real Betis,away,against,2,2,0,equal,1.07,1.06,-0.01,0.08,15.0,15,0.89,0.88,0.18,0.18,0.0,0,within rounding tolerance
+m_1B3NB2,2026-01-24,Real Madrid,home,for,0,0,0,equal,0.58,0.61,0.03,0.045,8.0,8,0.35,0.39,0.22,0.22,0.0,0,within rounding tolerance
+m_1B3NB2,2026-01-24,Real Madrid,home,against,2,2,0,equal,1.63,1.63,0.0,0.075,14.0,14,0.62,0.62,0.22,0.22,0.78,0.79,equal
+m_0LLlQP,2026-01-31,Osasuna,away,for,2,2,0,equal,0.92,0.97,0.05,0.03,5.0,5,0.04,0.04,0.09,0.14,0.79,0.79,unresolved: set play xG differs by +0.05; shot counts equal
+m_0LLlQP,2026-01-31,Osasuna,away,against,2,2,0,equal,1.37,1.38,0.01,0.08,15.0,15,1.12,1.13,0.25,0.25,0.0,0,within rounding tolerance
+m_0V4QCs,2026-02-09,Espanyol,home,for,4,3,1,own goal (confirmed),0.77,0.76,-0.01,0.055,10.0,10,0.67,0.66,0.09,0.1,0.0,0,within rounding tolerance
+m_0V4QCs,2026-02-09,Espanyol,home,against,1,1,0,equal,0.51,0.53,0.02,0.05,9.0,9,0.37,0.38,0.15,0.15,0.0,0,within rounding tolerance
+m_3mKHMk,2026-02-14,Getafe,away,for,1,1,0,equal,0.6,0.67,0.07,0.045,8.0,8,0.51,0.6,0.09,0.07,0.0,0,unresolved: open play xG differs by +0.09; shot counts equal
+m_3mKHMk,2026-02-14,Getafe,away,against,2,2,0,equal,1.48,1.5,0.02,0.03,5.0,5,0.69,0.71,0.0,0,0.79,0.79,within rounding tolerance
+m_2NH5Tk,2026-02-18,Levante,away,for,1,1,0,equal,2.4,2.81,0.41,0.08,15.0,15,1.66,2.04,0.74,0.77,0.0,0,unresolved: open play xG differs by +0.38; shot counts equal
+m_2NH5Tk,2026-02-18,Levante,away,against,0,0,0,equal,0.92,0.93,0.01,0.085,16.0,16,0.32,0.34,0.6,0.59,0.0,0,within rounding tolerance
+m_1vJ7sw,2026-02-22,Valencia,home,for,2,2,0,equal,2.34,2.34,0.0,0.065,12.0,12,1.28,1.28,0.28,0.27,0.78,0.79,equal
+m_1vJ7sw,2026-02-22,Valencia,home,against,1,1,0,equal,1.53,1.6,0.07,0.045,8.0,8,0.68,0.75,0.06,0.06,0.79,0.79,unresolved: open play xG differs by +0.07; shot counts equal
+m_2mXVQY,2026-02-28,Barcelona,away,for,1,1,0,equal,1.31,1.31,0.0,0.035,6.0,6,0.78,0.77,0.54,0.54,0.0,0,equal
+m_2mXVQY,2026-02-28,Barcelona,away,against,4,4,0,equal,3.2,3.2,0.0,0.1,19.0,19,2.93,2.93,0.27,0.27,0.0,0,equal
+m_1TlVoA,2026-03-08,Elche,home,for,2,2,0,equal,1.58,1.61,0.03,0.085,16.0,16,1.52,1.55,0.07,0.06,0.0,0,within rounding tolerance
+m_1TlVoA,2026-03-08,Elche,home,against,1,1,0,equal,1.22,1.21,-0.01,0.07,13.0,13,0.6,0.59,0.62,0.62,0.0,0,within rounding tolerance
+m_0YGDXV,2026-03-13,Deportivo Alavés,away,for,1,1,0,equal,0.59,0.63,0.04,0.055,10.0,10,0.51,0.55,0.08,0.08,0.0,0,within rounding tolerance
+m_0YGDXV,2026-03-13,Deportivo Alavés,away,against,1,0,1,own goal (confirmed),0.22,0.22,0.0,0.045,8.0,8,0.16,0.16,0.06,0.06,0.0,0,equal
+m_2N9Il8,2026-03-20,Real Sociedad,home,for,3,3,0,equal,3.7,3.85,0.15,0.11,21.0,21,3.02,3.16,0.68,0.69,0.0,0,unresolved: open play xG differs by +0.14; shot counts equal
+m_2N9Il8,2026-03-20,Real Sociedad,home,against,1,1,0,equal,1.08,1.09,0.01,0.06,11.0,11,1.05,1.05,0.04,0.04,0.0,0,within rounding tolerance
+m_3eqZbM,2026-04-06,Girona,away,for,0,0,0,equal,0.55,0.53,-0.02,0.05,9.0,9,0.55,0.53,0.0,0,0.0,0,within rounding tolerance
+m_3eqZbM,2026-04-06,Girona,away,against,1,0,1,own goal (confirmed),0.48,0.46,-0.02,0.055,10.0,10,0.26,0.25,0.22,0.21,0.0,0,within rounding tolerance
+m_0bR2jb,2026-04-12,Athletic Club,away,for,2,2,0,equal,1.31,1.29,-0.02,0.065,12.0,12,1.29,1.27,0.02,0.02,0.0,0,within rounding tolerance
+m_0bR2jb,2026-04-12,Athletic Club,away,against,1,1,0,equal,1.16,1.17,0.01,0.095,18.0,18,0.9,0.91,0.26,0.26,0.0,0,within rounding tolerance
+m_0gqfZQ,2026-04-23,Real Oviedo,away,for,1,1,0,equal,1.39,1.39,0.0,0.04,7.0,7,0.6,0.6,0.0,0,0.79,0.79,equal
+m_0gqfZQ,2026-04-23,Real Oviedo,away,against,1,1,0,equal,0.8,0.8,0.0,0.08,15.0,15,0.44,0.45,0.35,0.35,0.0,0,equal
+m_3K7Zxv,2026-04-26,Celta Vigo,home,for,2,2,0,equal,1.89,1.94,0.05,0.07,13.0,13,1.02,0.92,0.08,0.23,0.79,0.79,within rounding tolerance
+m_3K7Zxv,2026-04-26,Celta Vigo,home,against,1,1,0,equal,1.98,1.98,0.0,0.05,9.0,9,1.06,1.05,0.14,0.14,0.78,0.79,equal
+m_3QFBE7,2026-05-02,Levante,home,for,5,5,0,equal,2.36,2.37,0.01,0.105,20.0,20,2.09,2.1,0.27,0.27,0.0,0,within rounding tolerance
+m_3QFBE7,2026-05-02,Levante,home,against,1,1,0,equal,0.76,0.76,0.0,0.065,12.0,12,0.62,0.61,0.15,0.15,0.0,0,equal
+m_0W8xa4,2026-05-10,Mallorca,away,for,1,1,0,equal,1.12,1.11,-0.01,0.04,7.0,7,0.28,0.28,0.05,0.04,0.79,0.79,within rounding tolerance
+m_0W8xa4,2026-05-10,Mallorca,away,against,1,1,0,equal,1.74,1.74,0.0,0.095,18.0,18,1.57,1.57,0.17,0.17,0.0,0,equal
+m_1ixWt6,2026-05-13,Sevilla,home,for,2,2,0,equal,0.83,0.83,0.0,0.035,6.0,6,0.77,0.78,0.05,0.05,0.0,0,equal
+m_1ixWt6,2026-05-13,Sevilla,home,against,3,3,0,equal,0.87,0.85,-0.02,0.07,13.0,13,0.65,0.64,0.21,0.21,0.0,0,within rounding tolerance
+m_0lboNh,2026-05-17,Rayo Vallecano,away,for,0,0,0,equal,0.97,0.97,0.0,0.06,11.0,11,0.53,0.53,0.44,0.44,0.0,0,equal
+m_0lboNh,2026-05-17,Rayo Vallecano,away,against,2,2,0,equal,1.49,1.53,0.04,0.08,15.0,15,1.46,1.49,0.03,0.04,0.0,0,within rounding tolerance
+m_1CchVn,2026-05-24,Atlético Madrid,home,for,5,5,0,equal,2.48,2.48,0.0,0.075,14.0,14,1.6,1.59,0.1,0.1,0.78,0.79,equal
+m_1CchVn,2026-05-24,Atlético Madrid,home,against,1,1,0,equal,1.16,1.16,0.0,0.05,9.0,9,0.56,0.56,0.6,0.6,0.0,0,equal

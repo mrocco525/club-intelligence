@@ -1,0 +1,980 @@
+match_id,date,opponent,venue,side,team_id,shot_id,period,minute,minute_added,x,y,xg,xgot,outcome,is_goal,situation,shot_type,is_inside_box,is_on_target,player,goal_crossed_y,own_goal
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_0MrUXH,FirstHalf,11,,94.68,32.25,0.03,0,Miss,False,FromCorner,Header,True,False,Florian Lejeune,30.72,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_234EjN,FirstHalf,13,,75.84,27.61,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Pedro Díaz,45.19,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_209pdU,FirstHalf,17,,97.86,30.23,0.15,0,Miss,False,RegularPlay,LeftFoot,True,False,Jorge de Frutos,25.82,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_0fBr5n,FirstHalf,18,,101.49,30.26,0.48,0.73,Goal,True,RegularPlay,RightFoot,True,True,Jorge de Frutos,33.01,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_1iW6Ra,FirstHalf,20,,102.25,33.54,0.95,0.99,Goal,True,RegularPlay,LeftFoot,True,True,Álvaro Garcia,33.39,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,for,t_1pKstK,s_3qHO4Y,FirstHalf,24,,83.16,20.85,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Yangel Herrera,38.45,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,for,t_1pKstK,s_1KKVBF,FirstHalf,28,,80.12,23.86,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Yáser Asprilla,33.39,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_1nYou8,FirstHalf,45,0,94,34,0.79,0.81,Goal,True,Penalty,LeftFoot,True,True,Isi Palazón,31.33,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_3hxpgS,FirstHalf,45,4,93.6,41.06,0.53,0.67,AttemptSaved,False,RegularPlay,RightFoot,True,True,Pathé Ciss,32.17,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_4Da6oJ,FirstHalf,45,6,93,27.61,0.02,0,Miss,False,RegularPlay,Header,True,False,Isi Palazón,23.23,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_14cnms,SecondHalf,48,,73.25,37.66,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Unai López,45.4,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_3r1ILT,SecondHalf,54,,76.63,35.14,0.02,0,Miss,False,FromCorner,RightFoot,False,False,Pedro Díaz,43.16,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_2EswUc,SecondHalf,56,,77.98,44.28,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Pep Chavarría,35.75,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,for,t_1pKstK,s_2De8CH,SecondHalf,57,,96.61,39.55,0.25,0.68,Goal,True,FastBreak,RightFoot,True,True,Joel Roca,35.75,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_1AY5ZC,SecondHalf,61,,96.32,39.38,0.04,0,Miss,False,FromCorner,Header,True,False,Pelayo Fernández,48.55,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_3lzwCL,SecondHalf,66,,90.8,47.01,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Pep Chavarría,34.08,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,for,t_1pKstK,s_2p1qwz,SecondHalf,73,,99.11,30.57,0.12,0,Miss,False,FromCorner,Header,True,False,Ladislav Krejcí,28.79,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,for,t_1pKstK,s_1KP223,SecondHalf,74,,80.8,35.75,0.05,0.04,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Thomas Lemar,32.78,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,for,t_1pKstK,s_1OTjAI,SecondHalf,79,,93.4,30.34,0.05,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Portu,34.31,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,for,t_1pKstK,s_1KFQQH,SecondHalf,82,,78.99,29.88,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Thomas Lemar,33.39,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_4SpY6u,SecondHalf,89,,91.9,22.6,0.06,0,Miss,False,FastBreak,RightFoot,True,False,Óscar Valentín,36.14,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_0ZpkS9,SecondHalf,90,8,95.54,34.69,0.17,0,AttemptSaved,False,SetPiece,RightFoot,True,True,Pathé Ciss,31.94,False
+m_1razoM,2025-08-15,Rayo Vallecano,home,against,t_17aOG3,s_4eEqhI,SecondHalf,90,8,99.5,38.37,0.11,0,Miss,False,SetPiece,LeftFoot,True,False,Florian Lejeune,5.64,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_4bULXS,FirstHalf,2,,96.22,37.43,0.08,0.05,AttemptSaved,False,RegularPlay,RightFoot,True,True,Etta Eyong,34.15,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_0Z5TOX,FirstHalf,2,,96.8,28.2,0.04,0,Miss,False,RegularPlay,Header,True,False,Tajon Buchanan,66.56,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_1KFw1u,FirstHalf,7,,93.1,32.4,0.45,0.52,Goal,True,RegularPlay,LeftFoot,True,True,Nicolas Pépé,35.22,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_3SdTv8,FirstHalf,13,,86.89,31.71,0.07,0,Miss,False,RegularPlay,LeftFoot,False,False,Santi Comesaña,42.29,False
+m_156AAl,2025-08-24,Villarreal,away,for,t_1pKstK,s_4bvGEi,FirstHalf,14,,93.2,35.98,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Dawda Camara,34.61,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_0HNUJ2,FirstHalf,16,,101.59,19.09,0.03,0.18,Goal,True,RegularPlay,RightFoot,True,True,Tajon Buchanan,32.78,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_3IUdrf,FirstHalf,22,,95.45,23.23,0.11,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Nicolas Pépé,31.79,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_1OWI7C,FirstHalf,24,,98.15,35.75,0.12,0,AttemptSaved,False,RegularPlay,Header,True,False,Nicolas Pépé,35.37,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_1oXnPb,FirstHalf,25,,102.44,27.61,0.19,0.55,Goal,True,FromCorner,Header,True,True,Rafa Marín,35.22,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_0d9UBj,FirstHalf,28,,101.49,34.84,0.33,0.31,Goal,True,RegularPlay,RightFoot,True,True,Tajon Buchanan,33.16,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_3qNU7d,FirstHalf,33,,98.63,34.76,0.31,0.1,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Etta Eyong,34.23,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_2HmUzB,FirstHalf,39,,90.5,47.22,0.05,0,Miss,False,RegularPlay,LeftFoot,True,False,Pape Gueye,23.09,False
+m_156AAl,2025-08-24,Villarreal,away,for,t_1pKstK,s_2B6zf4,FirstHalf,45,0,72.91,48.84,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Joel Roca,32.63,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_4SYgDP,FirstHalf,45,4,75.05,33.39,0.03,0,Miss,False,FastBreak,RightFoot,False,False,Etta Eyong,39.88,False
+m_156AAl,2025-08-24,Villarreal,away,for,t_1pKstK,s_0sIAeV,FirstHalf,45,5,81.81,40.64,0.01,0,AttemptSaved,False,SetPiece,LeftFoot,False,False,Joel Roca,35.75,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_4dACBt,SecondHalf,49,,99.78,41.23,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Etta Eyong,33.7,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_0EjG2x,SecondHalf,61,,81.47,42.18,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Pape Gueye,34,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_152BmV,SecondHalf,64,,90.6,21.34,0.07,0.22,Goal,True,FastBreak,RightFoot,True,True,Tajon Buchanan,31.25,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_2lSjsx,SecondHalf,67,,97.47,33.77,0.09,0,AttemptSaved,False,SetPiece,Header,True,False,Santiago Mouriño,36.52,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_31nHk3,SecondHalf,69,,84.06,34.46,0.08,0,Miss,False,RegularPlay,RightFoot,False,False,Thomas Partey,26.11,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_1U7qtE,SecondHalf,80,,83.72,29.97,0.09,0,Miss,False,RegularPlay,LeftFoot,False,False,Thomas Partey,39.46,False
+m_156AAl,2025-08-24,Villarreal,away,for,t_1pKstK,s_4Xs8VI,SecondHalf,81,,96.89,15.66,0.01,0.03,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Yáser Asprilla,32.93,False
+m_156AAl,2025-08-24,Villarreal,away,against,t_4SV4jg,s_08WXOw,SecondHalf,81,,84.06,41.77,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Alberto Moleiro,32.17,False
+m_156AAl,2025-08-24,Villarreal,away,for,t_1pKstK,s_3LupXP,SecondHalf,83,,90.5,17.62,0.02,0.02,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Yáser Asprilla,33.24,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_4d7iVY,FirstHalf,5,,80.68,45.61,0.01,0.1,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Álex Moreno,30.42,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_34nm6s,FirstHalf,9,,93.5,25.19,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Rubén Vargas,32.47,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_4fjNkj,FirstHalf,10,,97.76,40.72,0.05,0,Miss,False,FromCorner,RightFoot,True,False,Kike Salas,33.31,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_2tkVUR,FirstHalf,12,,83.84,20.99,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Yáser Asprilla,34.15,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_4BuAZa,FirstHalf,27,,83.61,37.66,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Thomas Lemar,34.38,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_3We3ot,FirstHalf,27,,85.6,18.81,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Yáser Asprilla,40.89,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_2Ld16U,FirstHalf,28,,82.94,47.71,0.03,0.19,AttemptSaved,False,RegularPlay,RightFoot,False,True,Alfon González,36.44,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_3UVnFQ,FirstHalf,30,,91.3,35.98,0.14,0.34,Goal,True,RegularPlay,RightFoot,True,True,Alfon González,35.6,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_1fH5Ln,FirstHalf,34,,92.3,50.87,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Gabriel Suazo,30.57,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_1UqGIN,FirstHalf,37,,86.67,18.95,0.02,0,Miss,False,FromCorner,RightFoot,False,False,Joel Roca,31.41,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_0I0U75,FirstHalf,41,,92.6,25.3,0.15,0,Miss,False,FastBreak,LeftFoot,True,False,Rubén Vargas,42.87,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_1Y20KM,FirstHalf,44,,90.6,31.03,0.29,0,Post,False,RegularPlay,LeftFoot,True,False,Isaac Romero,30.27,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_2VJVf2,FirstHalf,44,,76.07,39.88,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Nemanja Gudelj,27.78,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_1HieG4,FirstHalf,45,1,94.48,45.12,0.06,0.08,AttemptSaved,False,FastBreak,RightFoot,True,True,Alfon González,35.6,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_1JhPRa,SecondHalf,52,,96.8,36.44,0.05,0,AttemptSaved,False,FromCorner,Header,True,False,Vitor Reis,32.93,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_3XB8d6,SecondHalf,52,,96.32,20.15,0.03,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Axel Witsel,35.53,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_2AONhS,SecondHalf,52,,101.97,32.86,0.57,0.8,AttemptSaved,False,FromCorner,RightFoot,True,True,David López,35.22,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_0vYoJC,SecondHalf,54,,94.77,19.8,0.03,0,AttemptSaved,False,IndividualPlay,LeftFoot,True,False,Yáser Asprilla,32.93,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_1Jwqfv,SecondHalf,55,,93.5,42.06,0.36,0.64,Goal,True,FastBreak,LeftFoot,True,True,Isaac Romero,31.79,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_1OGP5t,SecondHalf,60,,74.71,28.45,0.02,0.13,AttemptSaved,False,SetPiece,LeftFoot,False,True,Yáser Asprilla,36.59,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_0DhSOV,SecondHalf,66,,78.99,41.6,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Joel Roca,35.45,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_0MwOrW,SecondHalf,69,,98.44,46.03,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Joel Roca,35.53,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_0fD686,SecondHalf,69,,97.18,39.71,0.04,0.05,AttemptSaved,False,FromCorner,Header,True,True,Dawda Camara,34.46,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_0r4B72,SecondHalf,74,,77.87,44.42,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Rubén Vargas,34.46,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_22VAPN,SecondHalf,85,,89.2,27.95,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Manu Bueno,30.28,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_18cFKx,SecondHalf,88,,96.32,46.87,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Joel Roca,25.65,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_4QPJHC,SecondHalf,90,0,92.7,31.1,0.14,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Portu,32.17,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_3e9Lsp,SecondHalf,90,2,94.96,36.29,0.03,0,AttemptSaved,False,FromCorner,Header,True,False,Vitor Reis,32.17,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_28BDcf,SecondHalf,90,2,100.45,32.55,0.32,0,Miss,False,FromCorner,RightFoot,True,False,Hugo Rincón,35.37,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_0dORNn,SecondHalf,90,4,97.09,28.29,0.13,0,Miss,False,RegularPlay,Header,True,False,Hugo Rincón,49.96,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_4Gy9eX,SecondHalf,90,4,100.92,36.14,0.54,0.88,AttemptSaved,False,RegularPlay,Header,True,True,Álex Moreno,35.14,False
+m_3B5ImI,2025-08-30,Sevilla,home,for,t_1pKstK,s_4Aa8jB,SecondHalf,90,4,77.53,39.21,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Vitor Reis,30.05,False
+m_3B5ImI,2025-08-30,Sevilla,home,against,t_4XayA9,s_1FKHXZ,SecondHalf,90,5,101.3,25.3,0.09,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Juanlu Sánchez,31.71,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_4buEyi,FirstHalf,2,,92.2,30.95,0.15,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Iago Aspas,34,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_1uPItu,FirstHalf,12,,95.54,20.99,0.07,0.19,Goal,True,RegularPlay,RightFoot,True,True,Vladyslav Vanat,36.44,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_3j1aLk,FirstHalf,15,,82.82,31.1,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,35.75,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_2OiYti,FirstHalf,17,,84.17,35.68,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Ilaix Moriba,33.7,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_2k6YNS,FirstHalf,21,,93.3,28.12,0.01,0,Miss,False,FromCorner,Header,True,False,Joel Roca,45.54,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_4HYTgF,FirstHalf,23,,82.71,21.97,0.03,0,Miss,False,FastBreak,LeftFoot,False,False,Yáser Asprilla,41.31,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_1Aqdka,FirstHalf,26,,91.6,49.96,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Pablo Durán,25.42,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_3wvZDI,FirstHalf,28,,80.91,44.14,0.02,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Joel Roca,34.99,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_0xXxAT,FirstHalf,39,,94.87,30.49,0.05,0.04,AttemptSaved,False,RegularPlay,Header,True,True,Iván Martin,33.54,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_2ChMWx,FirstHalf,40,,96.51,30.65,0.13,0,Miss,False,RegularPlay,Header,True,False,Ferrán Jutglà,24.63,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_0CzMSr,FirstHalf,41,,91.7,19.02,0.01,0,Miss,False,RegularPlay,Header,True,False,Iago Aspas,25.82,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_2rs6De,FirstHalf,41,,98.05,46.87,0.06,0.13,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ferrán Jutglà,37.05,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_4T4MPp,FirstHalf,42,,97.09,30.29,0.07,0.38,AttemptSaved,False,FromCorner,RightFoot,True,True,Ferrán Jutglà,34.15,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_29Aceb,FirstHalf,44,,89.4,34.08,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Ferrán Jutglà,27.28,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_2xPSa7,FirstHalf,44,,82.26,27.7,0.08,0,Miss,False,FastBreak,RightFoot,False,False,Ferrán Jutglà,28.2,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_3NGhGq,SecondHalf,48,,91.6,30.23,0.26,0.47,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ferrán Jutglà,31.03,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_4C0pg4,SecondHalf,51,,75.05,34.38,0.02,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Óscar Mingueza,32.17,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_33UIJ4,SecondHalf,58,,96.12,45.61,0.06,0.36,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vladyslav Vanat,36.67,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_0IBkPE,SecondHalf,60,,102.25,39.88,0.27,0,Miss,False,RegularPlay,LeftFoot,True,False,Óscar Mingueza,40.72,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_3aNZpr,SecondHalf,62,,82.6,27.7,0.05,0.19,AttemptSaved,False,FromCorner,LeftFoot,False,True,Hugo Sotelo,35.6,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_4DteCt,SecondHalf,68,,96.8,19.87,0.04,0.09,AttemptSaved,False,RegularPlay,RightFoot,True,True,Portu,34.99,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_2TAMwp,SecondHalf,69,,90.8,34,0.13,0.2,AttemptSaved,False,RegularPlay,RightFoot,True,True,Óscar Mingueza,32.55,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_0FHjJE,SecondHalf,71,,94.1,20.36,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Bryan Gil,33.01,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_3DMSdV,SecondHalf,75,,98.25,31.79,0.11,0,Miss,False,FromCorner,Header,True,False,Carl Starfelt,28.12,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_1DdgSW,SecondHalf,77,,86.25,33.85,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Borja Iglesias,34.15,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_1f1obC,SecondHalf,81,,80.8,32.55,0.06,0,Miss,False,RegularPlay,LeftFoot,False,False,Ilaix Moriba,34.84,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_3iVzt3,SecondHalf,83,,96.51,29.88,0.11,0.21,AttemptSaved,False,RegularPlay,RightFoot,True,True,Portu,33.01,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_0wzbSb,SecondHalf,83,,94.19,48.06,0.05,0.08,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Yáser Asprilla,36.82,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_2y68iD,SecondHalf,84,,95.54,38.7,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Bryan Gil,36.06,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_0q1XJ6,SecondHalf,86,,96.12,30.42,0.06,0.49,AttemptSaved,False,FromCorner,Header,True,True,Carl Starfelt,35.6,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,for,t_1pKstK,s_2Y7LZG,SecondHalf,87,,100.73,20.43,0.04,0.26,AttemptSaved,False,RegularPlay,RightFoot,True,True,Donny van de Beek,30.57,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_47H0JG,SecondHalf,89,,96.61,35.3,0.05,0,AttemptSaved,False,FromCorner,Header,True,False,Ilaix Moriba,34.53,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_2ssdcP,SecondHalf,90,2,94,34,0.79,0.9,Goal,True,Penalty,RightFoot,True,True,Borja Iglesias,30.95,False
+m_4LJZbn,2025-09-14,Celta Vigo,away,against,t_4aQcO7,s_0mRQJ4,SecondHalf,90,5,77.98,39.97,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Óscar Mingueza,31.25,False
+m_4INZxe,2025-09-20,Levante,home,for,t_1pKstK,s_0FAwar,FirstHalf,3,,99.11,47.22,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Joel Roca,38.87,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_1Z2ZVV,FirstHalf,6,,96.8,37.95,0.06,0,Miss,False,RegularPlay,Header,True,False,Iván Romero,41.06,False
+m_4INZxe,2025-09-20,Levante,home,for,t_1pKstK,s_04ISa3,FirstHalf,17,,90.3,40.64,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Yáser Asprilla,31.87,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_0HFdiR,FirstHalf,39,,97.09,32.55,0.08,0,Post,False,FromCorner,Header,True,False,Roger Brugué,30.29,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_1fttyD,FirstHalf,39,,100.64,31.56,0.26,0,Miss,False,FromCorner,RightFoot,True,False,Etta Eyong,29.13,False
+m_4INZxe,2025-09-20,Levante,home,for,t_1pKstK,s_4N1CSm,FirstHalf,42,,83.5,30.49,0.12,0,Miss,False,FreeKick,LeftFoot,False,False,Yáser Asprilla,35.22,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_2WDoih,FirstHalf,43,,96.89,31.87,0.11,0.75,Goal,True,RegularPlay,Header,True,True,Etta Eyong,37.2,False
+m_4INZxe,2025-09-20,Levante,home,for,t_1pKstK,s_4cmbIb,FirstHalf,45,3,81.7,43.51,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Álex Moreno,34,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_1pSDHP,SecondHalf,49,,82.37,35.37,0.1,0.15,Goal,True,FreeKick,LeftFoot,False,True,Carlos Álvarez,36.21,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_4JVrAR,SecondHalf,54,,96.89,33.62,0.23,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Roger Brugué,33.39,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_4FGFlk,SecondHalf,56,,102.16,21.69,0.43,0,Post,False,RegularPlay,RightFoot,True,False,Iván Romero,30.27,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_2m5GVb,SecondHalf,59,,97.67,37.71,0.17,0,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,True,Carlos Álvarez,34.31,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_0WVMqt,SecondHalf,64,,85.17,33.62,0.06,0.37,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Carlos Álvarez,30.95,False
+m_4INZxe,2025-09-20,Levante,home,for,t_1pKstK,s_3xDaKz,SecondHalf,67,,91.7,35.6,0.06,0.76,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jhon Solís,37.43,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_2h1GEM,SecondHalf,70,,99.78,32.55,0.53,0.97,Goal,True,RegularPlay,RightFoot,True,True,Iván Romero,31.03,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_2rTnZS,SecondHalf,74,,103.58,28.96,0.27,0,Post,False,FromCorner,Header,True,False,Matías Moreno,30.3,False
+m_4INZxe,2025-09-20,Levante,home,for,t_1pKstK,s_33lS6P,SecondHalf,79,,93.6,24.96,0.09,0,Miss,False,RegularPlay,RightFoot,True,False,Portu,30.24,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_1nmbVV,SecondHalf,81,,89.7,39.04,0.18,0.68,AttemptSaved,False,FastBreak,RightFoot,True,True,Pablo Martínez,37.43,False
+m_4INZxe,2025-09-20,Levante,home,for,t_1pKstK,s_07d5F4,SecondHalf,86,,91.6,47.57,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Álex Moreno,35.3,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_43wNjz,SecondHalf,90,1,84.51,42.7,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Pablo Martínez,23.23,False
+m_4INZxe,2025-09-20,Levante,home,against,t_0NnBSa,s_4PZbVn,SecondHalf,90,2,101.97,36.44,0.38,0.64,Goal,True,RegularPlay,RightFoot,True,True,Goduine Koyalipou,34.76,False
+m_41vcjI,2025-09-23,Athletic Club,away,for,t_1pKstK,s_487eNq,FirstHalf,8,,95.54,41.83,0.5,0,Miss,False,RegularPlay,LeftFoot,True,False,Vladyslav Vanat,27.78,False
+m_41vcjI,2025-09-23,Athletic Club,away,for,t_1pKstK,s_1VvZZV,FirstHalf,9,,93.2,45.26,0.05,0.51,Goal,True,RegularPlay,RightFoot,True,True,Azzedine Ounahi,31.79,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_2s3mSI,FirstHalf,10,,81.81,44.28,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Mikel Vesga,40.72,False
+m_41vcjI,2025-09-23,Athletic Club,away,for,t_1pKstK,s_2dtngM,FirstHalf,11,,75.5,28.62,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Donny van de Beek,26.23,False
+m_41vcjI,2025-09-23,Athletic Club,away,for,t_1pKstK,s_0hmjm0,FirstHalf,13,,93.6,45.61,0.06,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Azzedine Ounahi,34.61,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_49uBjm,FirstHalf,16,,95.64,40.97,0.03,0,Miss,False,RegularPlay,Header,True,False,Gorka Guruzeta,37.74,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_3A41xQ,FirstHalf,24,,91.6,30.95,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Oihan Sancet,28.37,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_3Bx4Mv,FirstHalf,26,,93.2,32.02,0.07,0.08,AttemptSaved,False,RegularPlay,RightFoot,True,True,Gorka Guruzeta,34,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_3jELhx,FirstHalf,26,,90.3,27.7,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Oihan Sancet,28.12,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_108udk,FirstHalf,28,,79.89,26.4,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Iñaki Williams,32.4,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_42kjUj,FirstHalf,34,,96.41,39.97,0.02,0.03,AttemptSaved,False,FromCorner,Header,True,True,Aymeric Laporte,34.46,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_01Tyb5,FirstHalf,35,,93.1,48.62,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Nico Serrano,36.9,False
+m_41vcjI,2025-09-23,Athletic Club,away,for,t_1pKstK,s_0nRDQi,FirstHalf,45,0,93.6,25.19,0.1,0.64,AttemptSaved,False,RegularPlay,RightFoot,True,True,Portu,30.87,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_3tRkVr,SecondHalf,48,,85.71,35.68,0.1,0.52,Goal,True,RegularPlay,RightFoot,False,True,Mikel Jauregizar,30.87,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_37wf6O,SecondHalf,51,,90.4,17.97,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Jesús Areso,40.3,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_3QWsMD,SecondHalf,61,,95.93,25.19,0.02,0,AttemptSaved,False,ThrowInSetPiece,Header,True,False,Gorka Guruzeta,32.78,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_1B9h8R,SecondHalf,64,,101.68,22.11,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Iñaki Williams,33.16,False
+m_41vcjI,2025-09-23,Athletic Club,away,for,t_1pKstK,s_3kHfSk,SecondHalf,65,,80.12,24.28,0.02,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Alejandro Francés,35.6,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_3TJFQQ,SecondHalf,69,,98.05,30.49,0.27,0,Miss,False,RegularPlay,RightFoot,True,False,Gorka Guruzeta,31.25,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_06jTxu,SecondHalf,70,,97.96,36.14,0.1,0.54,AttemptSaved,False,FromCorner,Header,True,True,Aitor Paredes,35.83,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_4G2y3i,SecondHalf,74,,93.8,43.04,0.35,0.27,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Alex Berenguer,34.99,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_3dKcRR,SecondHalf,75,,95.06,36.44,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Iñaki Williams,35.07,False
+m_41vcjI,2025-09-23,Athletic Club,away,against,t_3kZPrE,s_41itSm,SecondHalf,83,,95.54,39.04,0.19,0,Miss,False,RegularPlay,RightFoot,True,False,Robert Navarro,33.54,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_2gQ4Fv,FirstHalf,4,,82.6,51.43,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Pere Milla,30.95,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_4SMmF1,FirstHalf,5,,96.32,32.02,0.07,0,Miss,False,RegularPlay,Header,True,False,Roberto Fernández,49.19,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_1GIKlR,FirstHalf,7,,98.44,32.17,0.13,0,Miss,False,RegularPlay,Header,True,False,Pere Milla,64.59,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_1UekCJ,FirstHalf,7,,96.7,47.01,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Carlos Romero,35.68,False
+m_11Fq3n,2025-09-26,Espanyol,home,for,t_1pKstK,s_1Lewcn,FirstHalf,8,,91.1,49.4,0.03,0,Miss,False,IndividualPlay,RightFoot,True,False,Azzedine Ounahi,23.44,False
+m_11Fq3n,2025-09-26,Espanyol,home,for,t_1pKstK,s_1ziwgp,FirstHalf,10,,85.71,31.03,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,33.08,False
+m_11Fq3n,2025-09-26,Espanyol,home,for,t_1pKstK,s_0zwAwR,FirstHalf,12,,82.15,42.76,0.02,0.1,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Iván Martin,32.02,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_1PZ8GM,FirstHalf,13,,93.6,35.98,0.1,0.72,AttemptSaved,False,FastBreak,RightFoot,True,True,Roberto Fernández,31.03,False
+m_11Fq3n,2025-09-26,Espanyol,home,for,t_1pKstK,s_48opKT,FirstHalf,15,,99.21,47.29,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Portu,31.25,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_1ENeNE,FirstHalf,16,,91.9,16.78,0.03,0.03,AttemptSaved,False,FastBreak,RightFoot,True,True,Tyrhys Dolan,34.92,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_3qUZWx,FirstHalf,24,,74.49,38.79,0.02,0.03,AttemptSaved,False,RegularPlay,RightFoot,False,True,Clemens Riedel,34.99,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_0pJbwx,FirstHalf,28,,92.2,35.91,0.13,0.59,AttemptSaved,False,RegularPlay,RightFoot,True,True,Tyrhys Dolan,36.21,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_0hcon9,FirstHalf,29,,97.57,37.66,0.07,0,Miss,False,FromCorner,Header,True,False,Clemens Riedel,36.97,False
+m_11Fq3n,2025-09-26,Espanyol,home,for,t_1pKstK,s_1lH5p0,FirstHalf,33,,98.54,33.85,0.16,0,AttemptSaved,False,RegularPlay,Header,True,False,Axel Witsel,34.46,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_1I9pNL,FirstHalf,38,,96.7,31.64,0.08,0,Miss,False,RegularPlay,Header,True,False,Pere Milla,36.36,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_2EHnfS,FirstHalf,41,,78.88,42.06,0.05,0,Miss,False,FreeKick,LeftFoot,False,False,Pere Milla,39.88,False
+m_11Fq3n,2025-09-26,Espanyol,home,for,t_1pKstK,s_1hGmVY,SecondHalf,51,,86.78,44.28,0.05,0.11,AttemptSaved,False,RegularPlay,RightFoot,False,True,Azzedine Ounahi,31.56,False
+m_11Fq3n,2025-09-26,Espanyol,home,for,t_1pKstK,s_3sbf7T,SecondHalf,52,,93,36.75,0.54,0.57,AttemptSaved,False,FastBreak,LeftFoot,True,True,Vladyslav Vanat,36.14,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_26WDf9,SecondHalf,54,,78.66,24,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Pol Lozano,36.82,False
+m_11Fq3n,2025-09-26,Espanyol,home,for,t_1pKstK,s_0eDzBM,SecondHalf,57,,92.3,33.77,0.02,0,AttemptSaved,False,RegularPlay,Header,True,False,Vladyslav Vanat,34.23,False
+m_11Fq3n,2025-09-26,Espanyol,home,for,t_1pKstK,s_4gOn30,SecondHalf,59,,84.17,46.17,0.01,0,Miss,False,FromCorner,LeftFoot,False,False,Álex Moreno,39.88,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_0h4uzA,SecondHalf,61,,90.6,24.56,0.03,0.31,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Javi Puado,35.98,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_04pWaA,SecondHalf,66,,83.27,25.71,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Carlos Romero,34.38,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_2ugAfD,SecondHalf,67,,95.45,37.28,0.05,0,Miss,False,FromCorner,Header,True,False,Fernando Calero,41.48,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_3EpEHD,SecondHalf,68,,92,32.7,0.03,0,Miss,False,RegularPlay,Header,True,False,Pere Milla,48.34,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_0MgrGD,SecondHalf,73,,81.81,34.38,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Carlos Romero,35.6,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_3Q6d4s,SecondHalf,73,,85.17,34.31,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Carlos Romero,28.54,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_0elkeY,SecondHalf,75,,83.95,36.75,0.07,0,Miss,False,RegularPlay,LeftFoot,False,False,Pere Milla,34.69,False
+m_11Fq3n,2025-09-26,Espanyol,home,for,t_1pKstK,s_4CzRCX,SecondHalf,82,,81.02,41.6,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Yáser Asprilla,22.74,False
+m_11Fq3n,2025-09-26,Espanyol,home,against,t_3WlXqr,s_3TbyYv,SecondHalf,89,,78.77,37.78,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Ramón Terrats,44.56,False
+m_11Fq3n,2025-09-26,Espanyol,home,for,t_1pKstK,s_2HnqYb,SecondHalf,90,2,94.48,45.75,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Bryan Gil,33.92,False
+m_11Fq3n,2025-09-26,Espanyol,home,for,t_1pKstK,s_1PVLMk,SecondHalf,90,2,96.89,51.43,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Álex Moreno,17.41,False
+m_0NcgEP,2025-10-04,Valencia,home,for,t_1pKstK,s_0ceKON,FirstHalf,3,,92.3,22.25,0.25,0.54,AttemptSaved,False,RegularPlay,RightFoot,True,True,Portu,32.86,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_2LFlVh,FirstHalf,14,,74.26,34.69,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Pepelu,19.8,False
+m_0NcgEP,2025-10-04,Valencia,home,for,t_1pKstK,s_4QnWpo,FirstHalf,18,,87.1,31.79,0.09,0.72,Goal,True,RegularPlay,RightFoot,False,True,Vladyslav Vanat,36.97,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_48Cp94,FirstHalf,31,,82.37,27.45,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Diego Lopez,33.54,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_2qhfqu,FirstHalf,32,,87.21,34.99,0.08,0.12,AttemptSaved,False,IndividualPlay,LeftFoot,False,True,Jesus Vázquez,36.14,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_355Yd5,FirstHalf,42,,95.93,48.27,0.04,0,Miss,False,FastBreak,LeftFoot,True,False,Arnaut Danjuma,38.87,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_2tJl5e,FirstHalf,45,0,88.39,25.71,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Diego Lopez,32.02,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_0aU5O1,FirstHalf,45,2,82.26,32.63,0.1,0,Miss,False,FreeKick,RightFoot,False,False,Pepelu,41.06,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_0yzCXP,SecondHalf,55,,85.28,41.71,0.03,0,Post,False,RegularPlay,LeftFoot,False,False,Diego Lopez,36.97,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_1JLrBE,SecondHalf,57,,100.26,36.75,0.24,0.21,Goal,True,RegularPlay,RightFoot,True,True,Diego Lopez,33.92,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_1RWawW,SecondHalf,59,,89.5,22.32,0.04,0.07,AttemptSaved,False,RegularPlay,RightFoot,True,True,Javier Guerra,34.76,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_3FWFL8,SecondHalf,60,,99.31,45.61,0.03,0.21,AttemptSaved,False,FromCorner,LeftFoot,True,True,César Tárrega,35.68,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_0dRXJ7,SecondHalf,61,,80.68,36.29,0.02,0.08,AttemptSaved,False,FromCorner,LeftFoot,False,True,Thierry Correia,32.55,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_2pRPf9,SecondHalf,61,,96.89,33.62,0.09,0,Miss,False,FromCorner,RightFoot,True,False,José Copete,32.63,False
+m_0NcgEP,2025-10-04,Valencia,home,for,t_1pKstK,s_26Wtfh,SecondHalf,63,,102.44,37.51,0.51,0.25,AttemptSaved,False,SetPiece,LeftFoot,True,True,Vladyslav Vanat,34.76,False
+m_0NcgEP,2025-10-04,Valencia,home,for,t_1pKstK,s_0ZQixR,SecondHalf,63,,100.73,37.74,0.31,0.86,Goal,True,SetPiece,RightFoot,True,True,Arnau Martínez,34.99,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_4I07bF,SecondHalf,79,,91.4,25.82,0.08,0.22,AttemptSaved,False,RegularPlay,RightFoot,True,True,Largie Ramazani,31.41,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_1qmLpP,SecondHalf,79,,94.96,37.13,0.03,0,AttemptSaved,False,FromCorner,Header,True,False,José Copete,32.63,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_403C2l,SecondHalf,79,,100.07,37.28,0.18,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,José Copete,33.31,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_0ulKCL,SecondHalf,82,,79.89,20.71,0.04,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Luis Rioja,35.14,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_0Ip8VR,SecondHalf,85,,80.8,27.45,0.02,0,Miss,False,FromCorner,RightFoot,False,False,Largie Ramazani,29.38,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_1lwZ0k,SecondHalf,87,,75.5,30.29,0.01,0,Miss,False,FromCorner,LeftFoot,False,False,Luis Rioja,30.28,False
+m_0NcgEP,2025-10-04,Valencia,home,against,t_3TftmE,s_0gS5n3,SecondHalf,90,10,95.93,35.3,0.06,0,Miss,False,RegularPlay,Header,True,False,Hugo Duro,39.21,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_3hHx4l,FirstHalf,3,,95.35,59.21,0.04,0.02,AttemptSaved,False,FreeKick,RightFoot,False,True,Marcus Rashford,34.23,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_2GNTqJ,FirstHalf,5,,92.1,21.62,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Lamine Yamal,44,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_3A4ytR,FirstHalf,12,,90.1,26.4,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Lamine Yamal,34.92,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_3H572V,FirstHalf,13,,91.8,37.7,0.14,0.8,Goal,True,RegularPlay,LeftFoot,True,True,Pedri,31.03,False
+m_3Fzdzq,2025-10-18,Barcelona,away,for,t_1pKstK,s_2OOgn0,FirstHalf,20,,94.58,37.72,0.14,0.87,Goal,True,FromCorner,RightFoot,True,True,Axel Witsel,30.8,False
+m_3Fzdzq,2025-10-18,Barcelona,away,for,t_1pKstK,s_1681g1,FirstHalf,23,,92.3,42.93,0.09,0.05,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vladyslav Vanat,33.92,False
+m_3Fzdzq,2025-10-18,Barcelona,away,for,t_1pKstK,s_29Zcez,FirstHalf,24,,93.2,30.49,0.47,0.87,AttemptSaved,False,FastBreak,RightFoot,True,True,Portu,30.57,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_3fnGzD,FirstHalf,26,,91.9,34.69,0.07,0.3,AttemptSaved,False,RegularPlay,RightFoot,True,True,Frenkie de Jong,32.25,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_2U4SYn,FirstHalf,30,,77.19,49.19,0.03,0,Post,False,FreeKick,RightFoot,False,False,Marcus Rashford,31.56,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_2KjLfv,FirstHalf,34,,81.58,36.36,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Eric García,35.98,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_43hgaK,FirstHalf,37,,96.7,27.19,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Lamine Yamal,31.71,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_4QcU5y,FirstHalf,38,,85.92,22.39,0.01,0,Miss,False,FromCorner,LeftFoot,False,False,Lamine Yamal,25.53,False
+m_3Fzdzq,2025-10-18,Barcelona,away,for,t_1pKstK,s_0nh2bG,FirstHalf,39,,92.3,26.4,0.51,0,Miss,False,FastBreak,LeftFoot,True,False,Bryan Gil,40.64,False
+m_3Fzdzq,2025-10-18,Barcelona,away,for,t_1pKstK,s_2QqecX,FirstHalf,41,,91.4,36.44,0.16,0,Miss,False,RegularPlay,RightFoot,True,False,Axel Witsel,27.7,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_1GVtG8,FirstHalf,43,,79.22,49.47,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Marcus Rashford,32.86,False
+m_3Fzdzq,2025-10-18,Barcelona,away,for,t_1pKstK,s_2ROSmd,FirstHalf,45,1,83.61,44.14,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Joel Roca,34,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_0b9y5J,SecondHalf,48,,76.18,26.94,0.02,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Fermín López,33.01,False
+m_3Fzdzq,2025-10-18,Barcelona,away,for,t_1pKstK,s_11IY80,SecondHalf,48,,93.8,49.05,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Joel Roca,31.03,False
+m_3Fzdzq,2025-10-18,Barcelona,away,for,t_1pKstK,s_4fHhJk,SecondHalf,49,,96.7,44.28,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Bryan Gil,37.13,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_2WErE9,SecondHalf,52,,92.4,45.54,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Fermín López,12.46,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_0DKDtX,SecondHalf,52,,87.32,42.81,0.02,0,Post,False,RegularPlay,RightFoot,False,False,Fermín López,37.74,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_2nelfd,SecondHalf,54,,83.61,20.43,0.03,0.03,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Lamine Yamal,34.99,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_28ocqu,SecondHalf,54,,86.25,37.2,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Pedri,36.21,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_1B5tsI,SecondHalf,55,,100.92,28.79,0.1,0,AttemptSaved,False,FromCorner,Header,True,False,Pau Cubarsí,32.78,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_3Yn9m8,SecondHalf,56,,83.27,46.31,0.02,0.05,AttemptSaved,False,RegularPlay,RightFoot,False,True,Fermín López,35.75,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_3z0TQt,SecondHalf,57,,94.1,50.87,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Alejandro Balde,25.24,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_1iWUMd,SecondHalf,59,,84.96,43.93,0.08,0,Miss,False,FreeKick,RightFoot,False,False,Marcus Rashford,36.21,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_1BJsGT,SecondHalf,60,,93.5,26.05,0.1,0,Miss,False,RegularPlay,RightFoot,True,False,Frenkie de Jong,34.08,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_1fDUus,SecondHalf,62,,87,14.61,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Lamine Yamal,41.06,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_3QYJSD,SecondHalf,65,,100.73,37.43,0.22,0,Miss,False,RegularPlay,LeftFoot,True,False,Marcus Rashford,20.29,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_3ktGxS,SecondHalf,66,,93,45.26,0.05,0.13,AttemptSaved,False,RegularPlay,RightFoot,True,True,Marcus Rashford,35.75,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_0fjUs2,SecondHalf,66,,91.6,53.18,0.02,0.03,AttemptSaved,False,FromCorner,RightFoot,True,True,Marcus Rashford,33.24,False
+m_3Fzdzq,2025-10-18,Barcelona,away,for,t_1pKstK,s_3HSJKV,SecondHalf,67,,93.3,47.85,0.04,0.06,AttemptSaved,False,RegularPlay,RightFoot,True,True,Joel Roca,35.83,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_3freJb,SecondHalf,68,,95.64,44.98,0.12,0,Miss,False,FastBreak,LeftFoot,True,False,Fermín López,26,False
+m_3Fzdzq,2025-10-18,Barcelona,away,for,t_1pKstK,s_15zzfG,SecondHalf,73,,93,25.94,0.06,0,Miss,False,FromCorner,LeftFoot,True,False,Jhon Solís,68,False
+m_3Fzdzq,2025-10-18,Barcelona,away,for,t_1pKstK,s_1EobsT,SecondHalf,86,,91.9,41.95,0.17,0,Miss,False,RegularPlay,LeftFoot,True,False,Viktor Tsigankov,11.02,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_4HpDle,SecondHalf,90,0,93.6,44,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Marcus Rashford,36.75,False
+m_3Fzdzq,2025-10-18,Barcelona,away,against,t_32jSEF,s_33yRcy,SecondHalf,90,3,96.8,30.57,0.17,0.92,Goal,True,RegularPlay,RightFoot,True,True,Ronald Araujo,36.82,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,for,t_1pKstK,s_29ThrJ,FirstHalf,11,,92.1,37.36,0.22,0.34,AttemptSaved,False,RegularPlay,RightFoot,True,True,Joel Roca,32.55,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,against,t_3x8HUq,s_19ADdt,FirstHalf,13,,84.62,43.3,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,José Salomon Rondon,32.02,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,against,t_3x8HUq,s_14n0rf,FirstHalf,28,,95.74,42.24,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,José Salomon Rondon,34.92,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,against,t_3x8HUq,s_4WxoZI,FirstHalf,28,,96.51,38.12,0.07,0.39,AttemptSaved,False,FromCorner,Header,True,True,Federico Viñas,36.52,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,against,t_3x8HUq,s_2frbHS,FirstHalf,29,,82.82,32.86,0.03,0,Miss,False,FromCorner,LeftFoot,False,False,Ilyas Chaira,53.25,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,for,t_1pKstK,s_3PHG7q,FirstHalf,33,,79.44,32.09,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Axel Witsel,31.1,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,against,t_3x8HUq,s_3YEyBY,FirstHalf,34,,97.28,30.14,0.07,0,AttemptSaved,False,RegularPlay,Header,True,False,Federico Viñas,32.25,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,against,t_3x8HUq,s_3gkRDq,FirstHalf,38,,94,34,0.79,0.98,Goal,True,Penalty,LeftFoot,True,True,Federico Viñas,32.55,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,for,t_1pKstK,s_11jog7,FirstHalf,41,,81.7,29.21,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Bryan Gil,33.31,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,against,t_3x8HUq,s_0P755D,FirstHalf,45,0,95.83,35.53,0.06,0,Miss,False,RegularPlay,Header,True,False,José Salomon Rondon,23.09,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,against,t_3x8HUq,s_4Jvhn1,SecondHalf,57,,98.73,36.75,0.12,0.65,Goal,True,FromCorner,Header,True,True,José Salomon Rondon,36.75,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,for,t_1pKstK,s_0HoeJy,SecondHalf,61,,98.25,30.22,0.16,0.32,AttemptSaved,False,RegularPlay,Header,True,True,Cristhian Stuani,32.02,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,for,t_1pKstK,s_2pISvk,SecondHalf,64,,94,34,0.79,0.85,Goal,True,Penalty,RightFoot,True,True,Cristhian Stuani,36.67,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,for,t_1pKstK,s_024azw,SecondHalf,79,,84.4,48.34,0.02,0.27,AttemptSaved,False,RegularPlay,RightFoot,False,True,Azzedine Ounahi,30.95,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,for,t_1pKstK,s_0fwQAN,SecondHalf,83,,83.16,25.13,0.05,0.06,Goal,True,RegularPlay,RightFoot,False,True,Azzedine Ounahi,32.55,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,for,t_1pKstK,s_3iTYsT,SecondHalf,90,0,94,34,0.79,0.87,Goal,True,Penalty,RightFoot,True,True,Cristhian Stuani,36.75,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,against,t_3x8HUq,s_36Vq37,SecondHalf,90,7,101.68,28.54,0.34,0.34,AttemptSaved,False,RegularPlay,RightFoot,True,True,Nacho Vidal,32.25,False
+m_10Ss3M,2025-10-25,Real Oviedo,home,against,t_3x8HUq,s_0hwbSa,SecondHalf,90,7,98.54,32.02,0.33,0.88,Goal,True,RegularPlay,LeftFoot,True,True,David Carmo,30.65,False
+m_3eS70C,2025-10-31,Getafe,away,against,t_3i7zAH,s_4IwZIX,FirstHalf,2,,99.59,39.71,0.17,0,Miss,False,RegularPlay,Header,True,False,Coba da Costa,43.3,False
+m_3eS70C,2025-10-31,Getafe,away,against,t_3i7zAH,s_160SCS,FirstHalf,12,,83.5,44.84,0.03,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Luis Milla,32.55,False
+m_3eS70C,2025-10-31,Getafe,away,for,t_1pKstK,s_3Is3Yv,FirstHalf,21,,84.4,38.28,0.09,0.32,AttemptSaved,False,FastBreak,RightFoot,False,True,Joel Roca,36.97,False
+m_3eS70C,2025-10-31,Getafe,away,for,t_1pKstK,s_4PxQZG,FirstHalf,22,,84.85,44.7,0.04,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Azzedine Ounahi,33.47,False
+m_3eS70C,2025-10-31,Getafe,away,for,t_1pKstK,s_2b1wtt,FirstHalf,29,,79.33,32.09,0.07,0.02,AttemptSaved,False,FreeKick,LeftFoot,False,True,Viktor Tsigankov,34,False
+m_3eS70C,2025-10-31,Getafe,away,for,t_1pKstK,s_1oZfCh,FirstHalf,37,,92.7,32.7,0.11,0,Miss,False,SetPiece,RightFoot,True,False,Axel Witsel,33.54,False
+m_3eS70C,2025-10-31,Getafe,away,against,t_3i7zAH,s_1bzcUZ,FirstHalf,43,,86.25,30.32,0.03,0,Miss,False,IndividualPlay,RightFoot,False,False,Mauro Arambarri,27.78,False
+m_3eS70C,2025-10-31,Getafe,away,against,t_3i7zAH,s_3Qdzwr,SecondHalf,47,,89.3,42.35,0.03,0.55,AttemptSaved,False,SetPiece,LeftFoot,True,True,Mauro Arambarri,36.97,False
+m_3eS70C,2025-10-31,Getafe,away,against,t_3i7zAH,s_1cSiL5,SecondHalf,50,,90.1,44.28,0.06,0,Miss,False,ThrowInSetPiece,RightFoot,True,False,Diego Rico,25.65,False
+m_3eS70C,2025-10-31,Getafe,away,against,t_3i7zAH,s_3KChAB,SecondHalf,50,,76.29,33.47,0.02,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Álex Sancris,34,False
+m_3eS70C,2025-10-31,Getafe,away,against,t_3i7zAH,s_0pt9L2,SecondHalf,51,,91.9,24.56,0.03,0,Miss,False,FromCorner,RightFoot,True,False,Abdelkabir Abqar,67.8,False
+m_3eS70C,2025-10-31,Getafe,away,against,t_3i7zAH,s_1bJPDc,SecondHalf,56,,97.09,29.21,0.06,0,Miss,False,SetPiece,Header,True,False,Abdelkabir Abqar,40.72,False
+m_3eS70C,2025-10-31,Getafe,away,against,t_3i7zAH,s_01op9L,SecondHalf,65,,88.29,42.29,0.07,0,Miss,False,SetPiece,LeftFoot,False,False,Adrián Liso,28.12,False
+m_3eS70C,2025-10-31,Getafe,away,for,t_1pKstK,s_13ShSb,SecondHalf,66,,89.8,44.7,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Azzedine Ounahi,26.94,False
+m_3eS70C,2025-10-31,Getafe,away,against,t_3i7zAH,s_0l9i0M,SecondHalf,72,,97.86,33.47,0.12,0.63,Goal,True,SetPiece,Header,True,True,Mario Martín,36.21,False
+m_3eS70C,2025-10-31,Getafe,away,for,t_1pKstK,s_1TffbG,SecondHalf,76,,94.39,22.6,0.25,0.15,AttemptSaved,False,FastBreak,RightFoot,True,True,Vladyslav Vanat,33.77,False
+m_3eS70C,2025-10-31,Getafe,away,for,t_1pKstK,s_2VSPxu,SecondHalf,79,,77.19,28.12,0.04,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Thomas Lemar,34.61,False
+m_3eS70C,2025-10-31,Getafe,away,against,t_3i7zAH,s_0g6yKM,SecondHalf,82,,77.19,33.01,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Adrián Liso,34.69,False
+m_3eS70C,2025-10-31,Getafe,away,against,t_3i7zAH,s_3H6LA4,SecondHalf,86,,101.97,30.05,0.24,0.68,Goal,True,FromCorner,LeftFoot,True,True,Borja Mayoral,32.7,False
+m_3eS70C,2025-10-31,Getafe,away,for,t_1pKstK,s_1WVPhL,SecondHalf,90,4,94,34,0.79,0.81,Goal,True,Penalty,RightFoot,True,True,Cristhian Stuani,36.75,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,for,t_1pKstK,s_4a3XEp,FirstHalf,2,,85.82,47.85,0.07,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Azzedine Ounahi,31.94,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,for,t_1pKstK,s_3MBqB9,FirstHalf,7,,84.85,42.93,0.04,0.02,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Bryan Gil,33.92,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_2YKkn7,FirstHalf,12,,95.93,40.89,0.47,0.51,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Denis Suárez,33.24,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_1hDOmK,FirstHalf,12,,78.99,22.39,0.02,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Antonio Blanco,35.45,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,for,t_1pKstK,s_1hNz6t,FirstHalf,16,,98.34,31.56,0.15,0.73,Goal,True,RegularPlay,Header,True,True,Viktor Tsigankov,31.03,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_3r31xw,FirstHalf,18,,94.87,39.97,0.03,0.03,AttemptSaved,False,SetPiece,Header,True,True,Víctor Parada,33.47,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,for,t_1pKstK,s_38IvRC,FirstHalf,20,,81.81,40.89,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,28.96,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,for,t_1pKstK,s_2GOS25,FirstHalf,24,,94.48,46.31,0.08,0,Miss,False,RegularPlay,LeftFoot,True,False,Bryan Gil,27.78,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,for,t_1pKstK,s_4dVFti,FirstHalf,27,,80.68,24.84,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Axel Witsel,33.54,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_2VWjoW,FirstHalf,31,,80.46,31.71,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Carles Aleñá,34.31,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,for,t_1pKstK,s_3zwKMi,FirstHalf,34,,97.38,32.02,0.08,0,Miss,False,FromCorner,Header,True,False,Arnau Martínez,24.35,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_0Bw8EU,FirstHalf,45,0,90.7,30.49,0.07,0.2,AttemptSaved,False,RegularPlay,RightFoot,True,True,Carles Aleñá,31.64,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_0WDIqj,FirstHalf,45,1,98.05,30.29,0.08,0,Miss,False,RegularPlay,Header,True,False,Toni Martínez,31.64,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_4eo4nx,SecondHalf,53,,93.3,54.55,0.01,0.06,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Abderrahman Rebbach,33.08,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,for,t_1pKstK,s_234lcZ,SecondHalf,58,,90.2,22.6,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Azzedine Ounahi,38.37,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,for,t_1pKstK,s_0dPNf2,SecondHalf,61,,89.7,42.06,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Azzedine Ounahi,34.84,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,for,t_1pKstK,s_383ZEE,SecondHalf,75,,92.8,32.93,0.29,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Cristhian Stuani,32.78,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_1klQOM,SecondHalf,76,,96.89,16.71,0.02,0,Miss,False,RegularPlay,RightFoot,True,False,Toni Martínez,67.34,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_3X6sIn,SecondHalf,77,,90.4,31.56,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Toni Martínez,36.67,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_0XSyiT,SecondHalf,80,,86.67,44.7,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Youssef Enríquez,24.35,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_3MH8fz,SecondHalf,82,,100.35,30.27,0.45,0,Miss,False,FastBreak,LeftFoot,True,False,Diego Morcillo,68,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_2VgSyc,SecondHalf,88,,100.92,32.25,0.42,0,Miss,False,SetPiece,Header,True,False,Pablo Ibáñez,42.7,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_33Afda,SecondHalf,90,1,101.02,39.04,0.12,0,Miss,False,RegularPlay,Header,True,False,Nahuel Tenaglia,36.36,False
+m_1gfaFR,2025-11-08,Deportivo Alavés,home,against,t_1cpTpB,s_0vF7KE,SecondHalf,90,4,92.5,31.25,0.03,0,Miss,False,RegularPlay,Header,True,False,Jon Guridi,26.52,False
+m_1gufR7,2025-11-23,Real Betis,away,for,t_1pKstK,s_3mndfZ,FirstHalf,1,,96.8,35.3,0.22,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Viktor Tsigankov,32.86,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_1JqRcW,FirstHalf,3,,92.3,25.07,0.29,0,Miss,False,RegularPlay,RightFoot,True,False,Antony,33.54,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_4JtfT0,FirstHalf,6,,78.54,30.29,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Marc Bartra,33.77,False
+m_1gufR7,2025-11-23,Real Betis,away,for,t_1pKstK,s_1Yv1TT,FirstHalf,11,,80.46,41.71,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Iván Martin,36.75,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_1hvK8J,FirstHalf,13,,97.18,30.24,0.06,0,Miss,False,SetPiece,Header,True,False,Valentín Gómez,36.9,False
+m_1gufR7,2025-11-23,Real Betis,away,for,t_1pKstK,s_0NefJh,FirstHalf,18,,91,38.79,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Álex Moreno,34.92,False
+m_1gufR7,2025-11-23,Real Betis,away,for,t_1pKstK,s_2A6z4d,FirstHalf,18,,81.36,37.68,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,34.84,False
+m_1gufR7,2025-11-23,Real Betis,away,for,t_1pKstK,s_0y7qxN,FirstHalf,19,,83.16,34.99,0.05,0.03,AttemptSaved,False,RegularPlay,RightFoot,False,True,Azzedine Ounahi,33.47,False
+m_1gufR7,2025-11-23,Real Betis,away,for,t_1pKstK,s_1mSwHH,FirstHalf,20,,101.68,34.53,0.9,0.99,Goal,True,RegularPlay,RightFoot,True,True,Vladyslav Vanat,32.25,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_2Eem2t,FirstHalf,24,,93,42.58,0.05,0,Miss,False,RegularPlay,LeftFoot,True,False,Juan Hernández,41.71,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_0r1HRu,FirstHalf,25,,94.96,38.62,0.04,0.02,AttemptSaved,False,FromCorner,Header,True,True,Marc Bartra,33.62,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_2aysU8,FirstHalf,30,,96.03,37.05,0.04,0,Miss,False,FromCorner,Header,True,False,Valentín Gómez,35.83,False
+m_1gufR7,2025-11-23,Real Betis,away,for,t_1pKstK,s_32Bc5a,FirstHalf,32,,95.25,28.62,0.03,0,Miss,False,SetPiece,Header,True,False,Arnau Martínez,25.01,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_0knw7Q,FirstHalf,36,,84.17,21.97,0.02,0,Miss,False,FromCorner,LeftFoot,False,False,Antony,35.45,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_4F9o4v,FirstHalf,39,,82.37,34.23,0.04,0.11,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Giovani Lo Celso,36.14,False
+m_1gufR7,2025-11-23,Real Betis,away,for,t_1pKstK,s_1bsGjo,FirstHalf,41,,96.61,21.55,0.33,0.23,AttemptSaved,False,RegularPlay,RightFoot,True,True,Viktor Tsigankov,33.01,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_2BLJhi,FirstHalf,42,,84.96,48.27,0.02,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Juan Hernández,34.15,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_1zoeHB,FirstHalf,42,,83.95,25.53,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Pablo Fornals,27.95,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_2bZAZj,FirstHalf,45,0,95.35,40.39,0.13,0,Miss,False,RegularPlay,LeftFoot,True,False,Giovani Lo Celso,39.04,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_46koS0,SecondHalf,56,,86.67,36.52,0.13,0,Miss,False,RegularPlay,LeftFoot,False,False,Antony,25.42,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_2jFvzO,SecondHalf,58,,92.9,46.87,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Pablo Fornals,34.76,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_0rB1rx,SecondHalf,59,,86.14,25.07,0.03,0.02,AttemptSaved,False,FromCorner,LeftFoot,False,True,Antony,32.93,False
+m_1gufR7,2025-11-23,Real Betis,away,for,t_1pKstK,s_1TEGer,SecondHalf,61,,95.74,43.3,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Bryan Gil,36.06,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_3rbVQA,SecondHalf,62,,97.67,41.95,0.03,0,Miss,False,FromCorner,RightFoot,True,False,Juan Hernández,17.41,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_1gKGy4,SecondHalf,63,,78.99,23.72,0.02,0,Miss,False,FromCorner,RightFoot,False,False,Aitor Ruibal,22.74,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_21MNLZ,SecondHalf,63,,95.54,21.41,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Isco,35.75,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_0hYLWP,SecondHalf,68,,94.48,32.4,0.1,0.57,AttemptSaved,False,RegularPlay,RightFoot,True,True,Juan Hernández,35.91,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_0DSo6s,SecondHalf,75,,93.3,40.47,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Isco,33.62,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_0cN4nZ,SecondHalf,75,,87.86,44.98,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Abdessamad Ezzalzouli,35.53,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_0wetO6,SecondHalf,75,,98.44,34.38,0.12,0.7,Goal,True,FromCorner,Header,True,True,Valentín Gómez,36.67,False
+m_1gufR7,2025-11-23,Real Betis,away,for,t_1pKstK,s_1sbYg9,SecondHalf,76,,86.67,25.82,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Yáser Asprilla,34.31,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_2NZi5M,SecondHalf,77,,92.8,43.44,0.07,0.09,AttemptSaved,False,RegularPlay,RightFoot,True,True,Abdessamad Ezzalzouli,33.39,False
+m_1gufR7,2025-11-23,Real Betis,away,for,t_1pKstK,s_0GUOOJ,SecondHalf,78,,80.68,52.69,0.01,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Azzedine Ounahi,34.53,False
+m_1gufR7,2025-11-23,Real Betis,away,against,t_0HSzvM,s_02RV03,SecondHalf,86,,80.35,31.94,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Nelson Deossa,28.2,False
+m_1JgHHW,2025-11-30,Real Madrid,home,for,t_1pKstK,s_36dtxa,FirstHalf,2,,87.32,21.13,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Viktor Tsigankov,34.92,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_26b4cz,FirstHalf,9,,86.46,35.37,0.08,0,Miss,False,RegularPlay,LeftFoot,False,False,Arda Güler,40.05,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_4QQCBm,FirstHalf,11,,95.64,45.68,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Kylian Mbappé,37.28,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_3cx1xg,FirstHalf,16,,78.09,47.71,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Aurélien Tchouaméni,28.54,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_2rxqhg,FirstHalf,23,,91.3,49.89,0.02,0,Miss,False,RegularPlay,LeftFoot,True,False,Vinícius Júnior,40.47,False
+m_1JgHHW,2025-11-30,Real Madrid,home,for,t_1pKstK,s_0glbNE,FirstHalf,26,,81.13,25.94,0.03,0.04,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Viktor Tsigankov,35.53,False
+m_1JgHHW,2025-11-30,Real Madrid,home,for,t_1pKstK,s_0cC65t,FirstHalf,27,,85.28,47.43,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,27.7,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_1YO8kR,FirstHalf,32,,89.8,24.77,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Vinícius Júnior,34.23,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_0THs2W,FirstHalf,38,,85.82,36.52,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Jude Bellingham,34,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_3nIuOH,FirstHalf,38,,84.62,25.07,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Arda Güler,35.07,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_0hdBGa,FirstHalf,38,,100.07,30.29,0.37,0.57,AttemptSaved,False,RegularPlay,Header,True,True,Éder Militao,34.53,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_0GSIjs,FirstHalf,40,,81.36,34.99,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Jude Bellingham,33.77,False
+m_1JgHHW,2025-11-30,Real Madrid,home,for,t_1pKstK,s_2rld3L,FirstHalf,44,,87.21,33.24,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Bryan Gil,27.78,False
+m_1JgHHW,2025-11-30,Real Madrid,home,for,t_1pKstK,s_3NotHe,FirstHalf,45,0,91.2,31.56,0.17,0.62,Goal,True,RegularPlay,RightFoot,True,True,Azzedine Ounahi,31.48,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_10iwKP,SecondHalf,46,,86.78,35.6,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Vinícius Júnior,33.54,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_1YmShv,SecondHalf,54,,95.93,28.71,0.05,0,Miss,False,RegularPlay,Header,True,False,Éder Militao,59.28,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_2ThZAu,SecondHalf,54,,96.7,34.61,0.07,0.02,AttemptSaved,False,RegularPlay,Header,True,True,Éder Militao,34.23,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_0pU4Mk,SecondHalf,56,,77.75,34.46,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Aurélien Tchouaméni,44.91,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_3yUmt8,SecondHalf,56,,94.1,37.43,0.37,0,Miss,False,RegularPlay,RightFoot,True,False,Vinícius Júnior,39.88,False
+m_1JgHHW,2025-11-30,Real Madrid,home,for,t_1pKstK,s_088bOA,SecondHalf,57,,93.4,30.32,0.25,0.4,AttemptSaved,False,RegularPlay,RightFoot,True,True,Vladyslav Vanat,35.53,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_1KfNG7,SecondHalf,62,,93.5,18.81,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Federico Valverde,32.55,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_08MObf,SecondHalf,67,,94,34,0.79,0.79,Goal,True,Penalty,RightFoot,True,True,Kylian Mbappé,36.75,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_49guxr,SecondHalf,69,,92.7,38.12,0.01,0,Miss,False,SetPiece,Header,True,False,Jude Bellingham,40.22,False
+m_1JgHHW,2025-11-30,Real Madrid,home,for,t_1pKstK,s_0It5xk,SecondHalf,71,,98.34,27.28,0.11,0,Miss,False,SetPiece,Header,True,False,Vitor Reis,27.7,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_3hdIme,SecondHalf,74,,91.3,24.28,0.04,0,Miss,False,FromCorner,LeftFoot,True,False,Kylian Mbappé,67.54,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_1gXMzr,SecondHalf,78,,86.57,51.15,0.01,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Vinícius Júnior,35.22,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_0NzYr2,SecondHalf,79,,92.3,46.38,0.05,0,Miss,False,FastBreak,RightFoot,True,False,Vinícius Júnior,31.48,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_4K2R7j,SecondHalf,81,,80.91,44.98,0.03,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Federico Valverde,33.54,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_3GiomS,SecondHalf,81,,94.96,25.88,0.06,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Kylian Mbappé,32.4,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_46RbAv,SecondHalf,82,,87.43,29.21,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Jude Bellingham,34.15,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_44wj48,SecondHalf,82,,94.19,42.29,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Vinícius Júnior,29.38,False
+m_1JgHHW,2025-11-30,Real Madrid,home,for,t_1pKstK,s_0OwjZE,SecondHalf,84,,93.5,43.86,0.07,0.14,AttemptSaved,False,FastBreak,LeftFoot,True,True,Joel Roca,36.21,False
+m_1JgHHW,2025-11-30,Real Madrid,home,for,t_1pKstK,s_1Mb9MB,SecondHalf,88,,91.3,47.15,0.05,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Joel Roca,30.8,False
+m_1JgHHW,2025-11-30,Real Madrid,home,for,t_1pKstK,s_45S5un,SecondHalf,88,,96.89,40.05,0.02,0,Miss,False,FromCorner,Header,True,False,Axel Witsel,36.14,False
+m_1JgHHW,2025-11-30,Real Madrid,home,against,t_4NZcri,s_0iEE7w,SecondHalf,90,4,92.2,37.76,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Kylian Mbappé,28.96,False
+m_4KpZfw,2025-12-07,Elche,away,against,t_2PLTQW,s_19rtWR,FirstHalf,8,,94.39,45.89,0.03,0.11,AttemptSaved,False,RegularPlay,RightFoot,True,True,Aleix Febas,35.6,False
+m_4KpZfw,2025-12-07,Elche,away,against,t_2PLTQW,s_09BjMF,FirstHalf,9,,81.58,32.32,0.03,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Grady Diangana,33.62,False
+m_4KpZfw,2025-12-07,Elche,away,against,t_2PLTQW,s_4DIs2x,FirstHalf,11,,93,36.75,0.14,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Álvaro Núñez,35.37,False
+m_4KpZfw,2025-12-07,Elche,away,for,t_1pKstK,s_35zrHr,FirstHalf,16,,90.7,20.29,0.03,0.5,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Viktor Tsigankov,36.67,False
+m_4KpZfw,2025-12-07,Elche,away,against,t_2PLTQW,s_3lDWsF,FirstHalf,34,,94.19,37.51,0.4,0.3,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Aleix Febas,35.37,False
+m_4KpZfw,2025-12-07,Elche,away,against,t_2PLTQW,s_3hhNeb,FirstHalf,36,,85.49,48.48,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Aleix Febas,35.45,False
+m_4KpZfw,2025-12-07,Elche,away,against,t_2PLTQW,s_02EoTY,FirstHalf,40,,86.35,23.3,0.03,0.19,Goal,True,RegularPlay,LeftFoot,False,True,Germán Valera,31.03,False
+m_4KpZfw,2025-12-07,Elche,away,for,t_1pKstK,s_2TcZit,FirstHalf,45,0,101.02,37.36,0.55,0,Miss,False,RegularPlay,LeftFoot,True,False,Bryan Gil,63.93,False
+m_4KpZfw,2025-12-07,Elche,away,for,t_1pKstK,s_3rZfAg,FirstHalf,45,0,80.35,42.29,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Yáser Asprilla,25.3,False
+m_4KpZfw,2025-12-07,Elche,away,against,t_2PLTQW,s_4crfu5,SecondHalf,51,,102.16,21.69,0.05,0.06,Goal,True,RegularPlay,RightFoot,True,True,Rafa Mir,33.24,False
+m_4KpZfw,2025-12-07,Elche,away,against,t_2PLTQW,s_29zyF1,SecondHalf,57,,99.02,35.75,0.94,1,Goal,True,RegularPlay,RightFoot,True,True,Rafa Mir,34.92,False
+m_4KpZfw,2025-12-07,Elche,away,for,t_1pKstK,s_4MC9IO,SecondHalf,61,,89.5,16.85,0.02,0.28,AttemptSaved,False,RegularPlay,RightFoot,True,True,Alejandro Francés,31.25,False
+m_4KpZfw,2025-12-07,Elche,away,for,t_1pKstK,s_4cOL2E,SecondHalf,64,,84.74,17.06,0.02,0.08,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Yáser Asprilla,30.42,False
+m_4KpZfw,2025-12-07,Elche,away,for,t_1pKstK,s_3yBNFl,SecondHalf,64,,90.3,42.99,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Bryan Gil,35.3,False
+m_4KpZfw,2025-12-07,Elche,away,for,t_1pKstK,s_0178et,SecondHalf,68,,92.4,35.98,0.2,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Thomas Lemar,36.52,False
+m_4KpZfw,2025-12-07,Elche,away,against,t_2PLTQW,s_4HPMbh,SecondHalf,69,,101.02,26.29,0.24,0,Miss,False,RegularPlay,RightFoot,True,False,David Affengruber,41.43,False
+m_4KpZfw,2025-12-07,Elche,away,against,t_2PLTQW,s_3ivmBX,SecondHalf,70,,95.16,18.81,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Josan,40.64,False
+m_4KpZfw,2025-12-07,Elche,away,against,t_2PLTQW,s_3zX9D3,SecondHalf,89,,97.67,31.56,0.12,0.17,AttemptSaved,False,RegularPlay,RightFoot,True,True,Rafa Mir,32.93,False
+m_4KpZfw,2025-12-07,Elche,away,for,t_1pKstK,s_2YZ74P,SecondHalf,90,2,98.34,38.12,0.07,0.06,AttemptSaved,False,FromCorner,Header,True,True,Jhon Solís,35.22,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,against,t_1hKtUw,s_2iGPMI,FirstHalf,2,,92.5,33.24,0.3,0,Miss,False,RegularPlay,RightFoot,True,False,Takefusa Kubo,33.77,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,against,t_1hKtUw,s_2TcJpK,FirstHalf,4,,86.67,21.69,0.02,0.01,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Brais Méndez,34.38,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_04deqG,FirstHalf,4,,97.96,22.6,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Vladyslav Vanat,33.7,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,against,t_1hKtUw,s_1T1RC5,FirstHalf,13,,98.92,20.57,0.05,0.21,AttemptSaved,False,FastBreak,RightFoot,True,True,Gonçalo Guedes,36.52,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,against,t_1hKtUw,s_2RDyqr,FirstHalf,15,,82.37,44.98,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Gonçalo Guedes,32.02,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,against,t_1hKtUw,s_3ssqkh,FirstHalf,15,,91.4,45.96,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Carlos Soler,11.68,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_1nYdlS,FirstHalf,18,,83.95,23.58,0.03,0.06,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Viktor Tsigankov,35.75,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_0ss30s,FirstHalf,31,,98.54,47.85,0.03,0,Miss,False,FastBreak,LeftFoot,True,False,Bryan Gil,45.96,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,against,t_1hKtUw,s_1rxoX5,FirstHalf,35,,96.89,29.55,0.4,0.35,Goal,True,RegularPlay,RightFoot,True,True,Gonçalo Guedes,32.02,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_3xerAM,FirstHalf,41,,78.88,40.72,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Axel Witsel,32.02,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_4eXGgW,SecondHalf,57,,80.8,35.98,0.03,0,Miss,False,SetPiece,RightFoot,False,False,Bryan Gil,18.25,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_2Tdcx8,SecondHalf,58,,90.9,44.35,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Bryan Gil,31.79,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_0sUQBy,SecondHalf,59,,91.4,33.01,0.14,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Joel Roca,34.61,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_1FTZcP,SecondHalf,59,,90.6,33.31,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Joel Roca,32.78,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_3THIew,SecondHalf,59,,90.6,21.97,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Arnau Martínez,41.89,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_0ne9se,SecondHalf,61,,98.15,43.04,0.03,0,Miss,False,FromCorner,LeftFoot,True,False,Arnau Martínez,42.18,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_1yTxyY,SecondHalf,65,,81.36,28.2,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,27.7,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_0o8Pvq,SecondHalf,76,,95.64,30.33,0.34,0.69,Goal,True,FastBreak,LeftFoot,True,True,Viktor Tsigankov,32.09,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,against,t_1hKtUw,s_3reAht,SecondHalf,82,,91.9,39.71,0.01,0.08,AttemptSaved,False,SetPiece,Header,True,True,Jon Martín,36.44,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_4ZVc5y,SecondHalf,84,,92.4,50.59,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Álex Moreno,21.69,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,for,t_1pKstK,s_0zNHmL,SecondHalf,84,,97.86,36.44,0.53,0.93,Goal,True,RegularPlay,LeftFoot,True,True,Viktor Tsigankov,36.75,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,against,t_1hKtUw,s_1paepo,SecondHalf,86,,100.16,21.13,0.03,0,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,False,Jon Aramburu,31.56,False
+m_4N8n9L,2025-12-12,Real Sociedad,away,against,t_1hKtUw,s_0G9KRf,SecondHalf,90,4,86.46,30.3,0.06,0,Miss,False,RegularPlay,LeftFoot,False,False,Pablo Marín,37.43,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_13JhWo,FirstHalf,2,,83.61,31.03,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Pablo Barrios,33.47,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,for,t_1pKstK,s_1jpE0v,FirstHalf,7,,75.16,26.23,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Alejandro Francés,33.54,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_4FmSkN,FirstHalf,9,,87.53,44.14,0.07,0,Miss,False,FastBreak,LeftFoot,False,False,Nicolás González,38.79,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_2JSUop,FirstHalf,13,,81.58,30.22,0.03,0.33,Goal,True,RegularPlay,RightFoot,False,True,Koke,31.33,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_0a2JI9,FirstHalf,17,,93.2,27.78,0.03,0,Miss,False,RegularPlay,Header,True,False,Alexander Sørloth,25.71,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,for,t_1pKstK,s_25mZkk,FirstHalf,19,,87,25.71,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Vladyslav Vanat,36.75,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,for,t_1pKstK,s_2JVXJP,FirstHalf,23,,97.09,38.37,0.07,0,Miss,False,SetPiece,RightFoot,True,False,Vitor Reis,24.28,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,for,t_1pKstK,s_29IH1u,FirstHalf,23,,97.96,28.54,0.21,0.91,AttemptSaved,False,SetPiece,LeftFoot,True,True,Axel Witsel,31.03,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_2sagVw,FirstHalf,33,,90.9,27.53,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Conor Gallagher,27.11,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_1GkJTa,FirstHalf,38,,90.3,42.64,0.06,0.3,Goal,True,RegularPlay,RightFoot,True,True,Conor Gallagher,36.36,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_3E12UI,FirstHalf,42,,90.4,43.72,0.05,0.51,AttemptSaved,False,RegularPlay,RightFoot,True,True,Conor Gallagher,37.2,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_07EkoE,FirstHalf,45,3,101.21,20.57,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Giuliano Simeone,28.54,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_4fSkhN,SecondHalf,48,,93.9,37.66,0.03,0.02,AttemptSaved,False,RegularPlay,Header,True,True,Alexander Sørloth,34.53,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,for,t_1pKstK,s_3di5tJ,SecondHalf,50,,96.03,49.19,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Vladyslav Vanat,33.92,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_1QKSSe,SecondHalf,56,,86.35,42.47,0.07,0,Miss,False,RegularPlay,RightFoot,False,False,Koke,41.6,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_0A0mG2,SecondHalf,60,,80.8,47.43,0.02,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Julián Álvarez,32.55,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_1mWUJ7,SecondHalf,64,,94.1,20.92,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Alexander Sørloth,35.3,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,for,t_1pKstK,s_4Lbf5g,SecondHalf,73,,96.41,40.3,0.57,0.38,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Álex Moreno,34.84,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,for,t_1pKstK,s_2z7DK5,SecondHalf,74,,87.1,47.08,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Álex Moreno,36.29,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,for,t_1pKstK,s_2JhHFD,SecondHalf,80,,81.36,50.87,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Daley Blind,34.76,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,for,t_1pKstK,s_4QnCZV,SecondHalf,84,,97.96,28.29,0.13,0,Miss,False,SetPiece,RightFoot,True,False,Hugo Rincón,25.42,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_3pTq8T,SecondHalf,90,1,91,42.29,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Pablo Barrios,33.92,False
+m_3O8USo,2025-12-21,Atlético Madrid,home,against,t_3NIiXl,s_2b94O1,SecondHalf,90,2,96.61,44.56,0.2,0.76,Goal,True,RegularPlay,LeftFoot,True,True,Antoine Griezmann,30.87,False
+m_1iS4tA,2026-01-04,Mallorca,away,for,t_1pKstK,s_42AdnO,FirstHalf,4,,91.6,30.24,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Iván Martin,33.92,False
+m_1iS4tA,2026-01-04,Mallorca,away,for,t_1pKstK,s_3xQ5mO,FirstHalf,9,,93.2,42.93,0.02,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Arnau Martínez,32.63,False
+m_1iS4tA,2026-01-04,Mallorca,away,for,t_1pKstK,s_2cCsVo,FirstHalf,11,,86.14,32.4,0.06,0.13,AttemptSaved,False,RegularPlay,RightFoot,False,True,Thomas Lemar,36.44,False
+m_1iS4tA,2026-01-04,Mallorca,away,against,t_06N2GA,s_0mFZxZ,FirstHalf,18,,97.47,42.18,0.12,0.14,AttemptSaved,False,FastBreak,LeftFoot,True,True,Samú,33.24,False
+m_1iS4tA,2026-01-04,Mallorca,away,for,t_1pKstK,s_2mKrp9,FirstHalf,25,,89.3,24,0.03,0.02,Goal,True,RegularPlay,LeftFoot,True,True,Viktor Tsigankov,34.46,False
+m_1iS4tA,2026-01-04,Mallorca,away,for,t_1pKstK,s_0hmVZ2,FirstHalf,29,,94.68,21.97,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Iván Martin,31.71,False
+m_1iS4tA,2026-01-04,Mallorca,away,against,t_06N2GA,s_3rkeio,FirstHalf,41,,92.4,36.59,0.03,0,Miss,False,RegularPlay,Header,True,False,Vedat Muriqi,43.65,False
+m_1iS4tA,2026-01-04,Mallorca,away,against,t_06N2GA,s_1TpYnt,FirstHalf,42,,98.05,27.28,0.09,0,Miss,False,RegularPlay,LeftFoot,True,False,Takuma Asano,45.61,False
+m_1iS4tA,2026-01-04,Mallorca,away,for,t_1pKstK,s_13cnLj,SecondHalf,46,,91.6,28.29,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Viktor Tsigankov,39.46,False
+m_1iS4tA,2026-01-04,Mallorca,away,against,t_06N2GA,s_3CL1Fk,SecondHalf,49,,90.8,27.61,0.1,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Sergi Darder,33.08,False
+m_1iS4tA,2026-01-04,Mallorca,away,for,t_1pKstK,s_48xPzy,SecondHalf,56,,83.27,22.6,0.01,0.02,AttemptSaved,False,FromCorner,LeftFoot,False,True,Thomas Lemar,34.38,False
+m_1iS4tA,2026-01-04,Mallorca,away,for,t_1pKstK,s_2xjG8E,SecondHalf,56,,98.92,37.43,0.38,0,Post,False,FromCorner,Header,True,False,Axel Witsel,34.99,False
+m_1iS4tA,2026-01-04,Mallorca,away,for,t_1pKstK,s_1DATSz,SecondHalf,63,,94,34,0.79,0.85,Goal,True,Penalty,LeftFoot,True,True,Vladyslav Vanat,37.2,False
+m_1iS4tA,2026-01-04,Mallorca,away,against,t_06N2GA,s_3nhlAZ,SecondHalf,73,,75.73,30.95,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Martin Valjent,38.79,False
+m_1iS4tA,2026-01-04,Mallorca,away,against,t_06N2GA,s_1ZRJqK,SecondHalf,77,,93.2,46.17,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Johan Mojica,31.03,False
+m_1iS4tA,2026-01-04,Mallorca,away,against,t_06N2GA,s_4ZB9bZ,SecondHalf,83,,84.96,33.31,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Pablo Torre,35.45,False
+m_1iS4tA,2026-01-04,Mallorca,away,against,t_06N2GA,s_2nNTt8,SecondHalf,90,1,94,34,0.79,0.81,Goal,True,Penalty,LeftFoot,True,True,Vedat Muriqi,36.75,False
+m_1iS4tA,2026-01-04,Mallorca,away,against,t_06N2GA,s_18K0F2,SecondHalf,90,6,92.5,32.55,0.01,0,Miss,False,FromCorner,Header,True,False,Vedat Muriqi,18.25,False
+m_0XNWTL,2026-01-10,Osasuna,home,against,t_0HBI4G,s_4PwNCA,FirstHalf,6,,93.9,24.84,0.11,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jon Moncayola,33.31,False
+m_0XNWTL,2026-01-10,Osasuna,home,against,t_0HBI4G,s_3HPQgK,FirstHalf,7,,96.61,35.75,0.08,0,Miss,False,RegularPlay,Header,True,False,Ante Budimir,41.31,False
+m_0XNWTL,2026-01-10,Osasuna,home,for,t_1pKstK,s_1e7peX,FirstHalf,19,,95.64,30.65,0.15,0,Miss,False,SetPiece,RightFoot,True,False,Álex Moreno,27.36,False
+m_0XNWTL,2026-01-10,Osasuna,home,for,t_1pKstK,s_4IDDb1,FirstHalf,24,,85.92,43.3,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Viktor Tsigankov,33.54,False
+m_0XNWTL,2026-01-10,Osasuna,home,for,t_1pKstK,s_4R9nRW,FirstHalf,32,,80.35,21.13,0.04,0,Miss,False,FreeKick,LeftFoot,False,False,Viktor Tsigankov,28.79,False
+m_0XNWTL,2026-01-10,Osasuna,home,against,t_0HBI4G,s_1abt3M,FirstHalf,34,,96.51,36.59,0.06,0,Miss,False,RegularPlay,Header,True,False,Ante Budimir,46.94,False
+m_0XNWTL,2026-01-10,Osasuna,home,against,t_0HBI4G,s_21NZX7,FirstHalf,36,,94.77,25.07,0.08,0,Miss,False,RegularPlay,LeftFoot,True,False,Rubén Garcia,67.87,False
+m_0XNWTL,2026-01-10,Osasuna,home,against,t_0HBI4G,s_4EkNf4,FirstHalf,36,,95.64,36.9,0.17,0,Miss,False,RegularPlay,RightFoot,True,False,Víctor Muñoz,35.07,False
+m_0XNWTL,2026-01-10,Osasuna,home,against,t_0HBI4G,s_3WIK2h,FirstHalf,37,,96.03,29.55,0.22,0,Miss,False,RegularPlay,RightFoot,True,False,Ante Budimir,31.03,False
+m_0XNWTL,2026-01-10,Osasuna,home,against,t_0HBI4G,s_1vH6PY,FirstHalf,41,,94.68,32.55,0.06,0,Miss,False,RegularPlay,Header,True,False,Ante Budimir,34.08,False
+m_0XNWTL,2026-01-10,Osasuna,home,for,t_1pKstK,s_1JnwSI,FirstHalf,44,,100.92,37.68,0.28,0.75,Goal,True,RegularPlay,LeftFoot,True,True,Vladyslav Vanat,32.63,False
+m_0XNWTL,2026-01-10,Osasuna,home,for,t_1pKstK,s_2puPzZ,SecondHalf,49,,83.16,18.67,0.02,0.01,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Viktor Tsigankov,33.92,False
+m_0XNWTL,2026-01-10,Osasuna,home,against,t_0HBI4G,s_1Us0zN,SecondHalf,52,,96.61,33.62,0.06,0,Miss,False,FromCorner,Header,True,False,Alejandro Catena,38.03,False
+m_0XNWTL,2026-01-10,Osasuna,home,against,t_0HBI4G,s_1YP0Y1,SecondHalf,57,,77.3,30.95,0.03,0,Post,False,RegularPlay,LeftFoot,False,False,Rubén Garcia,36.75,False
+m_0XNWTL,2026-01-10,Osasuna,home,against,t_0HBI4G,s_1SDepb,SecondHalf,57,,93.6,37.95,0.4,0,Miss,False,RegularPlay,RightFoot,True,False,Jon Moncayola,42.29,False
+m_0XNWTL,2026-01-10,Osasuna,home,for,t_1pKstK,s_3Ew7G0,SecondHalf,61,,92.2,47.15,0.04,0.33,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Bryan Gil,30.8,False
+m_0XNWTL,2026-01-10,Osasuna,home,for,t_1pKstK,s_4YKtPv,SecondHalf,62,,93.9,43.44,0.04,0,Miss,False,FromCorner,LeftFoot,True,False,Arnau Martínez,25.01,False
+m_0XNWTL,2026-01-10,Osasuna,home,against,t_0HBI4G,s_4Nq2Ms,SecondHalf,75,,86.57,44.42,0.08,0,Miss,False,FreeKick,LeftFoot,False,False,Rubén Garcia,36.75,False
+m_0XNWTL,2026-01-10,Osasuna,home,against,t_0HBI4G,s_27QmsL,SecondHalf,82,,94.77,37.05,0.07,0,Miss,False,SetPiece,Header,True,False,Lucas Torró,28.2,False
+m_0XNWTL,2026-01-10,Osasuna,home,for,t_1pKstK,s_2xRobR,SecondHalf,90,0,91.7,49.75,0.04,0.15,AttemptSaved,False,FastBreak,RightFoot,True,True,Joel Roca,33.01,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_1Tgnke,FirstHalf,24,,91.1,42.06,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Carlos Romero,36.21,False
+m_3Brn9T,2026-01-16,Espanyol,away,for,t_1pKstK,s_04MXlR,FirstHalf,25,,97.76,36.59,0.1,0,Miss,False,RegularPlay,Header,True,False,Viktor Tsigankov,28.54,False
+m_3Brn9T,2026-01-16,Espanyol,away,for,t_1pKstK,s_0ldYHt,FirstHalf,35,,96.51,20.29,0.08,0.23,AttemptSaved,False,RegularPlay,RightFoot,True,True,Thomas Lemar,35.53,False
+m_3Brn9T,2026-01-16,Espanyol,away,for,t_1pKstK,s_3cGezJ,FirstHalf,45,3,94,34,0.79,0.92,Goal,True,Penalty,LeftFoot,True,True,Vladyslav Vanat,37.43,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_3wHCfJ,FirstHalf,45,6,98.44,23.72,0.02,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Pol Lozano,31.64,False
+m_3Brn9T,2026-01-16,Espanyol,away,for,t_1pKstK,s_0Qrk64,SecondHalf,55,,102.82,18.95,0.02,0.1,AttemptSaved,False,FastBreak,LeftFoot,True,True,Bryan Gil,32.32,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_1kKA01,SecondHalf,58,,85.92,19.3,0.01,0.03,AttemptSaved,False,SetPiece,LeftFoot,False,True,Jofre Carreras,32.55,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_2CRGSo,SecondHalf,59,,94.77,21.97,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Jofre Carreras,40.47,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_0bOOUu,SecondHalf,65,,82.15,40.39,0.02,0.15,AttemptSaved,False,RegularPlay,RightFoot,False,True,Urko González,31.87,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_45qREW,SecondHalf,67,,79.89,26.63,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Jofre Carreras,32.55,False
+m_3Brn9T,2026-01-16,Espanyol,away,for,t_1pKstK,s_2eVmTU,SecondHalf,71,,78.21,33.16,0.06,0,Miss,False,FastBreak,LeftFoot,False,False,Álex Moreno,29.13,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_1AX6PO,SecondHalf,72,,77.3,37.2,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Pol Lozano,35.3,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_1hyziN,SecondHalf,72,,89.7,30.42,0.11,0,Miss,False,RegularPlay,LeftFoot,True,False,Jofre Carreras,32.63,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_4b4XAA,SecondHalf,75,,98.25,29.21,0.09,0,Miss,False,FromCorner,Header,True,False,Fernando Calero,63.93,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_4ZwKO3,SecondHalf,75,,100.45,33.24,0.25,0,Miss,False,FromCorner,Header,True,False,Leandro Cabrera,31.87,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_4PuENp,SecondHalf,79,,96.89,32.25,0.26,0,Miss,False,SetPiece,Header,True,False,Leandro Cabrera,25.82,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_1YrbRr,SecondHalf,84,,80.46,29.72,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Urko González,33.39,False
+m_3Brn9T,2026-01-16,Espanyol,away,for,t_1pKstK,s_4Q1Vb3,SecondHalf,86,,90.5,39.04,0.11,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Joel Roca,33.16,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_2g4mEa,SecondHalf,88,,81.7,26.77,0.07,0,Miss,False,FreeKick,LeftFoot,False,False,Ramón Terrats,29.13,False
+m_3Brn9T,2026-01-16,Espanyol,away,against,t_3WlXqr,s_2btDbv,SecondHalf,90,1,97.18,23.58,0.03,0,Miss,False,RegularPlay,Header,True,False,Ramón Terrats,26.29,False
+m_3Brn9T,2026-01-16,Espanyol,away,for,t_1pKstK,s_2IuBek,SecondHalf,90,3,94,34,0.79,0.76,Goal,True,Penalty,LeftFoot,True,True,Vladyslav Vanat,36.06,False
+m_2GZ2r4,2026-01-26,Getafe,home,against,t_3i7zAH,s_4R5rDf,FirstHalf,2,,85.82,50.87,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Juan Iglesias,30.8,False
+m_2GZ2r4,2026-01-26,Getafe,home,against,t_3i7zAH,s_1FUGol,FirstHalf,2,,96.32,41.71,0.16,0,Miss,False,RegularPlay,LeftFoot,True,False,Mario Martín,41.77,False
+m_2GZ2r4,2026-01-26,Getafe,home,for,t_1pKstK,s_1pi7ro,FirstHalf,14,,79.56,23.16,0.01,0,Miss,False,FromCorner,RightFoot,False,False,Fran Beltrán,38.79,False
+m_2GZ2r4,2026-01-26,Getafe,home,for,t_1pKstK,s_4gew5U,FirstHalf,17,,81.81,21.97,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Viktor Tsigankov,35.37,False
+m_2GZ2r4,2026-01-26,Getafe,home,for,t_1pKstK,s_38TY6d,FirstHalf,21,,98.44,31.25,0.1,0.57,AttemptSaved,False,FromCorner,Header,True,True,Vitor Reis,31.94,False
+m_2GZ2r4,2026-01-26,Getafe,home,for,t_1pKstK,s_43qu77,FirstHalf,25,,82.71,46.31,0.01,0,Post,False,RegularPlay,LeftFoot,False,False,Thomas Lemar,36.29,False
+m_2GZ2r4,2026-01-26,Getafe,home,against,t_3i7zAH,s_4C19re,FirstHalf,42,,95.25,33.85,0.04,0,AttemptSaved,False,FromCorner,Header,True,False,Zaid Abner Romero,33.92,False
+m_2GZ2r4,2026-01-26,Getafe,home,against,t_3i7zAH,s_3d48jA,FirstHalf,42,,100.07,30.95,0.17,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Zaid Abner Romero,33.31,False
+m_2GZ2r4,2026-01-26,Getafe,home,against,t_3i7zAH,s_4WpWFn,SecondHalf,57,,89.3,25.24,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Luis Vázquez,34.46,False
+m_2GZ2r4,2026-01-26,Getafe,home,against,t_3i7zAH,s_4VCdSP,SecondHalf,59,,97.28,36.14,0.38,0.84,Goal,True,RegularPlay,LeftFoot,True,True,Luis Vázquez,36.75,False
+m_2GZ2r4,2026-01-26,Getafe,home,against,t_3i7zAH,s_1rSk7B,SecondHalf,62,,96.99,27.61,0.06,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Martín Satriano,36.36,False
+m_2GZ2r4,2026-01-26,Getafe,home,for,t_1pKstK,s_1hu6Te,SecondHalf,67,,83.72,50.24,0.01,0.01,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Álex Moreno,33.92,False
+m_2GZ2r4,2026-01-26,Getafe,home,for,t_1pKstK,s_2qBbCC,SecondHalf,71,,90.7,33.62,0.21,0,Miss,False,RegularPlay,LeftFoot,True,False,Iván Martin,43.37,False
+m_2GZ2r4,2026-01-26,Getafe,home,for,t_1pKstK,s_2GPyTs,SecondHalf,75,,93.7,37.86,0.04,0,Miss,False,RegularPlay,Header,True,False,Vladyslav Vanat,26.29,False
+m_2GZ2r4,2026-01-26,Getafe,home,for,t_1pKstK,s_2twLpR,SecondHalf,82,,85.71,34.23,0.04,0,Miss,False,FromCorner,RightFoot,False,False,Joel Roca,27.95,False
+m_2GZ2r4,2026-01-26,Getafe,home,for,t_1pKstK,s_1Y6YNR,SecondHalf,82,,96.32,31.87,0.06,0.13,AttemptSaved,False,FromCorner,Header,True,True,Alejandro Francés,32.93,False
+m_2GZ2r4,2026-01-26,Getafe,home,for,t_1pKstK,s_2pBWoP,SecondHalf,84,,86.14,48.34,0.05,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Claudio Echeverri,35.68,False
+m_2GZ2r4,2026-01-26,Getafe,home,for,t_1pKstK,s_1XwO6P,SecondHalf,88,,90.4,37.7,0.03,0,Miss,False,RegularPlay,Header,True,False,Vitor Reis,38.62,False
+m_2GZ2r4,2026-01-26,Getafe,home,for,t_1pKstK,s_129ZWI,SecondHalf,90,4,97.86,32.93,0.15,0.89,Goal,True,RegularPlay,Header,True,True,Vitor Reis,37.28,False
+m_2GZ2r4,2026-01-26,Getafe,home,against,t_3i7zAH,s_2obeAK,SecondHalf,90,7,101.4,41.6,0.26,0.28,AttemptSaved,False,SetPiece,RightFoot,True,True,Sebastián Boselli,35.45,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,for,t_1pKstK,s_4O1ght,FirstHalf,5,,94.77,30.72,0.05,0,Miss,False,FromCorner,Header,True,False,Arnau Martínez,67.54,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,against,t_3x8HUq,s_1tmxnI,FirstHalf,38,,80.01,55.67,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Ilyas Chaira,32.7,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,against,t_3x8HUq,s_1SlxXg,FirstHalf,45,0,100.07,38.79,0.11,0.4,AttemptSaved,False,SetPiece,Header,True,True,Ilyas Chaira,35.3,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,for,t_1pKstK,s_1JWLWw,SecondHalf,49,,85.92,49.33,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Álex Moreno,19.09,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,against,t_3x8HUq,s_3B2MU6,SecondHalf,51,,95.16,30.95,0.03,0,Miss,False,FromCorner,Header,True,False,Federico Viñas,40.3,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,against,t_3x8HUq,s_1JKuym,SecondHalf,57,,82.37,30.27,0.04,0.07,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Haissem Hassan,32.02,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,against,t_3x8HUq,s_49aqWd,SecondHalf,59,,91.6,43.16,0.15,0,Miss,False,FastBreak,LeftFoot,True,False,Ilyas Chaira,42.99,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,for,t_1pKstK,s_0mxSew,SecondHalf,67,,99.02,24.42,0.17,0,Miss,False,RegularPlay,RightFoot,True,False,Iván Martin,40.72,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,against,t_3x8HUq,s_23xwvW,SecondHalf,68,,97.67,49.75,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Federico Viñas,34,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,for,t_1pKstK,s_3dZPXw,SecondHalf,72,,90.1,37.76,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Claudio Echeverri,34.53,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,for,t_1pKstK,s_0pHqle,SecondHalf,72,,85.49,36.44,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Thomas Lemar,30.72,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,against,t_3x8HUq,s_4NGvng,SecondHalf,74,,102.44,32.86,0.96,0.99,Goal,True,RegularPlay,RightFoot,True,True,Ilyas Chaira,34.38,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,for,t_1pKstK,s_2pihNb,SecondHalf,77,,81.47,32.4,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Axel Witsel,23.3,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,for,t_1pKstK,s_2c5hjQ,SecondHalf,86,,95.35,32.32,0.05,0,AttemptSaved,False,RegularPlay,Header,True,False,Cristhian Stuani,34.38,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,for,t_1pKstK,s_0PPWPj,SecondHalf,87,,96.89,40.39,0.1,0.54,AttemptSaved,False,FromCorner,RightFoot,True,True,Cristhian Stuani,36.9,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,for,t_1pKstK,s_36nzA7,SecondHalf,90,2,101.49,40.72,0.12,0,Miss,False,FromCorner,Header,True,False,Axel Witsel,28.37,False
+m_0F6TD8,2026-01-31,Real Oviedo,away,against,t_3x8HUq,s_09PPHa,SecondHalf,90,3,88.8,26.94,0.09,0.05,AttemptSaved,False,RegularPlay,RightFoot,True,True,Thiago Fernández,34,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_1tMaPj,FirstHalf,2,,87.96,33.16,0.09,0.23,Goal,True,RegularPlay,RightFoot,False,True,Thomas Lemar,36.14,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_3sF4p8,FirstHalf,13,,93.3,38.12,0.21,0.21,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Thomas Lemar,33.7,False
+m_3B3j6j,2026-02-08,Sevilla,away,against,t_4XayA9,s_3m0Xo7,FirstHalf,17,,82.48,30.24,0.03,0.19,AttemptSaved,False,RegularPlay,RightFoot,False,True,Peque Fernández,31.03,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_1tybw7,FirstHalf,19,,97.18,47.15,0.05,0.04,AttemptSaved,False,FromCorner,LeftFoot,True,True,Bryan Gil,34.61,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_4acsGZ,FirstHalf,23,,96.03,45.75,0.1,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Viktor Tsigankov,35.22,False
+m_3B3j6j,2026-02-08,Sevilla,away,against,t_4XayA9,s_3CwF12,FirstHalf,29,,86.57,31.87,0.06,0,Miss,False,RegularPlay,RightFoot,False,False,José Ángel Carmona,33.54,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_2Kn24C,FirstHalf,31,,75.84,41.83,0.02,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Fran Beltrán,35.37,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_4D2tGJ,FirstHalf,31,,85.17,45.89,0.02,0.14,AttemptSaved,False,FromCorner,LeftFoot,False,True,Fran Beltrán,36.14,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_4ArRqm,FirstHalf,34,,92.2,30.8,0.2,0,Miss,False,RegularPlay,LeftFoot,True,False,Viktor Tsigankov,45.26,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_1Fg0jj,FirstHalf,40,,97.18,31.41,0.66,0.59,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Viktor Tsigankov,35.07,False
+m_3B3j6j,2026-02-08,Sevilla,away,against,t_4XayA9,s_48q0s3,FirstHalf,41,,95.25,16.99,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,José Ángel Carmona,44.56,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_4AVK6e,SecondHalf,47,,77.64,32.7,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Claudio Echeverri,32.17,False
+m_3B3j6j,2026-02-08,Sevilla,away,against,t_4XayA9,s_1kCVwD,SecondHalf,54,,85.82,33.31,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Nemanja Gudelj,31.03,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_0jrceE,SecondHalf,59,,90.7,46.03,0.04,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Bryan Gil,33.7,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_0dJX7V,SecondHalf,60,,96.22,37.68,0.11,0,Miss,False,FromCorner,Header,True,False,Arnau Martínez,20.71,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_3fVyJn,SecondHalf,60,,100.64,28.45,0.18,0,Miss,False,FromCorner,Header,True,False,Hugo Rincón,32.25,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_4HuUIg,SecondHalf,60,,92.2,43.86,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Thomas Lemar,34.38,False
+m_3B3j6j,2026-02-08,Sevilla,away,against,t_4XayA9,s_4MO5Bp,SecondHalf,63,,91.4,33.31,0.16,0.37,AttemptSaved,False,RegularPlay,RightFoot,True,True,Oso,35.22,False
+m_3B3j6j,2026-02-08,Sevilla,away,against,t_4XayA9,s_2JTr4k,SecondHalf,64,,97.67,35.3,0.24,0,Miss,False,RegularPlay,RightFoot,True,False,Neal Maupay,35.22,False
+m_3B3j6j,2026-02-08,Sevilla,away,against,t_4XayA9,s_3CrZC5,SecondHalf,66,,97.18,45.26,0.07,0,Miss,False,RegularPlay,LeftFoot,True,False,Neal Maupay,42.06,False
+m_3B3j6j,2026-02-08,Sevilla,away,against,t_4XayA9,s_1u2qJB,SecondHalf,73,,82.37,53.6,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Oso,39.63,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_4PJFJY,SecondHalf,83,,81.47,19.87,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Viktor Tsigankov,32.55,False
+m_3B3j6j,2026-02-08,Sevilla,away,against,t_4XayA9,s_17bdoJ,SecondHalf,84,,96.32,39.04,0.07,0,Miss,False,FromCorner,Header,True,False,Alexis Sánchez,20.29,False
+m_3B3j6j,2026-02-08,Sevilla,away,against,t_4XayA9,s_3qvAlW,SecondHalf,86,,92.9,39.88,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Neal Maupay,34.53,False
+m_3B3j6j,2026-02-08,Sevilla,away,against,t_4XayA9,s_3iLr8o,SecondHalf,90,2,82.37,29.88,0.04,0.41,Goal,True,RegularPlay,LeftFoot,False,True,Kike Salas,36.67,False
+m_3B3j6j,2026-02-08,Sevilla,away,for,t_1pKstK,s_3Ht1hd,SecondHalf,90,8,94,34,0.79,0.81,AttemptSaved,False,Penalty,RightFoot,True,True,Cristhian Stuani,31.33,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_4U21Yz,FirstHalf,6,,87.32,26.23,0.08,0,Miss,False,RegularPlay,LeftFoot,False,False,Lamine Yamal,41.06,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_0huPkv,FirstHalf,17,,95.74,39.21,0.25,0,Miss,False,FastBreak,RightFoot,True,False,Raphinha,40.47,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_0JKqBP,FirstHalf,17,,96.51,24.7,0.39,0.2,AttemptSaved,False,FastBreak,LeftFoot,True,True,Lamine Yamal,34.15,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_39Cu0E,FirstHalf,23,,91.1,25.82,0.19,0.23,AttemptSaved,False,FastBreak,RightFoot,True,True,Vladyslav Vanat,35.37,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_2SPXY8,FirstHalf,24,,94.1,42.81,0.09,0,Miss,False,RegularPlay,RightFoot,True,False,Ferrán Torres,27.36,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_0MqjR9,FirstHalf,28,,78.54,39.29,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Raphinha,31.25,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_0kH7Qs,FirstHalf,29,,94.1,43.93,0.31,0.28,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vladyslav Vanat,33.24,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_3sfH6F,FirstHalf,32,,86.25,35.75,0.02,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Eric García,33.47,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_35EacL,FirstHalf,33,,86.67,41.23,0.04,0,Miss,False,SetPiece,LeftFoot,False,False,Fermín López,32.02,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_0LNqHg,FirstHalf,34,,94.68,48.27,0.05,0,Miss,False,FastBreak,RightFoot,True,False,Fermín López,0.33,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_2ZWqWi,FirstHalf,35,,95.25,32.55,0.53,0,Miss,False,FastBreak,RightFoot,True,False,Vladyslav Vanat,0.52,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_0E1G6k,FirstHalf,42,,85.71,16.99,0.04,0,Miss,False,FreeKick,LeftFoot,False,False,Viktor Tsigankov,30.32,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_0B1IBJ,FirstHalf,43,,89.8,43.04,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Raphinha,34.46,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_4a2IiX,FirstHalf,44,,80.57,25.94,0.03,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Lamine Yamal,35.22,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_4e5WMF,FirstHalf,44,,98.63,36.59,0.2,0.52,AttemptSaved,False,FromCorner,Header,True,True,Eric García,35.22,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_2PU5IN,FirstHalf,45,3,94,34,0.79,0,Post,False,Penalty,LeftFoot,True,False,Lamine Yamal,30.27,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_4B1Clq,SecondHalf,46,,91.4,23.02,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Lamine Yamal,34,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_2pDXwG,SecondHalf,48,,96.51,20.5,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Fermín López,34.61,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_0mUPv9,SecondHalf,49,,100.73,43.51,0.02,0,AttemptSaved,False,FromCorner,Header,True,False,Ferrán Torres,35.83,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_2jbcoo,SecondHalf,51,,85.28,45.61,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Dani Olmo,23.09,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_29Yk9J,SecondHalf,54,,95.25,40.72,0.08,0.21,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Bryan Gil,35.91,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_1q6aXS,SecondHalf,59,,102.82,42.93,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Raphinha,36.75,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_1ychC3,SecondHalf,59,,95.35,32.17,0.04,0.19,Goal,True,FromCorner,Header,True,True,Pau Cubarsí,31.25,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_2sMW24,SecondHalf,61,,101.68,33.54,0.91,1,Goal,True,RegularPlay,LeftFoot,True,True,Thomas Lemar,32.25,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_3lCFBg,SecondHalf,65,,77.98,40.05,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Fermín López,33.39,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_1809rj,SecondHalf,68,,97.67,37.51,0.23,0.7,AttemptSaved,False,RegularPlay,Header,True,True,Joel Roca,36.44,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_4bre1l,SecondHalf,70,,84.96,28.12,0.05,0.07,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Viktor Tsigankov,34.38,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_1Nr9jY,SecondHalf,72,,95.93,42.18,0.13,0.18,AttemptSaved,False,RegularPlay,RightFoot,True,True,Iván Martin,32.7,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_3rmKMf,SecondHalf,75,,99.21,21.83,0.09,0.12,AttemptSaved,False,RegularPlay,RightFoot,True,True,Joel Roca,34.31,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_0xCpB2,SecondHalf,77,,98.44,46.59,0.08,0.13,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Roony Bardghji,35.83,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_2ULz1K,SecondHalf,82,,78.21,37.74,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Roony Bardghji,35.14,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_1O1Hlu,SecondHalf,82,,94.87,16.15,0.02,0,Miss,False,RegularPlay,LeftFoot,True,False,Lamine Yamal,41.06,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_3vuYpN,SecondHalf,84,,95.06,17.41,0.01,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Hugo Rincón,34.15,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_4DCvNP,SecondHalf,86,,88.6,33.39,0.09,0.55,Goal,True,RegularPlay,RightFoot,True,True,Fran Beltrán,36.97,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_0za9ui,SecondHalf,90,1,95.64,17.13,0.01,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Lamine Yamal,34.15,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_0ybYH2,SecondHalf,90,1,101.02,36.44,0.24,0,Miss,False,FromCorner,RightFoot,True,False,Ronald Araujo,39.63,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_0g0enj,SecondHalf,90,6,87.43,47.22,0.04,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Fermín López,34.46,False
+m_03DOad,2026-02-16,Barcelona,home,for,t_1pKstK,s_3aTmBc,SecondHalf,90,7,91,37.66,0.2,0,Miss,False,FastBreak,RightFoot,True,False,Joel Roca,28.71,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_1W2wRN,SecondHalf,90,8,100.64,26.4,0.04,0,Miss,False,FromCorner,Header,True,False,Robert Lewandowski,54.36,False
+m_03DOad,2026-02-16,Barcelona,home,against,t_32jSEF,s_1hQ8v2,SecondHalf,90,9,92.8,24.35,0.06,0,Miss,False,ThrowInSetPiece,LeftFoot,True,False,Roony Bardghji,39.04,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_0gFybp,FirstHalf,5,,102.06,33.39,0.9,0.93,Goal,True,RegularPlay,RightFoot,True,True,Lucas Boyé,34.08,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_0Oabpf,FirstHalf,7,,89.6,30.22,0.17,0,Miss,False,RegularPlay,RightFoot,True,False,Toni Martínez,28.37,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_3dig3f,FirstHalf,8,,96.32,16.5,0.02,0,Miss,False,FastBreak,RightFoot,True,False,Ángel Pérez,65.9,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,for,t_1pKstK,s_4LColG,FirstHalf,14,,80.68,28.62,0.1,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Viktor Tsigankov,35.22,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_3il09u,FirstHalf,26,,97.38,33.16,0.17,0,Miss,False,RegularPlay,RightFoot,True,False,Toni Martínez,10.82,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,for,t_1pKstK,s_2IMLUd,FirstHalf,30,,75.73,38.28,0.02,0,AttemptSaved,False,SetPiece,LeftFoot,False,False,Thomas Lemar,30.72,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,for,t_1pKstK,s_1j6Lp3,FirstHalf,31,,101.59,26.94,0.06,0,Miss,False,FromCorner,Header,True,False,Axel Witsel,42.29,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,for,t_1pKstK,s_3sqN6G,FirstHalf,31,,104.15,36.67,0.92,0.99,Goal,True,FromCorner,RightFoot,True,True,Vladyslav Vanat,37.2,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,for,t_1pKstK,s_0wwrQt,FirstHalf,34,,83.05,24.56,0.07,0.23,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Iván Martin,31.94,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_4Jpipf,FirstHalf,45,2,83.27,27.19,0.03,0.1,AttemptSaved,False,SetPiece,RightFoot,False,True,Antonio Blanco,32.7,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_2zTf8m,FirstHalf,45,3,93.3,19.09,0.03,0.07,AttemptSaved,False,RegularPlay,RightFoot,True,True,Nahuel Tenaglia,35.53,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_1uCBfn,SecondHalf,49,,85.92,42.47,0.03,0,Miss,False,FromCorner,LeftFoot,False,False,Youssef Enríquez,41.43,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_17zfM8,SecondHalf,50,,84.74,24.7,0.04,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Pablo Ibáñez,34.76,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_1k4gbL,SecondHalf,54,,85.28,32.55,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Pablo Ibáñez,33.62,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_3gpD1p,SecondHalf,57,,89.7,33.7,0.1,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Carles Aleñá,35.75,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_1sx0Ql,SecondHalf,57,,93.6,30.8,0.02,0.01,AttemptSaved,False,FromCorner,Header,True,True,Nahuel Tenaglia,34,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_4WLA1a,SecondHalf,58,,90.5,39.55,0.08,0,Miss,False,RegularPlay,LeftFoot,True,False,Carles Aleñá,43.72,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_0d0BJU,SecondHalf,64,,96.22,30.49,0.04,0,Miss,False,FromCorner,Header,True,False,Pablo Ibáñez,30.72,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,for,t_1pKstK,s_0KgIG4,SecondHalf,69,,89.1,35.75,0.11,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Azzedine Ounahi,31.18,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,for,t_1pKstK,s_2bFTrg,SecondHalf,69,,82.37,20.71,0.02,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Axel Witsel,32.86,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,for,t_1pKstK,s_2WXsdb,SecondHalf,73,,97.47,39.55,0.77,0.97,Goal,True,RegularPlay,LeftFoot,True,True,Viktor Tsigankov,36.67,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_24Q0ji,SecondHalf,77,,88.5,24.14,0.07,0,Miss,False,RegularPlay,RightFoot,False,False,Lucas Boyé,45.96,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_2tXguy,SecondHalf,79,,92.3,30.29,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Lucas Boyé,34.84,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,for,t_1pKstK,s_2BlQhE,SecondHalf,79,,92.3,47.22,0.06,0.51,AttemptSaved,False,FastBreak,RightFoot,True,True,Azzedine Ounahi,31.03,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,for,t_1pKstK,s_4EbN3q,SecondHalf,80,,100.26,37.05,0.17,0,AttemptSaved,False,FromCorner,Header,True,False,Vitor Reis,33.24,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_1OdYIj,SecondHalf,89,,95.54,33.16,0.05,0.34,Goal,True,RegularPlay,Header,True,True,Lucas Boyé,36.29,False
+m_2FusYi,2026-02-23,Deportivo Alavés,away,against,t_1cpTpB,s_43pCA3,SecondHalf,90,8,95.25,31.71,0.06,0,Miss,False,RegularPlay,Header,True,False,Toni Martínez,50.45,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_3Dn3PI,FirstHalf,24,,83.27,49.89,0.02,0.06,AttemptSaved,False,RegularPlay,Header,False,True,Viktor Tsigankov,34.61,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_1Z2Nug,FirstHalf,29,,95.06,32.7,0.05,0,Miss,False,ThrowInSetPiece,Header,True,False,Vladyslav Vanat,24.28,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,against,t_4aQcO7,s_2UODIa,FirstHalf,31,,96.22,34.38,0.11,0.14,AttemptSaved,False,FromCorner,RightFoot,True,True,Ferrán Jutglà,34.84,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,against,t_4aQcO7,s_3hwt7b,FirstHalf,31,,103.1,39.8,0.14,0.21,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Ferrán Jutglà,35.68,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_1O42qU,FirstHalf,35,,101.02,42.18,0.05,0,Miss,False,FromCorner,Header,True,False,Axel Witsel,24.49,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_12Ls8D,FirstHalf,35,,101.02,34.69,0.26,0.48,Goal,True,FromCorner,LeftFoot,True,True,Vladyslav Vanat,33.08,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,against,t_4aQcO7,s_1riePe,FirstHalf,39,,101.78,43.79,0.06,0.14,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Sergio Carreira,35.98,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,against,t_4aQcO7,s_2E4IC9,FirstHalf,45,0,90.2,28.96,0.1,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Fer López,34.08,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_4N7Pqw,SecondHalf,52,,88.6,49.89,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Arnau Martínez,33.24,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,against,t_4aQcO7,s_0TNs8K,SecondHalf,58,,97.67,20.92,0.12,0.32,Goal,True,RegularPlay,RightFoot,True,True,Ferrán Jutglà,32.4,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_0N040v,SecondHalf,59,,92.8,38.28,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Vladyslav Vanat,34.76,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_2PLOoY,SecondHalf,59,,95.74,23.16,0.04,0.21,AttemptSaved,False,RegularPlay,RightFoot,True,True,Hugo Rincón,35.83,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_3bODC6,SecondHalf,61,,77.42,46.94,0.02,0.01,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Daley Blind,34,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,against,t_4aQcO7,s_3AcA6I,SecondHalf,63,,75.16,27.95,0.03,0.15,AttemptSaved,False,FreeKick,RightFoot,False,True,Óscar Mingueza,31.41,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,against,t_1pKstK,s_4WNy17,SecondHalf,70,,99.78,31.560000000000002,0,,OwnGoal,True,RegularPlay,LeftFoot,True,True,Vitor Reis,31.56,True
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_2YayxL,SecondHalf,76,,91.8,41.06,0.17,0,Miss,False,FastBreak,RightFoot,True,False,Azzedine Ounahi,28.37,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_2WjHS6,SecondHalf,79,,95.54,46.73,0.05,0.33,AttemptSaved,False,RegularPlay,RightFoot,True,True,Azzedine Ounahi,31.94,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_3mDljb,SecondHalf,80,,86.25,38.28,0.04,0.03,AttemptSaved,False,FromCorner,RightFoot,False,True,Claudio Echeverri,34.46,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_2RXNyQ,SecondHalf,80,,89.9,25.82,0.08,0.04,AttemptSaved,False,RegularPlay,RightFoot,True,True,Azzedine Ounahi,33.77,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_2umY17,SecondHalf,90,1,86.03,45.96,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,33.47,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_3CAeKU,SecondHalf,90,1,99.88,32.7,0.42,0,Miss,False,RegularPlay,RightFoot,True,False,Viktor Tsigankov,10.89,False
+m_3qEJsM,2026-03-01,Celta Vigo,home,for,t_1pKstK,s_0WX5na,SecondHalf,90,2,99.88,46.03,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Vitor Reis,42.29,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_0Y56mQ,FirstHalf,3,,84.17,24.42,0.05,0.02,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Viktor Tsigankov,34.92,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_0mCpIF,FirstHalf,5,,95.64,28.71,0.05,0.02,AttemptSaved,False,FromCorner,Header,True,True,Axel Witsel,33.77,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_1tFp0G,FirstHalf,8,,83.5,20.85,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Kareem Tunde,27.11,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_4dSLOb,FirstHalf,14,,91.4,26.69,0.03,0,Miss,False,RegularPlay,Header,True,False,Iván Romero,25.71,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_3CEVJF,FirstHalf,18,,97.86,50.03,0.05,0.16,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Paco Cortés,36.14,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_0xJ6ug,FirstHalf,24,,78.77,35.37,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Fran Beltrán,33.31,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_1a4Gkl,FirstHalf,29,,91.3,44.56,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Claudio Echeverri,34.23,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_3Tkan2,FirstHalf,29,,84.62,29.21,0.06,0,Miss,False,RegularPlay,RightFoot,False,False,Fran Beltrán,48.2,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_1Df7mn,FirstHalf,31,,95.54,42.52,0.1,0,Miss,False,RegularPlay,LeftFoot,True,False,Matías Moreno,25.01,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_3og11T,FirstHalf,32,,91.9,40.72,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Oriol Rey,33.92,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_0VieKh,FirstHalf,36,,93,37.95,0.04,0,Miss,False,RegularPlay,Header,True,False,Viktor Tsigankov,24.49,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_2jMLzI,FirstHalf,37,,92.9,17.34,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Víctor García,33.39,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_3rtNHA,FirstHalf,41,,95.74,42.81,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Iván Romero,34,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_0SrSfo,FirstHalf,43,,79.56,23.58,0.03,0.01,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Jon Olasagasti,33.54,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_18J17D,FirstHalf,44,,76.18,36.59,0.02,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Adrián De La Fuente,32.93,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_2CYP4X,FirstHalf,45,0,86.67,36.29,0.01,0,Miss,False,FromCorner,Header,False,False,Víctor García,26,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_4HtIBp,SecondHalf,49,,92.1,49.33,0.03,0.06,AttemptSaved,False,RegularPlay,RightFoot,True,True,Paco Cortés,32.78,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_3nBYjV,SecondHalf,50,,100.07,30.22,0.25,0.64,Goal,True,RegularPlay,Header,True,True,Carlos Espí,30.95,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_1Lx0YG,SecondHalf,58,,97.47,33.62,0.14,0,Miss,False,RegularPlay,LeftFoot,True,False,Viktor Tsigankov,33.7,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_41hSR1,SecondHalf,62,,102.63,26.69,0.19,0.29,AttemptSaved,False,RegularPlay,Header,True,True,Alejandro Francés,31.71,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_17zRzN,SecondHalf,68,,75.84,32.7,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Kervin Arriaga,33.31,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_33cYyV,SecondHalf,71,,83.61,39.55,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Joel Roca,34.84,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_32ol8f,SecondHalf,71,,97.09,40.89,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Joel Roca,34.08,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_2v2zwW,SecondHalf,75,,81.13,31.33,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,33.24,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_2EqKfo,SecondHalf,75,,91.6,24.7,0.15,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Alejandro Francés,34,False
+m_1hvEoS,2026-03-07,Levante,away,against,t_0NnBSa,s_1G17cm,SecondHalf,80,,93.9,42.7,0.03,0,Miss,False,RegularPlay,Header,True,False,Alan Matturro,23.23,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_3tWCSe,SecondHalf,84,,96.12,30.57,0.09,0,Miss,False,RegularPlay,Header,True,False,Abel Ruiz,53.53,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_3FAQAS,SecondHalf,84,,97.76,40.55,0.1,0.11,AttemptSaved,False,RegularPlay,RightFoot,True,True,Joel Roca,34.08,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_1Gpz29,SecondHalf,86,,93.9,47.29,0.05,0,Miss,False,RegularPlay,LeftFoot,True,False,Daley Blind,11.35,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_0qTXbP,SecondHalf,87,,81.47,24.07,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Viktor Tsigankov,34.69,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_2WrKDd,SecondHalf,88,,94.19,39.21,0.02,0,Miss,False,RegularPlay,Header,True,False,Vitor Reis,40.72,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_4SXciu,SecondHalf,90,0,91,34.08,0.05,0,Miss,False,SetPiece,RightFoot,True,False,Azzedine Ounahi,42.76,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_0ibRLC,SecondHalf,90,0,101.11,37.66,0.48,0,Post,False,SetPiece,LeftFoot,True,False,Axel Witsel,35.07,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_3Z7RzF,SecondHalf,90,0,84.85,26.17,0.03,0,Miss,False,SetPiece,LeftFoot,False,False,Alejandro Francés,44.7,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_0MvBs4,SecondHalf,90,4,86.89,36.29,0.04,0.26,Goal,True,RegularPlay,RightFoot,False,True,Joel Roca,36.36,False
+m_1hvEoS,2026-03-07,Levante,away,for,t_1pKstK,s_35mh9T,SecondHalf,90,8,96.99,36.97,0.15,0,Miss,False,RegularPlay,Header,True,False,Vitor Reis,34.84,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_2I6rEo,FirstHalf,4,,98.05,18.88,0.05,0.19,Goal,True,RegularPlay,RightFoot,True,True,Hugo Rincón,37.2,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_2Og2Xh,FirstHalf,12,,83.39,42.87,0.05,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Joel Roca,33.92,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_1IfZSI,FirstHalf,14,,95.93,43.72,0.11,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Iñaki Williams,35.68,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_0uSTCk,FirstHalf,19,,77.42,48.98,0.01,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Alex Berenguer,34.15,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_2pACVd,FirstHalf,20,,91,20.57,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Andoni Gorosabel,27.53,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_29Q3b8,FirstHalf,21,,92.3,39.71,0.12,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Joel Roca,33.85,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_2yQGVy,FirstHalf,29,,92.3,50.59,0.02,0,Miss,False,SetPiece,LeftFoot,True,False,Yuri Berchiche,5.31,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_4OMCKw,FirstHalf,33,,100.64,28.96,0.12,0,Miss,False,RegularPlay,Header,True,False,Iñaki Williams,27.28,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_1kIJyy,FirstHalf,40,,96.89,45.12,0.08,0.54,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vladyslav Vanat,37.51,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_3rg2Kb,SecondHalf,48,,97.18,30.8,0.08,0,AttemptSaved,False,FromCorner,Header,True,True,Aymeric Laporte,36.67,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_3ntTru,SecondHalf,48,,99.78,37.51,0.35,0.28,AttemptSaved,False,FromCorner,RightFoot,True,True,Gorka Guruzeta,33.7,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_1gb9R7,SecondHalf,48,,100.73,22.74,0.02,0,Miss,False,FromCorner,RightFoot,True,False,Iñaki Williams,28.12,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_0ZGaor,SecondHalf,52,,82.82,47.29,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Joel Roca,33.47,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_12CUyp,SecondHalf,57,,78.88,38.79,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,28.79,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_1TXLaX,SecondHalf,60,,85.28,30.95,0.06,0.11,AttemptSaved,False,RegularPlay,RightFoot,False,True,Azzedine Ounahi,35.75,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_1nuki5,SecondHalf,60,,89.9,47.43,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Oihan Sancet,31.94,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_05bM75,SecondHalf,63,,101.3,35.98,0.65,0.79,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Aymeric Laporte,35.75,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_43gU7c,SecondHalf,63,,83.95,30.32,0.07,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Mikel Jauregizar,34,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_0HUKnl,SecondHalf,67,,96.99,37.43,0.05,0.1,AttemptSaved,False,FromCorner,Header,True,True,Aymeric Laporte,34.92,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_1VJNjR,SecondHalf,68,,92.3,36.75,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Alex Berenguer,33.31,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_4NNPyX,SecondHalf,68,,95.74,35.6,0.06,0.27,AttemptSaved,False,RegularPlay,Header,True,True,Gorka Guruzeta,32.32,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_31i4M9,SecondHalf,69,,95.54,37.73,0.03,0,Miss,False,FromCorner,Header,True,False,Aymeric Laporte,42.29,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_3ENRyS,SecondHalf,69,,83.61,42.7,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Oihan Sancet,26.69,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_0szXmZ,SecondHalf,72,,77.87,22.39,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Iñigo Ruiz de Galarreta,32.7,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_1Bpkhx,SecondHalf,75,,87.96,47.57,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Joel Roca,22.81,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_1XmccS,SecondHalf,77,,96.7,25.42,0.23,0,AttemptSaved,False,FastBreak,LeftFoot,True,True,Claudio Echeverri,32.47,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_06Ie7r,SecondHalf,77,,95.35,22.88,0.09,0,Miss,False,FastBreak,RightFoot,True,False,Claudio Echeverri,65.05,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_2KMgq6,SecondHalf,77,,95.64,37.67,0.32,0.97,Goal,True,FastBreak,RightFoot,True,True,Azzedine Ounahi,36.29,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_0G63lC,SecondHalf,81,,94.96,36.75,0.04,0,Miss,False,FromCorner,Header,True,False,Gorka Guruzeta,8.46,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_1mk5JF,SecondHalf,83,,96.03,31.41,0.05,0,AttemptSaved,False,FromCorner,Header,True,False,Arnau Martínez,34,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_1x4SM2,SecondHalf,85,,94.77,37.2,0.03,0.05,AttemptSaved,False,FromCorner,Header,True,True,Gorka Guruzeta,34.84,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_3cGqJZ,SecondHalf,87,,96.32,30.49,0.26,0,Miss,False,RegularPlay,RightFoot,True,False,Viktor Tsigankov,33.39,False
+m_3GBGPs,2026-03-14,Athletic Club,home,against,t_3kZPrE,s_4HD8RD,SecondHalf,90,0,79.89,37.78,0.03,0.07,AttemptSaved,False,RegularPlay,RightFoot,False,True,Urko Izeta,36.44,False
+m_3GBGPs,2026-03-14,Athletic Club,home,for,t_1pKstK,s_0Aq6b4,SecondHalf,90,2,99.59,28.62,0.39,0.84,Goal,True,RegularPlay,RightFoot,True,True,Claudio Echeverri,36.14,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_1NDPd2,FirstHalf,12,,93.6,45.26,0.05,0.18,AttemptSaved,False,RegularPlay,RightFoot,True,True,Víctor Muñoz,32.09,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_0y5U0y,FirstHalf,18,,92.9,39.71,0.23,0.77,AttemptSaved,False,RegularPlay,RightFoot,True,True,Víctor Muñoz,31.03,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_2MzQ3Y,FirstHalf,19,,96.89,32.47,0.08,0.18,AttemptSaved,False,FromCorner,RightFoot,True,True,Ante Budimir,34.23,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_2zsbG7,FirstHalf,25,,86.57,35.98,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Aimar Oroz,34.23,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_2evnEE,FirstHalf,27,,94.87,30.57,0.04,0,Miss,False,RegularPlay,Header,True,False,Flavien Boyomo,42.7,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_4UJDrb,FirstHalf,28,,74.83,33.47,0.02,0.01,AttemptSaved,False,FromCorner,RightFoot,False,True,Valentin Rosier,33.47,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_1M1bbG,FirstHalf,34,,96.51,31.25,0.06,0.21,AttemptSaved,False,FromCorner,Header,True,True,Flavien Boyomo,32.32,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_2N4ptO,FirstHalf,35,,93.6,24.49,0.1,0,Miss,False,FastBreak,LeftFoot,True,False,Víctor Muñoz,38.79,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_3igbdD,FirstHalf,36,,84.96,43.58,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Víctor Muñoz,33.16,False
+m_3Nv3AK,2026-03-21,Osasuna,away,for,t_1pKstK,s_3PMDvZ,SecondHalf,49,,94.19,48.27,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Joel Roca,23.79,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_21WIwN,SecondHalf,56,,94.77,37.36,0.07,0,Miss,False,RegularPlay,LeftFoot,True,False,Ante Budimir,40.22,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_2G9WPQ,SecondHalf,71,,96.03,44.14,0.1,0.58,AttemptSaved,False,RegularPlay,RightFoot,True,True,Víctor Muñoz,36.97,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_0WrD52,SecondHalf,72,,98.63,20.57,0.05,0.15,AttemptSaved,False,FastBreak,RightFoot,True,True,Víctor Muñoz,34.46,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_3DMtF9,SecondHalf,76,,72.24,47.71,0.01,0.46,AttemptSaved,False,RegularPlay,RightFoot,False,True,Iker Muñoz,30.8,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_2HB3vk,SecondHalf,77,,94.96,32.25,0.04,0,AttemptSaved,False,RegularPlay,Header,True,False,Ante Budimir,32.7,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_18oBOt,SecondHalf,77,,95.93,38.12,0.15,0,Miss,False,RegularPlay,RightFoot,True,False,Víctor Muñoz,39.21,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_3Scusi,SecondHalf,80,,98.54,37.05,0.13,0.75,Goal,True,RegularPlay,Header,True,True,Ante Budimir,31.56,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_2uSXGp,SecondHalf,87,,90.5,24.7,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Valentin Rosier,44.21,False
+m_3Nv3AK,2026-03-21,Osasuna,away,for,t_1pKstK,s_0vs51w,SecondHalf,87,,81.13,28.96,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,34.15,False
+m_3Nv3AK,2026-03-21,Osasuna,away,for,t_1pKstK,s_27edyL,SecondHalf,87,,95.06,28.12,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Abel Ruiz,32.78,False
+m_3Nv3AK,2026-03-21,Osasuna,away,for,t_1pKstK,s_2QMHAj,SecondHalf,87,,97.67,22.25,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Abel Ruiz,32.32,False
+m_3Nv3AK,2026-03-21,Osasuna,away,for,t_1pKstK,s_0lOdYL,SecondHalf,89,,91.2,47.64,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Azzedine Ounahi,28.79,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_3v78yh,SecondHalf,90,4,94.96,39.04,0.39,0.31,AttemptSaved,False,FastBreak,LeftFoot,True,True,Raúl García,32.32,False
+m_3Nv3AK,2026-03-21,Osasuna,away,against,t_0HBI4G,s_2f1xtR,SecondHalf,90,4,90.7,36.75,0.15,0.1,AttemptSaved,False,FastBreak,RightFoot,True,True,Enrique Barja,34.23,False
+m_3eqZbM,2026-04-06,Villarreal,home,against,t_4SV4jg,s_2fvCNr,FirstHalf,3,,83.84,47.57,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Georges Mikautadze,32.7,False
+m_3eqZbM,2026-04-06,Villarreal,home,for,t_1pKstK,s_1JD6Tc,FirstHalf,14,,94.19,17.83,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Iván Martin,34.69,False
+m_3eqZbM,2026-04-06,Villarreal,home,against,t_4SV4jg,s_14AEEl,FirstHalf,20,,90.7,34.38,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Gerard Moreno,35.83,False
+m_3eqZbM,2026-04-06,Villarreal,home,for,t_1pKstK,s_0WZY0B,FirstHalf,29,,96.61,37.66,0.04,0,Miss,False,FromCorner,Header,True,False,Vitor Reis,32.55,False
+m_3eqZbM,2026-04-06,Villarreal,home,for,t_1pKstK,s_0EXVqx,FirstHalf,44,,86.67,47.15,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,35.53,False
+m_3eqZbM,2026-04-06,Villarreal,home,for,t_4SV4jg,s_21ruxZ,FirstHalf,45,1,101.3,25.299999999999997,0,,OwnGoal,True,RegularPlay,RightFoot,True,True,Pau Navarro,31.64,True
+m_3eqZbM,2026-04-06,Villarreal,home,against,t_4SV4jg,s_4K5cv5,SecondHalf,49,,95.64,29.55,0.14,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Gerard Moreno,34.08,False
+m_3eqZbM,2026-04-06,Villarreal,home,for,t_1pKstK,s_0PsLsB,SecondHalf,55,,82.48,50.52,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Abel Ruiz,34.53,False
+m_3eqZbM,2026-04-06,Villarreal,home,for,t_1pKstK,s_1mTemk,SecondHalf,55,,86.14,49.75,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,27.53,False
+m_3eqZbM,2026-04-06,Villarreal,home,for,t_1pKstK,s_1CZyir,SecondHalf,59,,96.89,23.44,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Viktor Tsigankov,32.47,False
+m_3eqZbM,2026-04-06,Villarreal,home,for,t_1pKstK,s_3xtFF6,SecondHalf,59,,91.7,46.73,0.05,0.22,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Abel Ruiz,36.14,False
+m_3eqZbM,2026-04-06,Villarreal,home,for,t_1pKstK,s_2Ym3b1,SecondHalf,60,,92.7,37.68,0.13,0.21,AttemptSaved,False,FromCorner,RightFoot,True,True,Axel Witsel,32.47,False
+m_3eqZbM,2026-04-06,Villarreal,home,for,t_1pKstK,s_3EDQys,SecondHalf,61,,97.67,39.04,0.04,0,AttemptSaved,False,FromCorner,Header,True,False,Arnau Martínez,34.84,False
+m_3eqZbM,2026-04-06,Villarreal,home,against,t_4SV4jg,s_21JbzJ,SecondHalf,66,,90.5,34.84,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Georges Mikautadze,35.14,False
+m_3eqZbM,2026-04-06,Villarreal,home,for,t_1pKstK,s_2hzoRH,SecondHalf,72,,91.4,50.17,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Álex Moreno,33.7,False
+m_3eqZbM,2026-04-06,Villarreal,home,against,t_4SV4jg,s_3ZZQI5,SecondHalf,73,,91.3,37.05,0.11,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Gerard Moreno,34.53,False
+m_3eqZbM,2026-04-06,Villarreal,home,against,t_4SV4jg,s_3vHBdX,SecondHalf,73,,82.82,45.89,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Pape Gueye,31.25,False
+m_3eqZbM,2026-04-06,Villarreal,home,against,t_4SV4jg,s_27zFxl,SecondHalf,75,,91.7,28.79,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Alfon González,32.63,False
+m_3eqZbM,2026-04-06,Villarreal,home,against,t_4SV4jg,s_4Vlrfw,SecondHalf,76,,79.67,17.41,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Tajon Buchanan,27.95,False
+m_3eqZbM,2026-04-06,Villarreal,home,against,t_4SV4jg,s_0V0gqZ,SecondHalf,90,0,81.13,24,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Alex Freeman,28.71,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_4FlkRc,FirstHalf,9,,85.92,43.86,0.01,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Vinícius Júnior,33.54,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_3HYes4,FirstHalf,9,,92.9,39.21,0.09,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Jude Bellingham,34.31,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_1XvVFz,FirstHalf,11,,102.16,23.86,0.14,0,AttemptSaved,False,FastBreak,RightFoot,True,True,Kylian Mbappé,34.84,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,for,t_1pKstK,s_09MBPj,FirstHalf,14,,95.25,46.17,0.06,0.47,AttemptSaved,False,RegularPlay,RightFoot,True,True,Azzedine Ounahi,36.82,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,for,t_1pKstK,s_2zrJxg,FirstHalf,17,,85.6,35.07,0.1,0,Miss,False,RegularPlay,RightFoot,False,False,Claudio Echeverri,25.71,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_0Q7fZK,FirstHalf,19,,91.6,38.37,0.07,0.11,AttemptSaved,False,RegularPlay,RightFoot,True,True,Vinícius Júnior,35.83,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_1c1bLf,FirstHalf,22,,95.93,36.9,0.31,0,Miss,False,RegularPlay,RightFoot,True,False,Jude Bellingham,28.71,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,for,t_1pKstK,s_1zjFQZ,FirstHalf,24,,80.12,26,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Arnau Martínez,39.46,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_0WVpdH,FirstHalf,28,,92.2,23.51,0.06,0.2,AttemptSaved,False,RegularPlay,RightFoot,True,True,Federico Valverde,35.75,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_3uhSlf,FirstHalf,28,,94.87,41.77,0.09,0.21,AttemptSaved,False,FromCorner,RightFoot,True,True,Brahim Díaz,35.83,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_3WxRku,FirstHalf,33,,91,48.98,0.03,0.03,AttemptSaved,False,RegularPlay,RightFoot,True,True,Vinícius Júnior,35.14,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_1B7kCb,FirstHalf,37,,93.8,37.2,0.22,0,Miss,False,RegularPlay,RightFoot,True,False,Raúl Asencio,23.3,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,for,t_1pKstK,s_2WdLoR,FirstHalf,45,0,92.9,21.69,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Claudio Echeverri,29.13,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_2omMaw,SecondHalf,47,,91.4,28.96,0.13,0.38,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jude Bellingham,35.53,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,for,t_1pKstK,s_4DdGcB,SecondHalf,47,,84.29,37.51,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Claudio Echeverri,30.8,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_1icHab,SecondHalf,50,,92.3,41.37,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Vinícius Júnior,34.31,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_1M78u7,SecondHalf,51,,78.88,37.67,0.04,0.06,Goal,True,IndividualPlay,RightFoot,False,True,Federico Valverde,35.83,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_3TZYLh,SecondHalf,54,,97.96,32.4,0.55,0,Miss,False,RegularPlay,RightFoot,True,False,Kylian Mbappé,62.49,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_2wUOqd,SecondHalf,54,,81.13,33.7,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Eduardo Camavinga,39.88,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_1ZnqEX,SecondHalf,56,,95.74,24.7,0.16,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Éder Militao,32.93,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_403t6U,SecondHalf,57,,91.3,23.09,0.04,0.19,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vinícius Júnior,31.33,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,for,t_1pKstK,s_2gADNX,SecondHalf,60,,91.4,18.95,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Claudio Echeverri,31.41,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_4U2Pss,SecondHalf,61,,99.02,48.06,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Kylian Mbappé,38.2,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,for,t_1pKstK,s_4XREkY,SecondHalf,62,,86.25,32.02,0.04,0.41,Goal,True,RegularPlay,LeftFoot,False,True,Thomas Lemar,30.72,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_4Z84kB,SecondHalf,68,,82.71,41.48,0.01,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Arda Güler,33.47,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,for,t_1pKstK,s_2ADHj2,SecondHalf,73,,90.7,43.86,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Vitor Reis,34.92,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,for,t_1pKstK,s_44EA5G,SecondHalf,73,,86.89,23.02,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Arnau Martínez,43.04,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,for,t_1pKstK,s_1z0xGW,SecondHalf,75,,86.46,34.53,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Iván Martin,34.92,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_2g68yb,SecondHalf,79,,96.03,31.87,0.06,0,Miss,False,SetPiece,Header,True,False,Dean Huijsen,37.13,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_0isUub,SecondHalf,86,,96.03,20.36,0.09,0.14,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Kylian Mbappé,33.01,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_4OD1Gh,SecondHalf,86,,91.6,20.29,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Daniel Carvajal,43.51,False
+m_4H2Zpf,2026-04-10,Real Madrid,away,against,t_4NZcri,s_4Y9ATn,SecondHalf,90,1,91.1,18.81,0.02,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Kylian Mbappé,33.01,False
+m_1qSAvk,2026-04-21,Real Betis,home,for,t_1pKstK,s_354jtg,FirstHalf,7,,91.3,30.49,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Claudio Echeverri,36.21,False
+m_1qSAvk,2026-04-21,Real Betis,home,for,t_1pKstK,s_0vYYFG,FirstHalf,7,,95.25,35.37,0.28,0.8,Goal,True,RegularPlay,RightFoot,True,True,Viktor Tsigankov,36.97,False
+m_1qSAvk,2026-04-21,Real Betis,home,for,t_1pKstK,s_4chHmK,FirstHalf,11,,101.3,20.36,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Azzedine Ounahi,28.2,False
+m_1qSAvk,2026-04-21,Real Betis,home,for,t_1pKstK,s_4bjtYz,FirstHalf,15,,88.9,24.49,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Claudio Echeverri,32.55,False
+m_1qSAvk,2026-04-21,Real Betis,home,against,t_0HSzvM,s_1wy2v1,FirstHalf,23,,86.46,36.67,0.08,0.22,Goal,True,RegularPlay,RightFoot,False,True,Marc Roca,32.32,False
+m_1qSAvk,2026-04-21,Real Betis,home,against,t_0HSzvM,s_3QzU0C,FirstHalf,30,,86.25,23.58,0.08,0,Miss,False,FreeKick,LeftFoot,False,False,Giovani Lo Celso,31.25,False
+m_1qSAvk,2026-04-21,Real Betis,home,against,t_0HSzvM,s_3mYSP7,FirstHalf,38,,92.9,47.43,0.03,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Abdessamad Ezzalzouli,31.1,False
+m_1qSAvk,2026-04-21,Real Betis,home,for,t_1pKstK,s_1FFfah,FirstHalf,43,,95.35,23.44,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Daley Blind,33.08,False
+m_1qSAvk,2026-04-21,Real Betis,home,for,t_1pKstK,s_1TyuMK,FirstHalf,45,1,101.59,23.3,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Daley Blind,33.54,False
+m_1qSAvk,2026-04-21,Real Betis,home,against,t_0HSzvM,s_1NZLXF,SecondHalf,61,,100.73,34.69,0.21,0,AttemptSaved,False,FromCorner,Header,True,False,Marc Bartra,34.69,False
+m_1qSAvk,2026-04-21,Real Betis,home,against,t_0HSzvM,s_3wv5iJ,SecondHalf,61,,73.59,43.51,0.01,0,Miss,False,FromCorner,RightFoot,False,False,Rodrigo Riquelme,32.02,False
+m_1qSAvk,2026-04-21,Real Betis,home,against,t_0HSzvM,s_49bHiw,SecondHalf,63,,95.54,37.71,0.48,0.68,Goal,True,FastBreak,RightFoot,True,True,Abdessamad Ezzalzouli,35.75,False
+m_1qSAvk,2026-04-21,Real Betis,home,for,t_1pKstK,s_1TYNsj,SecondHalf,68,,94,34,0.79,0.99,Goal,True,Penalty,RightFoot,True,True,Azzedine Ounahi,36.97,False
+m_1qSAvk,2026-04-21,Real Betis,home,for,t_1pKstK,s_4Zopuu,SecondHalf,74,,80.46,45.96,0.05,0,Miss,False,FreeKick,RightFoot,False,False,Azzedine Ounahi,29.55,False
+m_1qSAvk,2026-04-21,Real Betis,home,against,t_0HSzvM,s_4OiZes,SecondHalf,80,,91.8,34,0.15,0.71,Goal,True,RegularPlay,RightFoot,True,True,Rodrigo Riquelme,31.71,False
+m_1qSAvk,2026-04-21,Real Betis,home,for,t_1pKstK,s_0Kmktx,SecondHalf,84,,78.99,26.34,0.05,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Viktor Tsigankov,35.45,False
+m_1Sc7Sj,2026-04-25,Valencia,away,against,t_3TftmE,s_1BXvi8,FirstHalf,18,,98.25,26.05,0.02,0,AttemptSaved,False,FromCorner,Header,True,False,Pepelu,36.67,False
+m_1Sc7Sj,2026-04-25,Valencia,away,against,t_3TftmE,s_2nn344,FirstHalf,18,,101.59,27.28,0.12,0,Post,False,FromCorner,LeftFoot,True,False,Lucas Beltrán,30.29,False
+m_1Sc7Sj,2026-04-25,Valencia,away,against,t_3TftmE,s_2F8OxG,FirstHalf,19,,96.7,35.6,0.13,0,Miss,False,RegularPlay,RightFoot,True,False,Umar Sadiq,48.13,False
+m_1Sc7Sj,2026-04-25,Valencia,away,against,t_3TftmE,s_4enXfr,FirstHalf,30,,100.83,19.87,0.03,0,Miss,False,FastBreak,RightFoot,True,False,Umar Sadiq,40.89,False
+m_1Sc7Sj,2026-04-25,Valencia,away,against,t_3TftmE,s_4K1CqM,FirstHalf,45,0,87.1,35.3,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Largie Ramazani,33.47,False
+m_1Sc7Sj,2026-04-25,Valencia,away,against,t_3TftmE,s_2osAmz,FirstHalf,45,2,86.89,31.71,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Luis Rioja,31.41,False
+m_1Sc7Sj,2026-04-25,Valencia,away,for,t_1pKstK,s_1Iki4G,FirstHalf,45,4,78.32,35.3,0.07,0,Miss,False,FreeKick,RightFoot,False,False,Claudio Echeverri,29.38,False
+m_1Sc7Sj,2026-04-25,Valencia,away,against,t_3TftmE,s_1hNlFu,SecondHalf,50,,92.8,41.95,0.06,0.53,Goal,True,RegularPlay,RightFoot,True,True,Largie Ramazani,31.56,False
+m_1Sc7Sj,2026-04-25,Valencia,away,for,t_1pKstK,s_06uciM,SecondHalf,56,,82.48,24,0.02,0.03,AttemptSaved,False,RegularPlay,RightFoot,False,True,Arnau Martínez,32.47,False
+m_1Sc7Sj,2026-04-25,Valencia,away,against,t_3TftmE,s_0vy2Zx,SecondHalf,59,,97.28,32.02,0.28,0.71,Goal,True,RegularPlay,Header,True,True,Umar Sadiq,31.41,False
+m_1Sc7Sj,2026-04-25,Valencia,away,against,t_3TftmE,s_1sEkE5,SecondHalf,62,,95.54,32.55,0.24,0.41,AttemptSaved,False,RegularPlay,RightFoot,True,True,Guido Rodríguez,32.32,False
+m_1Sc7Sj,2026-04-25,Valencia,away,for,t_1pKstK,s_4NZGA4,SecondHalf,63,,102.16,36.14,0.54,0.91,Goal,True,RegularPlay,RightFoot,True,True,Joel Roca,34.99,False
+m_1Sc7Sj,2026-04-25,Valencia,away,against,t_3TftmE,s_1NKcxV,SecondHalf,71,,80.46,32.55,0.05,0,Miss,False,FastBreak,RightFoot,False,False,Guido Rodríguez,34.84,False
+m_1Sc7Sj,2026-04-25,Valencia,away,against,t_3TftmE,s_0LUmId,SecondHalf,90,0,94.77,37.73,0.09,0,AttemptSaved,False,FastBreak,Header,True,False,Hugo Duro,34.69,False
+m_1Sc7Sj,2026-04-25,Valencia,away,for,t_1pKstK,s_1w4wds,SecondHalf,90,0,97.67,34.08,0.55,0.78,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Cristhian Stuani,35.3,False
+m_1Sc7Sj,2026-04-25,Valencia,away,for,t_1pKstK,s_4Oc0va,SecondHalf,90,4,98.05,36.97,0.14,0,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vitor Reis,35.22,False
+m_1Sc7Sj,2026-04-25,Valencia,away,for,t_1pKstK,s_14c7O2,SecondHalf,90,4,95.93,38.12,0.19,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Viktor Tsigankov,32.25,False
+m_1Sc7Sj,2026-04-25,Valencia,away,for,t_1pKstK,s_0cPuj4,SecondHalf,90,5,96.32,29.38,0.03,0,Miss,False,FromCorner,Header,True,False,Cristhian Stuani,43.37,False
+m_1Sc7Sj,2026-04-25,Valencia,away,against,t_3TftmE,s_3L7WHM,SecondHalf,90,7,100.64,33.01,0.3,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Hugo Duro,34,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_3VuKkt,FirstHalf,5,,93.5,27.78,0.19,0,Miss,False,FastBreak,LeftFoot,True,False,Viktor Tsigankov,33.39,False
+m_0NOitZ,2026-05-01,Mallorca,home,against,t_06N2GA,s_42Afvp,FirstHalf,14,,91.3,37.86,0.02,0.04,AttemptSaved,False,RegularPlay,Header,True,True,Vedat Muriqi,32.32,False
+m_0NOitZ,2026-05-01,Mallorca,home,against,t_06N2GA,s_3DXgai,FirstHalf,17,,95.54,20.43,0.05,0,Miss,False,FastBreak,RightFoot,True,False,Vedat Muriqi,43.65,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_4RisaM,FirstHalf,20,,91.7,40.72,0.52,0.42,AttemptSaved,False,RegularPlay,RightFoot,True,True,Claudio Echeverri,32.7,False
+m_0NOitZ,2026-05-01,Mallorca,home,against,t_06N2GA,s_2niMSo,FirstHalf,24,,78.99,33.01,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Sergi Darder,34,False
+m_0NOitZ,2026-05-01,Mallorca,home,against,t_06N2GA,s_2snqR3,FirstHalf,27,,94.77,43.44,0.09,0,Miss,False,RegularPlay,LeftFoot,True,False,Justin Kalumba,35.37,False
+m_0NOitZ,2026-05-01,Mallorca,home,against,t_06N2GA,s_3Dj659,FirstHalf,29,,81.36,53.88,0.03,0,Miss,False,FreeKick,RightFoot,False,False,Pablo Torre,37.43,False
+m_0NOitZ,2026-05-01,Mallorca,home,against,t_06N2GA,s_1SyedJ,FirstHalf,31,,91.6,39.38,0.13,0,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vedat Muriqi,32.25,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_2VPbE2,FirstHalf,36,,101.87,46.59,0.05,0,Miss,False,FastBreak,LeftFoot,True,False,Joel Roca,37.74,False
+m_0NOitZ,2026-05-01,Mallorca,home,against,t_06N2GA,s_2ghAka,FirstHalf,43,,100.45,31.56,0.51,0.92,Goal,True,RegularPlay,Header,True,True,Samú,31.18,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_4MJgwf,FirstHalf,45,2,85.6,21.55,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Arnau Martínez,32.86,False
+m_0NOitZ,2026-05-01,Mallorca,home,against,t_06N2GA,s_3nSkKr,SecondHalf,49,,94.77,46.87,0.03,0.03,AttemptSaved,False,SetPiece,LeftFoot,True,True,Martin Valjent,34.99,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_0DPR1U,SecondHalf,53,,98.25,47.99,0.06,0.2,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Joel Roca,37.05,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_293Kfc,SecondHalf,56,,91.4,21.69,0.07,0,Post,False,RegularPlay,RightFoot,True,False,Azzedine Ounahi,30.26,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_37ZPdR,SecondHalf,59,,98.05,30.29,0.26,0,Miss,False,FromCorner,RightFoot,True,False,Vitor Reis,45.89,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_1eKhRw,SecondHalf,73,,93.9,30.22,0.06,0,Miss,False,RegularPlay,Header,True,False,Axel Witsel,39.88,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_2Z0598,SecondHalf,75,,93.3,23.02,0.04,0,Miss,False,FromCorner,RightFoot,True,False,Alejandro Francés,28.37,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_20VYbn,SecondHalf,83,,92.9,24.28,0.12,0.32,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Cristhian Stuani,36.06,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_1HtOD3,SecondHalf,84,,90.1,51.99,0.04,0.05,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Bryan Gil,34.76,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_2YqNYB,SecondHalf,90,0,93.3,25.94,0.24,0,Miss,False,RegularPlay,RightFoot,True,False,Cristhian Stuani,42.99,False
+m_0NOitZ,2026-05-01,Mallorca,home,against,t_06N2GA,s_3Ds3Oi,SecondHalf,90,0,94.48,26.77,0.21,0.18,AttemptSaved,False,FastBreak,RightFoot,True,True,Zito Luvumbo,34.61,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_3XNuPg,SecondHalf,90,1,85.28,21.83,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Alejandro Francés,33.16,False
+m_0NOitZ,2026-05-01,Mallorca,home,for,t_1pKstK,s_2JV46i,SecondHalf,90,2,87.96,39.88,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Viktor Tsigankov,28.54,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,for,t_1pKstK,s_3DRPLJ,FirstHalf,20,,96.51,38.45,0.18,0,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Joel Roca,33.7,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_2vjJU9,FirstHalf,30,,85.92,20.36,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Fran Pérez,42.58,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_2Phs5r,FirstHalf,35,,94.68,36.75,0.11,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Sergio Camello,33.16,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_09zPUC,FirstHalf,36,,93.9,36.44,0.05,0,Miss,False,RegularPlay,Header,True,False,Sergio Camello,39.63,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,for,t_1pKstK,s_2MmdmJ,FirstHalf,37,,94.77,24,0.1,0.1,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Viktor Tsigankov,32.55,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,for,t_1pKstK,s_11zeu5,FirstHalf,39,,83.61,48.27,0.02,0,Miss,False,SetPiece,RightFoot,False,False,Azzedine Ounahi,32.25,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_3a2HIt,FirstHalf,43,,80.35,32.25,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Pedro Díaz,33.39,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_3EfIiH,FirstHalf,45,0,93.8,44.98,0.1,0.1,AttemptSaved,False,FastBreak,RightFoot,True,True,Sergio Camello,32.55,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,for,t_1pKstK,s_1kcVxr,SecondHalf,50,,98.34,28.71,0.43,0,Miss,False,FastBreak,RightFoot,True,False,Viktor Tsigankov,25.82,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_0cLw8z,SecondHalf,51,,94,21.55,0.05,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Andrei Rațiu,31.48,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,for,t_1pKstK,s_3nDYEt,SecondHalf,54,,90.1,43.44,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Joel Roca,34.46,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,for,t_1pKstK,s_3ERPmn,SecondHalf,55,,78.54,36.75,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Fran Beltrán,33.47,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,for,t_1pKstK,s_2XLYzG,SecondHalf,57,,85.82,32.86,0.1,0.5,AttemptSaved,False,RegularPlay,RightFoot,False,True,Fran Beltrán,37.28,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_10rIZ0,SecondHalf,57,,82.26,17.76,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Pedro Díaz,32.86,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_3msEC5,SecondHalf,67,,77.53,43.23,0.03,0,Miss,False,FastBreak,RightFoot,False,False,Alemão,30.26,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,for,t_1pKstK,s_1Enjlo,SecondHalf,70,,88.8,33.77,0.01,0.06,AttemptSaved,False,FromCorner,Header,True,True,Iván Martin,32.4,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_33OIMW,SecondHalf,71,,94.68,24.28,0.11,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Carlos Martín,32.55,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_3DODBh,SecondHalf,75,,71.9,37.68,0.03,0.11,AttemptSaved,False,FreeKick,RightFoot,False,True,Florian Lejeune,36.67,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_3m6a6w,SecondHalf,83,,77.98,41.83,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Alemão,34.08,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_0ltGEk,SecondHalf,86,,81.13,33.92,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Unai López,34.53,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_3RDZ9l,SecondHalf,86,,94.58,34.92,0.16,0.41,Goal,True,RegularPlay,LeftFoot,True,True,Alemão,34.76,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_3WgN9r,SecondHalf,88,,93,35.98,0.28,0,Miss,False,FastBreak,LeftFoot,True,False,Gerard Gumbau,34.31,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,for,t_1pKstK,s_1M0gn3,SecondHalf,90,0,98.63,36.9,0.1,0.85,Goal,True,FromCorner,Header,True,True,Cristhian Stuani,31.18,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_3Uxlj7,SecondHalf,90,2,95.54,31.64,0.05,0,Miss,False,RegularPlay,Header,True,False,Pathé Ciss,24.49,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_2fVy8P,SecondHalf,90,3,79.33,46.45,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Gerard Gumbau,43.04,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_2snEhe,SecondHalf,90,4,95.93,37.67,0.05,0.11,AttemptSaved,False,FromCorner,Header,True,True,Carlos Martín,33.47,False
+m_3nTlxK,2026-05-11,Rayo Vallecano,away,against,t_17aOG3,s_4Fyixh,SecondHalf,90,7,88.29,60.06,0.04,0.13,AttemptSaved,False,FreeKick,RightFoot,False,True,Florian Lejeune,31.87,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_3DFoR6,FirstHalf,2,,85.17,21.41,0.03,0.05,AttemptSaved,False,RegularPlay,RightFoot,False,True,Joel Roca,34.46,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_4ER2WP,FirstHalf,4,,97.18,37.76,0.11,0.43,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Viktor Tsigankov,36.75,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_4JfeNK,FirstHalf,4,,93.6,41.6,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Joel Roca,39.29,False
+m_446K2c,2026-05-14,Real Sociedad,home,against,t_1hKtUw,s_1WAXsI,FirstHalf,13,,101.21,41.71,0.16,0.21,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ander Barrenetxea,35.75,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_1ARimc,FirstHalf,14,,82.71,14.26,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Alejandro Francés,32.7,False
+m_446K2c,2026-05-14,Real Sociedad,home,against,t_1hKtUw,s_1N3mfR,FirstHalf,19,,79.22,31.87,0.02,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Luka Sučić,32.02,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_089cDZ,FirstHalf,20,,99.02,28.29,0.45,0,Miss,False,RegularPlay,RightFoot,True,False,Arnau Martínez,67.34,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_487h4H,FirstHalf,21,,93.5,25.19,0.14,0,Miss,False,FastBreak,LeftFoot,True,False,Viktor Tsigankov,37.28,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_4QjPxv,FirstHalf,24,,84.85,26.29,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Bryan Gil,33.77,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_0Q55sR,FirstHalf,25,,96.7,34.23,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Joel Roca,30.26,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_0A0RJD,FirstHalf,27,,84.51,46.73,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Joel Roca,34.53,False
+m_446K2c,2026-05-14,Real Sociedad,home,against,t_1hKtUw,s_3x2yxf,FirstHalf,27,,96.51,21.41,0.05,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Takefusa Kubo,31.33,False
+m_446K2c,2026-05-14,Real Sociedad,home,against,t_1hKtUw,s_0zEV7s,FirstHalf,28,,96.8,33.24,0.06,0.44,Goal,True,FromCorner,Header,True,True,Jon Martín,31.56,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_4O2mjY,FirstHalf,31,,86.57,30.29,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Joel Roca,35.3,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_4TwplQ,FirstHalf,35,,95.74,30.24,0.04,0,Miss,False,RegularPlay,Header,True,False,Viktor Tsigankov,29.8,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_2NcAdy,FirstHalf,37,,85.6,36.9,0.06,0.12,AttemptSaved,False,RegularPlay,RightFoot,False,True,Azzedine Ounahi,33.01,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_4DdMM8,FirstHalf,37,,101.02,26.29,0.04,0,AttemptSaved,False,FromCorner,Header,True,False,Alejandro Francés,37.13,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_2HJNNM,FirstHalf,44,,93,26.57,0.12,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Bryan Gil,32.4,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_06GX7a,FirstHalf,44,,80.23,30.72,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Azzedine Ounahi,34.76,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_44g3I9,FirstHalf,45,1,81.7,32.02,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Vitor Reis,37.74,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_2TrThr,FirstHalf,45,4,87.21,25.82,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Alejandro Francés,41.14,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_2HIch0,SecondHalf,47,,97.09,24.7,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Viktor Tsigankov,34.53,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_1SMqH4,SecondHalf,48,,91.9,21.83,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Azzedine Ounahi,26.86,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_16Qsqe,SecondHalf,50,,90.4,48.7,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Joel Roca,28.37,False
+m_446K2c,2026-05-14,Real Sociedad,home,against,t_1hKtUw,s_3NrjIv,SecondHalf,55,,90.2,43.3,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Jon Aramburu,22.81,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_24Icvy,SecondHalf,56,,97.47,40.72,0.04,0,Miss,False,RegularPlay,Header,True,False,Joel Roca,39.21,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_2bpdfk,SecondHalf,60,,89.6,36.14,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Azzedine Ounahi,33.54,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_4GbbQx,SecondHalf,61,,97.28,30.22,0.05,0,Miss,False,FromCorner,Header,True,False,Alejandro Francés,26.11,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_13WFvi,SecondHalf,64,,82.03,23.3,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Viktor Tsigankov,38.45,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_4eRXyx,SecondHalf,64,,92,39.55,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Joel Roca,9.84,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_07oBRx,SecondHalf,66,,97.67,30.32,0.11,0.6,Goal,True,RegularPlay,RightFoot,True,True,Cristhian Stuani,35.75,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_0iMkkJ,SecondHalf,69,,78.21,35.6,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Alejandro Francés,43.16,False
+m_446K2c,2026-05-14,Real Sociedad,home,against,t_1hKtUw,s_3dfVav,SecondHalf,73,,88.9,34.38,0.02,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Duje Ćaleta-Car,34.76,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_0TwtJn,SecondHalf,77,,76.97,37.05,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Fran Beltrán,31.25,False
+m_446K2c,2026-05-14,Real Sociedad,home,for,t_1pKstK,s_4Q2LNx,SecondHalf,81,,89.7,39.21,0.1,0,Miss,False,RegularPlay,RightFoot,True,False,Claudio Echeverri,26.94,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_1amDZh,FirstHalf,4,,82.26,29.21,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Álex Baena,34.38,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_2HGbcu,FirstHalf,5,,82.82,29.97,0.09,0,Miss,False,FastBreak,LeftFoot,False,False,Bryan Gil,39.63,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_2SQ0DD,FirstHalf,8,,95.54,39.04,0.03,0,AttemptSaved,False,SetPiece,Header,True,False,Alejandro Francés,31.79,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_2Mzb7i,FirstHalf,8,,95.25,30.33,0.06,0.08,AttemptSaved,False,SetPiece,RightFoot,True,True,Vitor Reis,32.86,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_0U6gSZ,FirstHalf,11,,101.97,33.7,0.73,0,Miss,False,RegularPlay,Header,True,False,Bryan Gil,28.37,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_2vfnDD,FirstHalf,20,,102.06,44.56,0.04,0.15,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Antoine Griezmann,36.06,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_0AsouI,FirstHalf,20,,101.59,41.6,0.06,0,Post,False,FromCorner,Header,True,False,Dávid Hancko,37.43,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_0ygkQe,FirstHalf,21,,102.06,33.7,0.73,0.99,Goal,True,RegularPlay,RightFoot,True,True,Ademola Lookman,35.6,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_4g1QgG,FirstHalf,24,,73.81,34.84,0.03,0.11,AttemptSaved,False,FreeKick,LeftFoot,False,True,Viktor Tsigankov,36.59,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_1oYWWi,FirstHalf,27,,91.4,30.34,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Ademola Lookman,26.23,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_4HJTGe,FirstHalf,28,,84.62,44.7,0.03,0.18,AttemptSaved,False,IndividualPlay,RightFoot,False,True,Azzedine Ounahi,36.75,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_3URy0A,FirstHalf,30,,94.19,35.3,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Bryan Gil,33.01,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_0PIa3t,FirstHalf,31,,95.35,47.92,0.04,0.18,AttemptSaved,False,FastBreak,LeftFoot,True,True,Antoine Griezmann,36.82,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_4c669Z,FirstHalf,31,,104.53,43.79,0.04,0,Miss,False,FastBreak,LeftFoot,True,False,Antoine Griezmann,0.13,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_1bNxr1,FirstHalf,32,,94,34.99,0.18,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Azzedine Ounahi,34.69,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_4OV9Fz,FirstHalf,33,,84.85,32.25,0.06,0.02,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Arnau Martínez,34,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_37qiwr,FirstHalf,36,,94.39,47.29,0.01,0.12,AttemptSaved,False,SetPiece,LeftFoot,True,True,Álex Moreno,31.48,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_3PGZRp,FirstHalf,37,,97.38,34.53,0.2,0,Miss,False,RegularPlay,RightFoot,True,False,Marc Pubill,33.92,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_17he59,FirstHalf,41,,102.72,41.48,0.09,0.17,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Viktor Tsigankov,36.21,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_3E6taK,FirstHalf,45,0,103.48,46.03,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Azzedine Ounahi,35.53,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_04dlPr,FirstHalf,45,1,82.82,30.26,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Koke,40.3,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_1iAPK8,SecondHalf,48,,82.37,26.17,0.02,0,Miss,False,FromCorner,LeftFoot,False,False,Álex Baena,44.07,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_2Y1eTD,SecondHalf,49,,79.78,45.4,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Iván Martin,26.11,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_3MpqO7,SecondHalf,51,,94.96,45.33,0.06,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Ademola Lookman,34.08,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_0DyXmN,SecondHalf,51,,80.12,40.22,0.03,0.04,AttemptSaved,False,FromCorner,RightFoot,False,True,Álex Baena,34.84,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_1Ufqqa,SecondHalf,52,,75.62,30.57,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Obed Vargas,23.58,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_2eeY6g,SecondHalf,55,,80.12,39.38,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Vitor Reis,24.49,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_2JtWlQ,SecondHalf,57,,98.44,20.08,0.04,0.04,AttemptSaved,False,RegularPlay,RightFoot,True,True,Viktor Tsigankov,32.32,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_2az9OJ,SecondHalf,67,,95.83,35.6,0.12,0,Miss,False,RegularPlay,LeftFoot,True,False,Antoine Griezmann,44.7,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_2ZNfvw,SecondHalf,70,,82.03,45.26,0.01,0.01,AttemptSaved,False,FromCorner,RightFoot,False,True,Azzedine Ounahi,33.39,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_13DfoH,SecondHalf,76,,89.1,37.76,0.13,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Alexander Sørloth,35.91,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_0Mbxa9,SecondHalf,78,,103.96,46.31,0.02,0.11,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Claudio Echeverri,37.28,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_3wrtMy,SecondHalf,78,,100.07,32.7,0.19,0,Miss,False,FromCorner,Header,True,False,Clément Lenglet,24.7,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_20fEaA,SecondHalf,79,,92.7,36.75,0.05,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Alejandro Francés,34.23,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_2CtnGv,SecondHalf,85,,78.09,38.28,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Claudio Echeverri,33.39,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_1J8Q1a,SecondHalf,86,,95.93,37.7,0.05,0,Miss,False,FromCorner,Header,True,False,Cristhian Stuani,28.2,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_0WcqtU,SecondHalf,89,,85.92,37.51,0.02,0.12,AttemptSaved,False,FromCorner,RightFoot,False,True,Azzedine Ounahi,31.94,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_1SDXOP,SecondHalf,89,,84.85,30.29,0.04,0,Miss,False,FromCorner,LeftFoot,False,False,Viktor Tsigankov,37.51,False
+m_409C9v,2026-05-17,Atlético Madrid,away,against,t_3NIiXl,s_1fdiyn,SecondHalf,90,0,86.35,33.77,0.13,0,Miss,False,RegularPlay,RightFoot,False,False,Koke,41.48,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_224vwC,SecondHalf,90,1,90.1,37.05,0.1,0.12,AttemptSaved,False,RegularPlay,RightFoot,True,True,Claudio Echeverri,36.14,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_4LgOMT,SecondHalf,90,2,86.25,42.7,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Fran Beltrán,34.31,False
+m_409C9v,2026-05-17,Atlético Madrid,away,for,t_1pKstK,s_0msCbW,SecondHalf,90,4,94,28.2,0.29,0,Miss,False,RegularPlay,LeftFoot,True,False,Cristhian Stuani,34.84,False
+m_2Jgni9,2026-05-23,Elche,home,against,t_2PLTQW,s_47EDMJ,FirstHalf,39,,95.93,43.3,0.03,0.1,Goal,True,SetPiece,LeftFoot,True,True,Álvaro Rodriguez,33.47,False
+m_2Jgni9,2026-05-23,Elche,home,against,t_2PLTQW,s_1CVVA3,FirstHalf,44,,93.5,44.35,0.07,0,Miss,False,RegularPlay,LeftFoot,True,False,Álvaro Rodriguez,39.63,False
+m_2Jgni9,2026-05-23,Elche,home,for,t_1pKstK,s_3f9Ivw,FirstHalf,45,1,86.46,16.99,0.03,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Bryan Gil,34.99,False
+m_2Jgni9,2026-05-23,Elche,home,for,t_1pKstK,s_047wHt,SecondHalf,48,,83.5,49.54,0.05,0.19,AttemptSaved,False,FreeKick,RightFoot,False,True,Azzedine Ounahi,31.1,False
+m_2Jgni9,2026-05-23,Elche,home,for,t_1pKstK,s_1LkFpN,SecondHalf,48,,97.28,25.82,0.15,0.35,Goal,True,SetPiece,RightFoot,True,True,Arnau Martínez,33.54,False
+m_2Jgni9,2026-05-23,Elche,home,for,t_1pKstK,s_1DlRE0,SecondHalf,51,,100.83,45.75,0.02,0.17,AttemptSaved,False,RegularPlay,Header,True,True,Joel Roca,37.43,False
+m_2Jgni9,2026-05-23,Elche,home,against,t_2PLTQW,s_0Q6Nia,SecondHalf,62,,98.25,46.87,0.08,0,Miss,False,FastBreak,LeftFoot,True,False,Germán Valera,28.2,False
+m_2Jgni9,2026-05-23,Elche,home,for,t_1pKstK,s_2rokdl,SecondHalf,74,,94.58,31.33,0.1,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Cristhian Stuani,33.92,False
+m_2Jgni9,2026-05-23,Elche,home,for,t_1pKstK,s_0JjIy3,SecondHalf,80,,83.05,32.32,0.05,0,Post,False,RegularPlay,LeftFoot,False,False,Thomas Lemar,32.02,False
+m_2Jgni9,2026-05-23,Elche,home,for,t_1pKstK,s_03Al5X,SecondHalf,90,0,90.4,33.62,0.02,0.02,AttemptSaved,False,RegularPlay,Header,True,True,Cristhian Stuani,34.23,False
+m_2Jgni9,2026-05-23,Elche,home,for,t_1pKstK,s_3ahyxR,SecondHalf,90,4,96.22,31.56,0.07,0.71,AttemptSaved,False,ThrowInSetPiece,Header,True,True,Cristhian Stuani,30.8,False
+m_2Jgni9,2026-05-23,Elche,home,for,t_1pKstK,s_0LOViQ,SecondHalf,90,6,84.96,37.05,0.09,0.19,AttemptSaved,False,RegularPlay,RightFoot,False,True,Claudio Echeverri,34.69,False
+m_2Jgni9,2026-05-23,Elche,home,for,t_1pKstK,s_1MHMC8,SecondHalf,90,8,92.8,22.46,0.02,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Viktor Tsigankov,33.77,False

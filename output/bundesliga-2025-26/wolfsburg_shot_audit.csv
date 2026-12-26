@@ -1,0 +1,69 @@
+match_id,date,opponent,venue,side,scoreline_goals_fixtures,shot_goals_shots,own_goals_credited,goal_status,match_xg_stats,shot_xg_shots,xg_diff_shots_minus_stats,rounding_tolerance,shots_stats,shots_shots,open_xg_stats,open_xg_shots,set_xg_stats,set_xg_shots,pen_xg_stats,pen_xg_shots,xg_status
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,3,3,0,equal,2.45,2.45,0.0,0.08,15.0,15,1.42,1.42,0.24,0.24,0.79,0.79,equal
+m_2ptum7,2025-08-23,FC Heidenheim,away,against,1,1,0,equal,0.72,0.72,0.0,0.04,7.0,7,0.66,0.67,0.05,0.05,0.0,0,equal
+m_2wRDa6,2025-08-31,Mainz 05,home,for,1,1,0,equal,0.62,0.59,-0.03,0.06,11.0,11,0.39,0.45,0.23,0.14,0.0,0,within rounding tolerance
+m_2wRDa6,2025-08-31,Mainz 05,home,against,1,1,0,equal,1.95,1.96,0.01,0.09,17.0,17,0.83,0.84,0.33,0.33,0.79,0.79,within rounding tolerance
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,3,3,0,equal,1.5,1.47,-0.03,0.075,14.0,14,1.08,1.06,0.42,0.41,0.0,0,within rounding tolerance
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,3,3,0,equal,1.65,1.7,0.05,0.075,14.0,14,1.57,1.66,0.08,0.04,0.0,0,within rounding tolerance
+m_126UIh,2025-09-21,Borussia Dortmund,away,for,0,0,0,equal,0.8,0.82,0.02,0.05,9.0,9,0.18,0.19,0.62,0.63,0.0,0,within rounding tolerance
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,1,1,0,equal,1.1,1.1,0.0,0.065,12.0,12,0.91,0.91,0.19,0.19,0.0,0,equal
+m_49ca54,2025-09-27,RB Leipzig,home,for,0,0,0,equal,3.05,3.06,0.01,0.115,22.0,22,1.81,1.81,1.24,1.25,0.0,0,within rounding tolerance
+m_49ca54,2025-09-27,RB Leipzig,home,against,1,1,0,equal,2.41,2.23,-0.18,0.105,20.0,20,1.13,0.95,0.49,0.49,0.78,0.79,unresolved: open play xG differs by -0.18; shot counts equal
+m_2b7yph,2025-10-04,Augsburg,away,for,1,1,0,equal,1.19,1.2,0.01,0.075,14.0,14,1.06,1.06,0.13,0.14,0.0,0,within rounding tolerance
+m_2b7yph,2025-10-04,Augsburg,away,against,3,3,0,equal,1.71,1.86,0.15,0.055,10.0,10,1.08,1.14,0.63,0.72,0.0,0,unresolved: set play xG differs by +0.09; shot counts equal
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,for,0,0,0,equal,0.32,0.46,0.14,0.06,11.0,11,0.16,0.2,0.16,0.26,0.0,0,unresolved: set play xG differs by +0.10; shot counts equal
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,3,3,0,equal,1.9,1.89,-0.01,0.08,15.0,15,1.31,1.31,0.59,0.58,0.0,0,within rounding tolerance
+m_0KTPHF,2025-10-25,Hamburger SV,away,for,1,1,0,equal,0.37,0.39,0.02,0.035,6.0,6,0.36,0.38,0.01,0.01,0.0,0,within rounding tolerance
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,0,0,0,equal,2.77,2.83,0.06,0.14,27.0,27,1.16,1.15,0.82,0.89,0.78,0.79,within rounding tolerance
+m_16hqNy,2025-11-02,Hoffenheim,home,for,2,2,0,equal,1.54,1.54,0.0,0.065,12.0,12,1.45,1.45,0.1,0.09,0.0,0,equal
+m_16hqNy,2025-11-02,Hoffenheim,home,against,3,3,0,equal,1.23,1.02,-0.21,0.055,10.0,10,1.14,0.93,0.09,0.09,0.0,0,unresolved: open play xG differs by -0.21; shot counts equal
+m_0VLLjL,2025-11-07,Werder Bremen,away,for,1,1,0,equal,0.57,0.68,0.11,0.04,7.0,7,0.56,0.67,0.01,0.01,0.0,0,unresolved: open play xG differs by +0.11; shot counts equal
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,2,2,0,equal,1.45,1.44,-0.01,0.105,20.0,20,1.19,1.18,0.27,0.26,0.0,0,within rounding tolerance
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,1,1,0,equal,2.13,2.13,0.0,0.11,21.0,21,1.23,1.4,0.9,0.73,0.0,0,equal
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,against,3,3,0,equal,1.1,1.01,-0.09,0.04,7.0,7,1.02,0.92,0.08,0.09,0.0,0,unresolved: open play xG differs by -0.10; shot counts equal
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,for,1,1,0,equal,1.86,1.88,0.02,0.055,10.0,10,1.68,1.69,0.19,0.19,0.0,0,within rounding tolerance
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,1,1,0,equal,1.59,1.56,-0.03,0.08,15.0,15,0.47,0.44,0.34,0.33,0.79,0.79,within rounding tolerance
+m_0dOdqe,2025-12-06,Union Berlin,home,for,3,3,0,equal,0.81,0.7,-0.11,0.025,4.0,4,0.81,0.7,0.0,0,0.0,0,unresolved: open play xG differs by -0.11; shot counts equal
+m_0dOdqe,2025-12-06,Union Berlin,home,against,1,1,0,equal,1.92,1.91,-0.01,0.11,21.0,21,0.62,0.6,0.52,0.52,0.79,0.79,within rounding tolerance
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,for,3,3,0,equal,1.72,1.71,-0.01,0.06,11.0,11,1.39,1.39,0.32,0.32,0.0,0,within rounding tolerance
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,1,0,1,own goal (confirmed),0.8,0.79,-0.01,0.075,14.0,14,0.67,0.66,0.13,0.13,0.0,0,within rounding tolerance
+m_4fYpFF,2025-12-20,Freiburg,home,for,3,3,0,equal,1.66,1.65,-0.01,0.07,13.0,13,1.6,1.59,0.06,0.06,0.0,0,within rounding tolerance
+m_4fYpFF,2025-12-20,Freiburg,home,against,4,3,1,own goal (confirmed),3.53,3.69,0.16,0.08,15.0,15,1.22,1.38,1.52,1.52,0.79,0.79,unresolved: open play xG differs by +0.16; shot counts equal
+m_2jYifg,2026-01-11,Bayern München,away,for,1,1,0,equal,1.39,1.39,0.0,0.045,8.0,8,0.76,0.76,0.63,0.63,0.0,0,equal
+m_2jYifg,2026-01-11,Bayern München,away,against,8,6,2,own goal (confirmed),3.33,3.3,-0.03,0.085,16.0,16,3.03,2.65,0.3,0.65,0.0,0,within rounding tolerance
+m_3P4dSa,2026-01-14,St. Pauli,home,for,2,2,0,equal,1.88,1.9,0.02,0.07,13.0,13,0.94,0.95,0.15,0.16,0.79,0.79,within rounding tolerance
+m_3P4dSa,2026-01-14,St. Pauli,home,against,1,1,0,equal,0.89,1.29,0.4,0.05,9.0,9,0.83,1.23,0.06,0.06,0.0,0,unresolved: open play xG differs by +0.40; shot counts equal
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,1,1,0,equal,0.92,1.08,0.16,0.07,13.0,13,0.62,0.78,0.31,0.3,0.0,0,unresolved: open play xG differs by +0.16; shot counts equal
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,1,1,0,equal,1.0,0.98,-0.02,0.07,13.0,13,0.45,0.44,0.54,0.54,0.0,0,within rounding tolerance
+m_2WPlsq,2026-01-24,Mainz 05,away,for,1,1,0,equal,0.73,0.74,0.01,0.04,7.0,7,0.6,0.61,0.13,0.13,0.0,0,within rounding tolerance
+m_2WPlsq,2026-01-24,Mainz 05,away,against,3,3,0,equal,3.82,3.79,-0.03,0.105,20.0,20,0.62,0.61,1.62,1.6,1.58,1.58,within rounding tolerance
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,0,0,0,equal,1.15,1.17,0.02,0.075,14.0,14,1.01,1.03,0.13,0.14,0.0,0,within rounding tolerance
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,1,1,0,equal,1.26,1.26,0.0,0.08,15.0,15,1.19,1.19,0.07,0.07,0.0,0,equal
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,1,1,0,equal,1.46,1.44,-0.02,0.065,12.0,12,1.08,1.05,0.38,0.39,0.0,0,within rounding tolerance
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,2,2,0,equal,1.23,1.23,0.0,0.11,21.0,21,0.89,0.89,0.33,0.34,0.0,0,equal
+m_33x49Y,2026-02-15,RB Leipzig,away,for,2,2,0,equal,0.62,0.76,0.14,0.055,10.0,10,0.61,0.75,0.01,0.01,0.0,0,unresolved: open play xG differs by +0.14; shot counts equal
+m_33x49Y,2026-02-15,RB Leipzig,away,against,2,2,0,equal,2.94,2.93,-0.01,0.105,20.0,20,1.9,1.9,1.04,1.03,0.0,0,within rounding tolerance
+m_19orQy,2026-02-21,Augsburg,home,for,2,2,0,equal,1.6,1.73,0.13,0.055,10.0,10,1.12,1.17,0.48,0.56,0.0,0,unresolved: set play xG differs by +0.08; shot counts equal
+m_19orQy,2026-02-21,Augsburg,home,against,3,3,0,equal,1.79,1.78,-0.01,0.08,15.0,15,0.79,0.77,0.21,0.22,0.79,0.79,within rounding tolerance
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,for,0,0,0,equal,0.78,0.75,-0.03,0.055,10.0,10,0.58,0.56,0.2,0.19,0.0,0,within rounding tolerance
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,4,4,0,equal,3.28,3.39,0.11,0.125,24.0,24,3.06,3.16,0.22,0.23,0.0,0,within rounding tolerance
+m_2LKR81,2026-03-07,Hamburger SV,home,for,1,1,0,equal,2.2,2.25,0.05,0.075,14.0,14,0.8,0.84,0.61,0.62,0.78,0.79,within rounding tolerance
+m_2LKR81,2026-03-07,Hamburger SV,home,against,2,2,0,equal,1.82,1.86,0.04,0.055,10.0,10,0.13,0.16,0.12,0.12,1.57,1.58,within rounding tolerance
+m_2kSNBB,2026-03-14,Hoffenheim,away,for,1,1,0,equal,0.27,0.23,-0.04,0.025,4.0,4,0.1,0.12,0.17,0.11,0.0,0,unresolved: set play xG differs by -0.06; shot counts equal
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,1,1,0,equal,1.78,1.83,0.05,0.11,21.0,21,1.13,1.18,0.65,0.65,0.0,0,within rounding tolerance
+m_0MJfqI,2026-03-21,Werder Bremen,home,for,0,0,0,equal,1.06,1.05,-0.01,0.06,11.0,11,0.85,0.85,0.21,0.2,0.0,0,within rounding tolerance
+m_0MJfqI,2026-03-21,Werder Bremen,home,against,1,1,0,equal,0.38,0.39,0.01,0.045,8.0,8,0.21,0.22,0.17,0.17,0.0,0,within rounding tolerance
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,for,3,3,0,equal,2.01,1.96,-0.05,0.06,11.0,11,0.73,0.76,0.49,0.41,0.79,0.79,within rounding tolerance
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,6,6,0,equal,4.52,4.61,0.09,0.13,25.0,25,2.35,2.49,0.59,0.54,1.58,1.58,within rounding tolerance
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,1,1,0,equal,2.33,2.33,0.0,0.115,22.0,22,2.07,2.07,0.26,0.26,0.0,0,equal
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,against,2,2,0,equal,1.29,1.39,0.1,0.055,10.0,10,0.69,0.69,0.61,0.7,0.0,0,unresolved: set play xG differs by +0.09; shot counts equal
+m_0dWrBI,2026-04-18,Union Berlin,away,for,2,2,0,equal,0.19,0.18,-0.01,0.03,5.0,5,0.13,0.12,0.06,0.06,0.0,0,within rounding tolerance
+m_0dWrBI,2026-04-18,Union Berlin,away,against,1,1,0,equal,1.79,1.77,-0.02,0.13,25.0,25,1.12,1.11,0.67,0.66,0.0,0,within rounding tolerance
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,0,0,0,equal,1.47,1.46,-0.01,0.065,12.0,12,1.28,1.28,0.19,0.18,0.0,0,within rounding tolerance
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,against,0,0,0,equal,0.51,0.51,0.0,0.055,10.0,10,0.51,0.51,0.0,0,0.0,0,equal
+m_4PC9Ej,2026-05-03,Freiburg,away,for,1,1,0,equal,0.82,0.8,-0.02,0.07,13.0,13,0.7,0.68,0.12,0.12,0.0,0,within rounding tolerance
+m_4PC9Ej,2026-05-03,Freiburg,away,against,1,1,0,equal,0.94,0.95,0.01,0.06,11.0,11,0.59,0.61,0.35,0.34,0.0,0,within rounding tolerance
+m_0ksxnB,2026-05-09,Bayern München,home,for,0,0,0,equal,3.04,3.12,0.08,0.09,17.0,17,2.52,2.6,0.52,0.52,0.0,0,within rounding tolerance
+m_0ksxnB,2026-05-09,Bayern München,home,against,1,1,0,equal,1.85,1.87,0.02,0.085,16.0,16,0.94,0.96,0.11,0.12,0.79,0.79,within rounding tolerance
+m_2uWCNe,2026-05-16,St. Pauli,away,for,3,2,1,own goal (confirmed),3.5,3.65,0.15,0.1,19.0,19,2.01,2.16,0.7,0.7,0.78,0.79,unresolved: open play xG differs by +0.15; shot counts equal
+m_2uWCNe,2026-05-16,St. Pauli,away,against,1,1,0,equal,1.48,1.49,0.01,0.06,11.0,11,0.86,0.88,0.62,0.61,0.0,0,within rounding tolerance

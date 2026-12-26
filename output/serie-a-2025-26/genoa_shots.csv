@@ -1,0 +1,924 @@
+match_id,date,opponent,venue,side,team_id,shot_id,period,minute,minute_added,x,y,xg,xgot,outcome,is_goal,situation,shot_type,is_inside_box,is_on_target,player,goal_crossed_y,own_goal
+m_0b41Pg,2025-08-23,Lecce,home,against,t_35suku,s_3tTyLE,FirstHalf,1,,80.46,33.77,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Tete Morente,34.46,False
+m_0b41Pg,2025-08-23,Lecce,home,against,t_35suku,s_2YlTPu,FirstHalf,4,,93.6,42.58,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Tete Morente,32.47,False
+m_0b41Pg,2025-08-23,Lecce,home,against,t_35suku,s_4ADYZa,FirstHalf,5,,100.07,42.81,0.03,0,AttemptSaved,False,FromCorner,Header,True,False,Danilo Veiga,34.23,False
+m_0b41Pg,2025-08-23,Lecce,home,against,t_35suku,s_0f9qdC,FirstHalf,28,,84.51,49.96,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Lameck Banda,35.6,False
+m_0b41Pg,2025-08-23,Lecce,home,for,t_24sV8w,s_0PDmzN,FirstHalf,32,,95.25,43.86,0.27,0,Miss,False,FastBreak,LeftFoot,True,False,Nicolae Stanciu,27.28,False
+m_0b41Pg,2025-08-23,Lecce,home,against,t_35suku,s_0y3Bkx,FirstHalf,35,,100.83,45.33,0.15,0,Miss,False,RegularPlay,LeftFoot,True,False,Antonino Gallo,0.46,False
+m_0b41Pg,2025-08-23,Lecce,home,for,t_24sV8w,s_3KFW6s,FirstHalf,42,,90,31.94,0.13,0.66,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Valentin Carboni,37.2,False
+m_0b41Pg,2025-08-23,Lecce,home,against,t_35suku,s_2D5TL6,SecondHalf,46,,95.06,40.22,0.04,0,Miss,False,RegularPlay,Header,True,False,Francesco Camarda,7.81,False
+m_0b41Pg,2025-08-23,Lecce,home,for,t_24sV8w,s_237DZH,SecondHalf,52,,79.89,26.52,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Nicolae Stanciu,34.76,False
+m_0b41Pg,2025-08-23,Lecce,home,against,t_35suku,s_3xM7Cw,SecondHalf,57,,95.93,30.95,0.06,0,Miss,False,FromCorner,Header,True,False,Tete Morente,25.24,False
+m_0b41Pg,2025-08-23,Lecce,home,for,t_24sV8w,s_3ktlTK,SecondHalf,65,,86.46,49.75,0.03,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Aarón Martín,35.98,False
+m_0b41Pg,2025-08-23,Lecce,home,for,t_24sV8w,s_0GuFmc,SecondHalf,82,,86.67,19.45,0.05,0,Miss,False,FreeKick,RightFoot,False,False,Nicolae Stanciu,29.97,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_06O01A,FirstHalf,5,,84.85,40.72,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,João Mário,32.78,False
+m_2L9rZr,2025-08-31,Juventus,home,for,t_24sV8w,s_1S28NP,FirstHalf,26,,94.77,24.07,0.12,0.12,AttemptSaved,False,FastBreak,LeftFoot,True,True,Mikael Egill Ellertsson,34.76,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_4fnILf,FirstHalf,40,,80.91,33.39,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Khéphren Thuram-Ulien,36.06,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_0TQgoU,FirstHalf,40,,97.76,28.45,0.06,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Francisco Conceição,34.38,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_0MaLiu,FirstHalf,41,,96.41,37.86,0.15,0.63,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Federico Gatti,36.44,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_1nGOIl,FirstHalf,43,,96.99,28.88,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Pierre Kalulu,33.08,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_3k8rh8,FirstHalf,43,,97.86,49.19,0.03,0.05,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Kenan Yildiz,33.31,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_0z57BQ,FirstHalf,43,,102.16,36.44,0.31,0,Miss,False,RegularPlay,LeftFoot,True,False,Jonathan David,33.7,False
+m_2L9rZr,2025-08-31,Juventus,home,for,t_24sV8w,s_2IdqH6,FirstHalf,45,0,76.4,23.02,0.01,0,Miss,False,RegularPlay,LeftFoot,False,False,Lorenzo Colombo,22.46,False
+m_2L9rZr,2025-08-31,Juventus,home,for,t_24sV8w,s_0MtR7S,SecondHalf,48,,97.57,25.82,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Mikael Egill Ellertsson,31.48,False
+m_2L9rZr,2025-08-31,Juventus,home,for,t_24sV8w,s_0OYE9s,SecondHalf,49,,100.73,26.63,0.02,0,Miss,False,FromCorner,OtherBodyParts,True,False,Lorenzo Colombo,27.36,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_2GYnNd,SecondHalf,55,,82.48,26.77,0.08,0,Miss,False,FastBreak,RightFoot,False,False,Khéphren Thuram-Ulien,42.47,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_0X8yPe,SecondHalf,58,,92.5,48.91,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Lloyd Kelly,26.69,False
+m_2L9rZr,2025-08-31,Juventus,home,for,t_24sV8w,s_062CpF,SecondHalf,60,,97.28,39.55,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Nicolae Stanciu,35.53,False
+m_2L9rZr,2025-08-31,Juventus,home,for,t_24sV8w,s_1zPuvE,SecondHalf,61,,86.03,33.31,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Lorenzo Colombo,35.07,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_3N9PHd,SecondHalf,73,,97.38,35.98,0.07,0.67,Goal,True,FromCorner,Header,True,True,Dušan Vlahović,30.8,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_1qSfm1,SecondHalf,84,,93.2,32.55,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Dušan Vlahović,34.31,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_2cZkpD,SecondHalf,84,,84.85,40.55,0.07,0,Miss,False,RegularPlay,LeftFoot,False,False,Filip Kostić,36.9,False
+m_2L9rZr,2025-08-31,Juventus,home,against,t_4ZwKDn,s_3b6Skx,SecondHalf,88,,76.74,45.19,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Nicolás González,34.46,False
+m_2L9rZr,2025-08-31,Juventus,home,for,t_24sV8w,s_3gJxAW,SecondHalf,89,,81.36,48.41,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,24.49,False
+m_2L9rZr,2025-08-31,Juventus,home,for,t_24sV8w,s_2CSJpY,SecondHalf,90,1,84.17,35.75,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Johan Vásquez,19.87,False
+m_2L9rZr,2025-08-31,Juventus,home,for,t_24sV8w,s_4fIUJV,SecondHalf,90,6,90.4,41.66,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Caleb Ekuban,27.53,False
+m_2L9rZr,2025-08-31,Juventus,home,for,t_24sV8w,s_0qeCwQ,SecondHalf,90,7,97.09,28.12,0.03,0,Post,False,FromCorner,Header,True,False,Patrizio Masini,30.42,False
+m_0dlMh7,2025-09-15,Como,away,for,t_24sV8w,s_40NRgQ,FirstHalf,10,,83.95,39.55,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Patrizio Masini,34.15,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_4IN6jX,FirstHalf,13,,79.89,41.95,0.02,0.2,Goal,True,RegularPlay,LeftFoot,False,True,Nico Paz,30.87,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_1ITejk,FirstHalf,21,,81.25,28.12,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Jacobo Ramón,35.68,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_07kjCg,FirstHalf,24,,95.06,28.12,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Nicolas-Gerrit Kühn,34.69,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_0CUKWX,FirstHalf,30,,98.54,28.71,0.47,0.68,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Nicolas-Gerrit Kühn,35.45,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_36GfIU,FirstHalf,30,,101.97,37.78,0.83,0,Miss,False,RegularPlay,LeftFoot,True,False,Álvaro Morata,39.46,False
+m_0dlMh7,2025-09-15,Como,away,for,t_24sV8w,s_1TG0Ci,FirstHalf,33,,95.54,40.39,0.19,0.08,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Lorenzo Colombo,34.53,False
+m_0dlMh7,2025-09-15,Como,away,for,t_24sV8w,s_0trUb3,FirstHalf,33,,97.76,33.92,0.42,0.19,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Mikael Egill Ellertsson,34.08,False
+m_0dlMh7,2025-09-15,Como,away,for,t_24sV8w,s_3xBCVi,FirstHalf,33,,100.73,33.62,0.77,0,AttemptSaved,False,RegularPlay,RightFoot,True,True,Patrizio Masini,34,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_3DLVgw,FirstHalf,36,,90.7,26.63,0.13,0,Miss,False,RegularPlay,RightFoot,True,False,Álvaro Morata,26.94,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_1f1hCc,FirstHalf,38,,79.89,43.44,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Nico Paz,34.92,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_43YFbS,FirstHalf,41,,85.92,44.28,0.04,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Jesús Rodríguez,33.77,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_2xChDV,FirstHalf,45,3,85.92,23.02,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Nico Paz,35.45,False
+m_0dlMh7,2025-09-15,Como,away,for,t_24sV8w,s_3GR9VY,SecondHalf,52,,81.36,32.86,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,33.62,False
+m_0dlMh7,2025-09-15,Como,away,for,t_24sV8w,s_3a6FOY,SecondHalf,52,,85.06,26.77,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Johan Vásquez,34.53,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_3K1luf,SecondHalf,63,,81.81,40.39,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Maxence Caqueret,25.42,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_4eIx8i,SecondHalf,67,,91.2,24.7,0.09,0.13,AttemptSaved,False,RegularPlay,RightFoot,True,True,Mërgim Vojvoda,31.25,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_31b0Hg,SecondHalf,68,,100.64,32.02,0.33,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Anastasios Douvikas,34.46,False
+m_0dlMh7,2025-09-15,Como,away,for,t_24sV8w,s_17BdBF,SecondHalf,78,,94.87,43.23,0.12,0,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,False,Lorenzo Colombo,33.54,False
+m_0dlMh7,2025-09-15,Como,away,for,t_24sV8w,s_4eFNcj,SecondHalf,82,,101.02,31.94,0.2,0,AttemptSaved,False,FromCorner,Header,True,False,Leo Østigard,33.77,False
+m_0dlMh7,2025-09-15,Como,away,for,t_24sV8w,s_4Kvr41,SecondHalf,83,,102.06,33.08,0.33,0,AttemptSaved,False,FromCorner,Header,True,False,Leo Østigard,34.23,False
+m_0dlMh7,2025-09-15,Como,away,against,t_0oXTvZ,s_2Wqwgi,SecondHalf,88,,97.09,37.7,0.16,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Jayden Addai,35.22,False
+m_0dlMh7,2025-09-15,Como,away,for,t_24sV8w,s_1G6ac2,SecondHalf,90,2,101.97,26.69,0.19,0,AttemptSaved,False,RegularPlay,RightFoot,True,True,Brooke Norton-Cuffy,36.36,False
+m_0dlMh7,2025-09-15,Como,away,for,t_24sV8w,s_1QUwP3,SecondHalf,90,2,97.09,36.75,0.34,0.97,Goal,True,RegularPlay,RightFoot,True,True,Caleb Ekuban,36.97,False
+m_0dlMh7,2025-09-15,Como,away,for,t_24sV8w,s_3XqsTk,SecondHalf,90,4,97.09,33.77,0.1,0.04,AttemptSaved,False,FromCorner,Header,True,True,Johan Vásquez,34.76,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_1J3cSS,FirstHalf,2,,81.47,30.49,0.03,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Nikola Moro,33.16,False
+m_2Fr4PG,2025-09-20,Bologna,away,for,t_24sV8w,s_3W0Sue,FirstHalf,5,,99.78,38.62,0.12,0,Miss,False,ThrowInSetPiece,LeftFoot,True,False,Lorenzo Colombo,43.72,False
+m_2Fr4PG,2025-09-20,Bologna,away,for,t_24sV8w,s_2Ce4ht,FirstHalf,18,,93,30.8,0.05,0.16,AttemptSaved,False,FromCorner,LeftFoot,True,True,Johan Vásquez,31.87,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_02J7BO,FirstHalf,24,,96.61,48.13,0.06,0.13,AttemptSaved,False,FastBreak,LeftFoot,True,True,Riccardo Orsolini,36.59,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_09CIaG,FirstHalf,30,,74.04,39.38,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Nikola Moro,32.63,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_1tasfc,FirstHalf,30,,96.22,18.67,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Federico Bernardeschi,32.25,False
+m_2Fr4PG,2025-09-20,Bologna,away,for,t_24sV8w,s_2F0VeG,FirstHalf,33,,76.97,29.72,0.01,0.01,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Lorenzo Colombo,34.69,False
+m_2Fr4PG,2025-09-20,Bologna,away,for,t_24sV8w,s_1Q4RjZ,FirstHalf,35,,91.4,37.2,0.07,0.32,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Aarón Martín,34.31,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_2fMSgk,FirstHalf,38,,92.4,34.53,0.04,0,Miss,False,FromCorner,RightFoot,True,False,Torbjørn Heggem,36.21,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_4bkxWs,FirstHalf,41,,92.9,20.01,0.04,0.2,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Riccardo Orsolini,34.84,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_2QQhQu,SecondHalf,58,,95.06,23.86,0.11,0,Miss,False,FastBreak,LeftFoot,True,False,Riccardo Orsolini,67.67,False
+m_2Fr4PG,2025-09-20,Bologna,away,for,t_24sV8w,s_3zzPwZ,SecondHalf,62,,101.78,41.23,0.13,0,Miss,False,RegularPlay,Header,True,False,Vítinha,39.04,False
+m_2Fr4PG,2025-09-20,Bologna,away,for,t_24sV8w,s_3nWtre,SecondHalf,63,,95.83,22.32,0.14,0.48,Goal,True,RegularPlay,RightFoot,True,True,Mikael Egill Ellertsson,32.25,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_2U9cGM,SecondHalf,67,,96.61,31.87,0.08,0.38,AttemptSaved,False,ThrowInSetPiece,Header,True,True,Santiago Castro,31.48,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_2v3yyU,SecondHalf,68,,98.25,39.55,0.06,0,Miss,False,ThrowInSetPiece,Header,True,False,Martin Vitík,23.65,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_2Q0KLP,SecondHalf,68,,96.51,36.44,0.07,0.17,AttemptSaved,False,ThrowInSetPiece,Header,True,True,Santiago Castro,36.36,False
+m_2Fr4PG,2025-09-20,Bologna,away,for,t_24sV8w,s_2Ycu7q,SecondHalf,68,,77.98,40.55,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,33.7,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_0DGUkW,SecondHalf,73,,97.47,39.04,0.1,0.89,Goal,True,RegularPlay,RightFoot,True,True,Santiago Castro,30.72,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_272dg1,SecondHalf,81,,89.4,46.59,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Nicolò Cambiaghi,0.2,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_0nHD4X,SecondHalf,90,0,97.67,31.56,0.11,0,Post,False,RegularPlay,Header,True,False,Riccardo Orsolini,34.99,False
+m_2Fr4PG,2025-09-20,Bologna,away,against,t_2O0E6I,s_1VpxZO,SecondHalf,90,9,94,34,0.79,0.8,Goal,True,Penalty,LeftFoot,True,True,Riccardo Orsolini,30.87,False
+m_4UPsms,2025-09-29,Lazio,home,against,t_0KBH0z,s_4Em1Jh,FirstHalf,4,,95.64,23.16,0.27,0.67,Goal,True,RegularPlay,LeftFoot,True,True,Matteo Cancellieri,36.21,False
+m_4UPsms,2025-09-29,Lazio,home,against,t_0KBH0z,s_0pt7gr,FirstHalf,16,,75.39,22.81,0.01,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Matteo Cancellieri,33.01,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_1XTH7h,FirstHalf,20,,85.28,49.19,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Vítinha,32.78,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_3IxuO0,FirstHalf,22,,95.35,23.72,0.05,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Vítinha,32.32,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_1dSJH7,FirstHalf,24,,96.03,41.71,0.12,0,Miss,False,RegularPlay,LeftFoot,True,False,Lorenzo Colombo,34.31,False
+m_4UPsms,2025-09-29,Lazio,home,against,t_0KBH0z,s_4IZiJn,FirstHalf,30,,93.9,29.55,0.4,0.52,Goal,True,FastBreak,RightFoot,True,True,Valentín Castellanos,31.79,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_304Urg,FirstHalf,33,,79.33,37.95,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Johan Vásquez,34.38,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_3lGVMX,FirstHalf,37,,81.81,50.03,0.04,0,Miss,False,FreeKick,LeftFoot,False,False,Ruslan Malinovsky,27.11,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_1qe0Ul,FirstHalf,41,,93.6,44.14,0.45,0.27,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Mikael Egill Ellertsson,34.92,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_30Jwjk,FirstHalf,44,,95.06,32.63,0.4,0.88,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Lorenzo Colombo,31.03,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_0iUfar,FirstHalf,44,,83.16,16.57,0.01,0.05,AttemptSaved,False,FromCorner,LeftFoot,False,True,Ruslan Malinovsky,31.41,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_23LV7L,SecondHalf,49,,82.37,19.87,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Patrizio Masini,33.54,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_11PDPj,SecondHalf,49,,88.6,34.23,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Vítinha,22.25,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_4Y5aHO,SecondHalf,57,,99.21,45.47,0.02,0,Miss,False,FromCorner,LeftFoot,True,False,Johan Vásquez,0.13,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_2cXe1g,SecondHalf,57,,92.7,28.45,0.02,0,AttemptSaved,False,FromCorner,Header,True,False,Lorenzo Colombo,31.87,False
+m_4UPsms,2025-09-29,Lazio,home,against,t_0KBH0z,s_3gZCB5,SecondHalf,63,,103.77,35.83,0,0.07,Goal,True,SetPiece,RightFoot,True,True,Mattia Zaccagni,36.67,False
+m_4UPsms,2025-09-29,Lazio,home,against,t_0KBH0z,s_16ntjr,SecondHalf,63,,102.82,34.84,0.01,0,AttemptSaved,False,SetPiece,RightFoot,True,True,Boulaye Dia,33.85,False
+m_4UPsms,2025-09-29,Lazio,home,against,t_0KBH0z,s_1rFaZg,SecondHalf,63,,96.12,28.62,0,0.03,AttemptSaved,False,SetPiece,Header,True,True,Matteo Cancellieri,32.02,False
+m_4UPsms,2025-09-29,Lazio,home,against,t_0KBH0z,s_0I9UY4,SecondHalf,72,,93.6,30.8,0.24,0,Miss,False,RegularPlay,LeftFoot,True,False,Matteo Cancellieri,37.28,False
+m_4UPsms,2025-09-29,Lazio,home,against,t_0KBH0z,s_0yKvNr,SecondHalf,73,,100.54,33.08,0.19,0,Miss,False,RegularPlay,RightFoot,True,False,Mattia Zaccagni,28.54,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_294qZL,SecondHalf,75,,95.35,32.17,0.04,0,Miss,False,SetPiece,Header,True,False,Jeff Ekhator,42.06,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_0Zhhbd,SecondHalf,81,,96.32,19.23,0.01,0.07,AttemptSaved,False,RegularPlay,RightFoot,True,False,Caleb Ekuban,30.34,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_466hit,SecondHalf,81,,104.34,41.31,0.31,0,Miss,False,FromCorner,LeftFoot,True,False,Jeff Ekhator,38.37,False
+m_4UPsms,2025-09-29,Lazio,home,against,t_0KBH0z,s_1MaueJ,SecondHalf,85,,91.4,43.58,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Pedro Rodriguez,23.58,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_0IGdQf,SecondHalf,90,1,80.23,17.41,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Valentin Carboni,32.93,False
+m_4UPsms,2025-09-29,Lazio,home,for,t_24sV8w,s_0SoJ6J,SecondHalf,90,5,77.3,45.89,0.01,0.03,AttemptSaved,False,SetPiece,RightFoot,False,True,Lorenzo Venturino,32.25,False
+m_4a0XLe,2025-10-05,Napoli,away,for,t_24sV8w,s_37KCyA,FirstHalf,5,,76.85,39.21,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Johan Vásquez,27.36,False
+m_4a0XLe,2025-10-05,Napoli,away,for,t_24sV8w,s_1ep2fH,FirstHalf,10,,74.83,18.67,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Jeff Ekhator,43.16,False
+m_4a0XLe,2025-10-05,Napoli,away,against,t_2toJRF,s_420giI,FirstHalf,11,,101.97,27.28,0.31,0,Miss,False,RegularPlay,RightFoot,True,False,Matteo Politano,29.38,False
+m_4a0XLe,2025-10-05,Napoli,away,for,t_24sV8w,s_44bLIA,FirstHalf,33,,100.64,32.17,0.29,0.35,Goal,True,RegularPlay,RightFoot,True,True,Jeff Ekhator,33.7,False
+m_4a0XLe,2025-10-05,Napoli,away,for,t_24sV8w,s_2c3Fx9,FirstHalf,41,,72.69,26.77,0.01,0,Miss,False,FromCorner,LeftFoot,False,False,Vítinha,33.54,False
+m_4a0XLe,2025-10-05,Napoli,away,for,t_24sV8w,s_02IY9S,SecondHalf,46,,83.05,47.99,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Vítinha,35.53,False
+m_4a0XLe,2025-10-05,Napoli,away,against,t_2toJRF,s_3RuKxq,SecondHalf,48,,98.25,34,0.17,0,Miss,False,RegularPlay,RightFoot,True,False,Scott McTominay,51.5,False
+m_4a0XLe,2025-10-05,Napoli,away,against,t_2toJRF,s_4emjQp,SecondHalf,52,,88.29,30.23,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Scott McTominay,34.92,False
+m_4a0XLe,2025-10-05,Napoli,away,against,t_2toJRF,s_4eNJMa,SecondHalf,57,,100.45,30.34,0.34,0.93,Goal,True,RegularPlay,Header,True,True,Frank Anguissa,36.97,False
+m_4a0XLe,2025-10-05,Napoli,away,against,t_2toJRF,s_2ikCfq,SecondHalf,60,,90.7,35.3,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Leonardo Spinazzola,36.59,False
+m_4a0XLe,2025-10-05,Napoli,away,against,t_2toJRF,s_26ZDh6,SecondHalf,65,,96.12,20.5,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,David Neres,33.85,False
+m_4a0XLe,2025-10-05,Napoli,away,against,t_2toJRF,s_3l4N8p,SecondHalf,65,,95.64,23.58,0.04,0.18,AttemptSaved,False,FromCorner,RightFoot,True,True,Giovanni Di Lorenzo,35.83,False
+m_4a0XLe,2025-10-05,Napoli,away,against,t_2toJRF,s_3q5HSU,SecondHalf,69,,83.05,19.45,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,David Neres,44.35,False
+m_4a0XLe,2025-10-05,Napoli,away,against,t_2toJRF,s_0WcLeN,SecondHalf,74,,101.11,42.06,0.04,0,Post,False,FromCorner,Header,True,False,Giovanni Di Lorenzo,37.7,False
+m_4a0XLe,2025-10-05,Napoli,away,against,t_2toJRF,s_2ldX45,SecondHalf,75,,92.7,26.69,0.04,0.07,AttemptSaved,False,RegularPlay,RightFoot,True,True,Frank Anguissa,35.22,False
+m_4a0XLe,2025-10-05,Napoli,away,against,t_2toJRF,s_0pYrQd,SecondHalf,75,,98.82,29.13,0.12,0.37,Goal,True,RegularPlay,LeftFoot,True,True,Rasmus Højlund,32.32,False
+m_4a0XLe,2025-10-05,Napoli,away,for,t_24sV8w,s_10atQI,SecondHalf,81,,78.43,22.67,0.01,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Lorenzo Colombo,34.08,False
+m_4a0XLe,2025-10-05,Napoli,away,against,t_2toJRF,s_2cZfR0,SecondHalf,90,0,101.97,45.75,0.07,0.45,AttemptSaved,False,RegularPlay,RightFoot,True,True,Lorenzo Lucca,31.03,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_13W4s5,FirstHalf,6,,86.03,41.31,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Caleb Ekuban,43.37,False
+m_0CI3FV,2025-10-19,Parma,home,against,t_2QjZae,s_2FVsrA,FirstHalf,9,,88.18,44.28,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Patrick Cutrone,27.53,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_33Gh1Y,FirstHalf,17,,85.17,38.62,0.06,0,Miss,False,RegularPlay,RightFoot,False,False,Caleb Ekuban,26.11,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_0b4c14,FirstHalf,28,,98.05,27.95,0.09,0.12,AttemptSaved,False,SetPiece,Header,True,True,Vítinha,31.56,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_1tDooP,FirstHalf,28,,101.02,29.04,0.11,0,AttemptSaved,False,FromCorner,Header,True,False,Patrizio Masini,31.64,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_1iKEPX,FirstHalf,45,1,85.82,27.78,0.04,0,AttemptSaved,False,ThrowInSetPiece,LeftFoot,False,False,Ruslan Malinovsky,33.62,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_0l0J5k,FirstHalf,45,1,79.33,36.9,0.02,0,AttemptSaved,False,IndividualPlay,LeftFoot,False,False,Johan Vásquez,36.82,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_2KWzDV,FirstHalf,45,1,85.28,37.2,0.04,0,Miss,False,ThrowInSetPiece,RightFoot,False,False,Johan Vásquez,30.49,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_0XZdBO,SecondHalf,48,,79.11,38.37,0.08,0.09,AttemptSaved,False,FreeKick,LeftFoot,False,True,Ruslan Malinovsky,31.25,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_0VzKpi,SecondHalf,48,,86.57,23.02,0.03,0.03,AttemptSaved,False,SetPiece,LeftFoot,False,True,Valentin Carboni,32.55,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_22vlZa,SecondHalf,51,,96.03,43.72,0.02,0,Miss,False,RegularPlay,Header,True,False,Caleb Ekuban,45.05,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_2UcWBj,SecondHalf,54,,80.01,37.68,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Morten Frendrup,19.8,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_0H3Ya1,SecondHalf,54,,92.6,32.86,0.03,0,AttemptSaved,False,RegularPlay,Header,True,False,Vítinha,33.16,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_479Tlc,SecondHalf,63,,84.51,27.95,0.03,0.3,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Ruslan Malinovsky,36.9,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_0109Ku,SecondHalf,63,,96.32,37.66,0.11,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Mikael Egill Ellertsson,35.68,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_2B4jWy,SecondHalf,64,,79.89,20.43,0.03,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Patrizio Masini,35.45,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_1SWN0c,SecondHalf,68,,92.6,36.44,0.09,0,Miss,False,RegularPlay,RightFoot,True,False,Mikael Egill Ellertsson,27.36,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_1kDPq7,SecondHalf,74,,80.68,41.06,0.06,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Ruslan Malinovsky,34.08,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_26XdF0,SecondHalf,74,,79.78,46.87,0.01,0,Miss,False,SetPiece,LeftFoot,False,False,Ruslan Malinovsky,40.89,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_3RT0l0,SecondHalf,76,,80.01,37.76,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,34.31,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_0lQEPk,SecondHalf,82,,98.25,33.62,0.35,0.7,AttemptSaved,False,RegularPlay,Header,True,True,Jeff Ekhator,36.29,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_0htPn7,SecondHalf,84,,95.25,23.86,0.12,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Valentin Carboni,32.63,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_0lngSX,SecondHalf,90,7,94,34,0.79,0.67,AttemptSaved,False,Penalty,LeftFoot,True,True,Maxwel Cornet,36.21,False
+m_0CI3FV,2025-10-19,Parma,home,for,t_24sV8w,s_1KlzNW,SecondHalf,90,8,95.35,37.28,0.04,0,Miss,False,FromCorner,Header,True,False,Johan Vásquez,46.1,False
+m_396YHs,2025-10-26,Torino,away,for,t_24sV8w,s_16bXjG,FirstHalf,7,,100.07,36.14,0.61,0.31,Goal,True,RegularPlay,RightFoot,True,True,Morten Thorsby,34.31,False
+m_396YHs,2025-10-26,Torino,away,for,t_24sV8w,s_08jkjB,FirstHalf,18,,74.38,15.38,0.03,0,Miss,False,FreeKick,LeftFoot,False,False,Ruslan Malinovsky,28.79,False
+m_396YHs,2025-10-26,Torino,away,for,t_24sV8w,s_0U5WD3,FirstHalf,20,,94.1,37.73,0.03,0,Miss,False,RegularPlay,Header,True,False,Morten Thorsby,31.87,False
+m_396YHs,2025-10-26,Torino,away,for,t_24sV8w,s_03wk0a,FirstHalf,20,,92.2,31.71,0.3,0,Miss,False,RegularPlay,RightFoot,True,False,Jeff Ekhator,32.55,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_0eFuWX,FirstHalf,39,,85.82,38.62,0.11,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Kristjan Asllani,33.77,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_4E43Tl,FirstHalf,39,,101.87,39.04,0.12,0.24,AttemptSaved,False,SetPiece,LeftFoot,True,True,Guillermo Maripán,34.31,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_03b5Gm,FirstHalf,45,1,94.77,30.05,0.03,0,Miss,False,ThrowInSetPiece,Header,True,False,Saúl Coco,41.48,False
+m_396YHs,2025-10-26,Torino,away,for,t_24sV8w,s_1yrk2S,SecondHalf,56,,85.6,29.72,0.07,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Jeff Ekhator,34.08,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_4WdmoV,SecondHalf,58,,96.51,36.29,0.08,0.15,AttemptSaved,False,FromCorner,Header,True,True,Guillermo Maripán,36.14,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_4gJIhu,SecondHalf,59,,90.5,30.8,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Giovanni Simeone,29.13,False
+m_396YHs,2025-10-26,Torino,away,against,t_24sV8w,s_2SmsNx,SecondHalf,63,,98.25,37.35,0,,OwnGoal,True,RegularPlay,LeftFoot,True,True,Stefano Sabelli,37.28,True
+m_396YHs,2025-10-26,Torino,away,for,t_24sV8w,s_0g41Rf,SecondHalf,68,,92.7,42.81,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Morten Thorsby,33.08,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_0AlXlD,SecondHalf,71,,90.4,31.03,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Valentino Lazaro,32.17,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_3fGMZy,SecondHalf,71,,101.21,37.68,0.37,0.77,AttemptSaved,False,RegularPlay,Header,True,True,Cyril Ngonge,32.63,False
+m_396YHs,2025-10-26,Torino,away,for,t_24sV8w,s_2iANES,SecondHalf,73,,92.5,44.28,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Ruslan Malinovsky,28.54,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_2aBdwa,SecondHalf,75,,83.84,24,0.02,0.07,AttemptSaved,False,FromCorner,LeftFoot,False,True,Cyril Ngonge,35.14,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_4FQLgW,SecondHalf,81,,75.16,33.01,0.04,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Saúl Coco,34.61,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_4ClimE,SecondHalf,84,,91.3,32.7,0.02,0.08,AttemptSaved,False,RegularPlay,Header,True,True,Cesare Casadei,35.45,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_1heW9R,SecondHalf,84,,100.92,32.7,0.28,0,Miss,False,RegularPlay,Header,True,False,Cesare Casadei,29.21,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_0rQ4pY,SecondHalf,86,,86.03,44.7,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Duván Zapata,35.14,False
+m_396YHs,2025-10-26,Torino,away,for,t_24sV8w,s_27gieR,SecondHalf,89,,95.35,27.11,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Lorenzo Colombo,28.37,False
+m_396YHs,2025-10-26,Torino,away,against,t_1fXtzU,s_1DvLF7,SecondHalf,90,0,96.8,35.6,0.12,0.62,Goal,True,FromCorner,RightFoot,True,True,Guillermo Maripán,32.55,False
+m_396YHs,2025-10-26,Torino,away,for,t_24sV8w,s_0gY35D,SecondHalf,90,5,96.61,36.44,0.23,0.28,AttemptSaved,False,SetPiece,Header,True,True,Caleb Ekuban,33.62,False
+m_396YHs,2025-10-26,Torino,away,for,t_24sV8w,s_4ToS2h,SecondHalf,90,6,76.52,34.69,0.01,0,AttemptSaved,False,IndividualPlay,LeftFoot,False,False,Mikael Egill Ellertsson,32.17,False
+m_396YHs,2025-10-26,Torino,away,for,t_24sV8w,s_0eqmmi,SecondHalf,90,6,98.05,32.17,0.56,0.34,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Maxwel Cornet,34,False
+m_35SOSr,2025-10-29,Cremonese,home,against,t_03WIaG,s_3erjT2,FirstHalf,4,,94.96,31.56,0.07,0,Miss,False,FromCorner,RightFoot,True,False,Matteo Bianchetti,43.37,False
+m_35SOSr,2025-10-29,Cremonese,home,against,t_03WIaG,s_1ESrS3,FirstHalf,4,,98.82,35.37,0.17,0.65,Goal,True,FromCorner,LeftFoot,True,True,Federico Bonazzoli,34.31,False
+m_35SOSr,2025-10-29,Cremonese,home,against,t_03WIaG,s_0fEyPR,FirstHalf,19,,76.97,17.41,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Filippo Terracciano,30.72,False
+m_35SOSr,2025-10-29,Cremonese,home,against,t_03WIaG,s_1zYDny,FirstHalf,20,,79.56,35.98,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Jari Vandeputte,64.79,False
+m_35SOSr,2025-10-29,Cremonese,home,against,t_03WIaG,s_4GSovZ,FirstHalf,26,,80.57,25.53,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Warren Bondo,46.8,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_1eNeRS,FirstHalf,30,,96.7,23.65,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Jeff Ekhator,42.7,False
+m_35SOSr,2025-10-29,Cremonese,home,against,t_03WIaG,s_0H3i4o,FirstHalf,35,,95.35,25.94,0.17,0,Miss,False,RegularPlay,LeftFoot,True,False,Federico Bonazzoli,44.21,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_1TDSeY,FirstHalf,36,,91.2,37.28,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Valentin Carboni,32.86,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_147CJS,FirstHalf,41,,87.64,28.71,0.14,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Aarón Martín,36.29,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_0TdtXs,FirstHalf,41,,97.96,32.25,0.16,0,AttemptSaved,False,SetPiece,LeftFoot,True,False,Maxwel Cornet,33.47,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_44tDJA,FirstHalf,44,,80.8,32.86,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Mikael Egill Ellertsson,35.3,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_3nIPUi,FirstHalf,45,0,82.37,46.73,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Patrizio Masini,40.22,False
+m_35SOSr,2025-10-29,Cremonese,home,against,t_03WIaG,s_4fCD35,FirstHalf,45,3,91.4,27.45,0.16,0.45,AttemptSaved,False,FastBreak,RightFoot,True,True,Federico Bonazzoli,31.18,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_3KezH3,FirstHalf,45,4,98.25,37.7,0.07,0,Miss,False,FromCorner,Header,True,False,Leo Østigard,25.82,False
+m_35SOSr,2025-10-29,Cremonese,home,against,t_03WIaG,s_1T5JjY,SecondHalf,49,,100.45,28.12,0.21,0.57,Goal,True,FromCorner,LeftFoot,True,True,Federico Bonazzoli,31.64,False
+m_35SOSr,2025-10-29,Cremonese,home,against,t_03WIaG,s_02pXOp,SecondHalf,53,,89.8,36.52,0.12,0.04,AttemptSaved,False,FastBreak,RightFoot,True,True,Jari Vandeputte,34,False
+m_35SOSr,2025-10-29,Cremonese,home,against,t_03WIaG,s_1oogsR,SecondHalf,55,,85.92,21.55,0.04,0,Miss,False,FastBreak,LeftFoot,False,False,Tommaso Barbieri,40.47,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_2H7UqU,SecondHalf,68,,77.53,18.04,0.01,0,Miss,False,FromCorner,LeftFoot,False,False,Ruslan Malinovsky,28.71,False
+m_35SOSr,2025-10-29,Cremonese,home,against,t_03WIaG,s_35CG3G,SecondHalf,73,,101.02,31.87,0.29,0,Miss,False,SetPiece,OtherBodyParts,True,False,Filippo Terracciano,30.05,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_2dstzy,SecondHalf,78,,86.89,34.38,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Caleb Ekuban,40.47,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_4LiwWZ,SecondHalf,83,,93.6,27.78,0.11,0.08,AttemptSaved,False,RegularPlay,RightFoot,True,True,Morten Frendrup,32.93,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_2oo1fE,SecondHalf,90,3,102.06,33.31,0.33,0,Miss,False,FromCorner,Header,True,False,Caleb Ekuban,34.61,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_49RmcK,SecondHalf,90,4,100.45,38.2,0.11,0,AttemptSaved,False,FromCorner,Header,True,False,Caleb Ekuban,34.69,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_1uzxdh,SecondHalf,90,4,97.76,42.81,0.06,0,Miss,False,FromCorner,LeftFoot,True,False,Morten Frendrup,37.95,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_4bcWoZ,SecondHalf,90,5,92.9,49.61,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Vítinha,33.62,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_3vlP36,SecondHalf,90,6,83.05,22.88,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Patrizio Masini,24.7,False
+m_35SOSr,2025-10-29,Cremonese,home,for,t_24sV8w,s_3W1A4D,SecondHalf,90,4,94.48,30.34,0.04,0,AttemptSaved,False,RegularPlay,Header,True,False,Brooke Norton-Cuffy,33.08,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_0G5A1J,FirstHalf,15,,101.59,45.4,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vítinha,35.6,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_3QovsI,FirstHalf,15,,94.77,39.21,0.2,0,Miss,False,RegularPlay,LeftFoot,True,False,Lorenzo Colombo,33.92,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_1On5X5,FirstHalf,16,,87.21,31.56,0.14,0,Miss,False,FastBreak,RightFoot,False,False,Vítinha,48.7,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_3MgJGS,FirstHalf,18,,81.13,40.3,0.05,0.26,Goal,True,FromCorner,LeftFoot,False,True,Ruslan Malinovsky,31.56,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_2zzIqR,FirstHalf,26,,92.3,33.08,0.03,0.02,AttemptSaved,False,RegularPlay,Header,True,True,Andrea Pinamonti,33.24,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_2jIyKm,FirstHalf,27,,86.25,34.92,0.06,0,Miss,False,RegularPlay,RightFoot,False,False,Ismaël Koné,28.79,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_18ECMi,FirstHalf,28,,90.2,22.39,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Lorenzo Colombo,39.21,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_3xJ1zE,FirstHalf,30,,85.28,39.63,0.09,0.66,AttemptSaved,False,RegularPlay,RightFoot,False,True,Vítinha,31.03,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_1KdIbu,FirstHalf,31,,97.96,25.3,0.03,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Lorenzo Colombo,31.18,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_0xtd9h,FirstHalf,33,,95.93,36.36,0.06,0,Miss,False,RegularPlay,Header,True,False,Andrea Pinamonti,33.01,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_2zjXZM,FirstHalf,35,,96.99,35.45,0.14,0.12,AttemptSaved,False,RegularPlay,RightFoot,True,True,Andrea Pinamonti,33.85,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_1Np5nE,FirstHalf,35,,86.57,16.85,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Brooke Norton-Cuffy,42.7,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_28RiGO,FirstHalf,37,,91.6,21.55,0.05,0,Miss,False,RegularPlay,LeftFoot,True,False,Domenico Berardi,41.43,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_0AzKne,FirstHalf,39,,93.5,26.05,0.15,0,Miss,False,RegularPlay,LeftFoot,True,False,Lorenzo Colombo,42.87,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_238jWD,FirstHalf,41,,94.96,46.17,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Armand Laurienté,40.89,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_3XCfzl,FirstHalf,44,,79.44,49.75,0.03,0,Miss,False,FreeKick,RightFoot,False,False,Armand Laurienté,31.41,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_4VZ4Lu,SecondHalf,47,,101.68,28.29,0.24,0.5,Goal,True,FromCorner,LeftFoot,True,True,Domenico Berardi,32.32,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_4S8DWR,SecondHalf,50,,82.03,47.01,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Armand Laurienté,18.95,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_3SD8r3,SecondHalf,52,,84.51,45.12,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Kristian Thorstvedt,28.79,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_1ZnjZH,SecondHalf,56,,102.25,45.19,0.05,0.18,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Kristian Thorstvedt,36.14,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_0qUnT2,SecondHalf,56,,93.5,42.47,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Armand Laurienté,33.24,False
+m_2X6bH4,2025-11-03,Sassuolo,away,against,t_20vMky,s_1GG6r6,SecondHalf,57,,73.02,41.71,0.01,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Tarik Muharemović,31.79,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_3sQagJ,SecondHalf,57,,93,36.59,0.25,0,Miss,False,RegularPlay,LeftFoot,True,False,Lorenzo Colombo,35.37,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_42xNRd,SecondHalf,61,,92.8,30.72,0.01,0.1,AttemptSaved,False,FromCorner,Header,True,True,Leo Østigard,36.52,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_4Ghkm6,SecondHalf,77,,85.71,45.54,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Caleb Ekuban,33.54,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_43RSE9,SecondHalf,79,,94.96,33.31,0.1,0,Miss,False,RegularPlay,Header,True,False,Junior Messias,33.92,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_0q4WWO,SecondHalf,88,,93.3,32.02,0.02,0,Miss,False,FromCorner,Header,True,False,Johan Vásquez,28.37,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_48ofeO,SecondHalf,89,,93.2,36.59,0.04,0,Miss,False,RegularPlay,Header,True,False,Junior Messias,42,False
+m_2X6bH4,2025-11-03,Sassuolo,away,for,t_24sV8w,s_15AHvo,SecondHalf,90,3,101.49,34.76,0.53,0.89,Goal,True,SetPiece,Header,True,True,Leo Østigard,34.99,False
+m_1D6OcY,2025-11-09,Fiorentina,home,against,t_3QzSiW,s_3DYHre,FirstHalf,5,,88.8,44.98,0.02,0,Miss,False,FromCorner,LeftFoot,True,False,Pablo Marí,36.14,False
+m_1D6OcY,2025-11-09,Fiorentina,home,for,t_24sV8w,s_1ktzJB,FirstHalf,15,,97.38,35.6,0.28,0.92,Goal,True,SetPiece,Header,True,True,Leo Østigard,30.87,False
+m_1D6OcY,2025-11-09,Fiorentina,home,against,t_3QzSiW,s_3wuj6e,FirstHalf,17,,96.03,29.72,0.19,0,Miss,False,RegularPlay,RightFoot,True,False,Roberto Piccoli,54.68,False
+m_1D6OcY,2025-11-09,Fiorentina,home,against,t_3QzSiW,s_3caYVg,FirstHalf,20,,94,34,0.79,0.85,Goal,True,Penalty,RightFoot,True,True,Albert Guðmundsson,31.71,False
+m_1D6OcY,2025-11-09,Fiorentina,home,for,t_24sV8w,s_2zwCHG,FirstHalf,29,,76.07,30.29,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Vítinha,34.23,False
+m_1D6OcY,2025-11-09,Fiorentina,home,for,t_24sV8w,s_2x2KQG,FirstHalf,43,,96.61,35.45,0.08,0.03,AttemptSaved,False,FromCorner,Header,True,True,Alessandro Marcandalli,34.53,False
+m_1D6OcY,2025-11-09,Fiorentina,home,for,t_24sV8w,s_32kuMZ,FirstHalf,45,0,97.18,28.79,0.07,0,Miss,False,RegularPlay,LeftFoot,True,False,Lorenzo Colombo,21.55,False
+m_1D6OcY,2025-11-09,Fiorentina,home,against,t_3QzSiW,s_3oEf7j,FirstHalf,45,1,84.51,39.21,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Niccolò Fortini,34.61,False
+m_1D6OcY,2025-11-09,Fiorentina,home,for,t_24sV8w,s_4Ytoxp,SecondHalf,50,,94,34,0.79,0.8,AttemptSaved,False,Penalty,LeftFoot,True,True,Lorenzo Colombo,31.56,False
+m_1D6OcY,2025-11-09,Fiorentina,home,for,t_24sV8w,s_2nn9fk,SecondHalf,52,,96.61,33.16,0.08,0,Miss,False,FromCorner,LeftFoot,True,False,Johan Vásquez,34.08,False
+m_1D6OcY,2025-11-09,Fiorentina,home,against,t_3QzSiW,s_1rzyHX,SecondHalf,53,,79.22,30.29,0.02,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Niccolò Fortini,32.47,False
+m_1D6OcY,2025-11-09,Fiorentina,home,against,t_3QzSiW,s_057ymR,SecondHalf,57,,93,37.66,0.49,0.7,Goal,True,RegularPlay,LeftFoot,True,True,Roberto Piccoli,31.87,False
+m_1D6OcY,2025-11-09,Fiorentina,home,for,t_24sV8w,s_0ZPuFe,SecondHalf,60,,91.4,33.62,0.01,0,Miss,False,SetPiece,Header,True,False,Morten Thorsby,44.91,False
+m_1D6OcY,2025-11-09,Fiorentina,home,for,t_24sV8w,s_0ZNaMi,SecondHalf,60,,93.9,42.7,0.07,0.17,Goal,True,SetPiece,LeftFoot,True,True,Lorenzo Colombo,34,False
+m_1D6OcY,2025-11-09,Fiorentina,home,for,t_24sV8w,s_1WzCbi,SecondHalf,60,,100.73,39.04,0.13,0.47,AttemptSaved,False,SetPiece,Header,True,True,Leo Østigard,34.99,False
+m_1D6OcY,2025-11-09,Fiorentina,home,against,t_3QzSiW,s_4S2DfP,SecondHalf,74,,93.9,24,0.08,0.16,AttemptSaved,False,RegularPlay,RightFoot,True,True,Roberto Piccoli,34.46,False
+m_1D6OcY,2025-11-09,Fiorentina,home,for,t_24sV8w,s_4Mk6RE,SecondHalf,90,1,93.8,29.72,0.06,0.25,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,True,Patrizio Masini,35.22,False
+m_4T3UsB,2025-11-22,Cagliari,away,against,t_3V0mmv,s_0jbHqH,FirstHalf,4,,92.9,38.28,0.1,0.26,AttemptSaved,False,FromCorner,RightFoot,True,True,Alessandro Deiola,35.45,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_0EAcDm,FirstHalf,6,,83.05,11.94,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,44.7,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_1wGwE0,FirstHalf,9,,94.68,47.85,0.02,0.29,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vítinha,30.87,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_2KSwxn,FirstHalf,9,,94.48,31.1,0.37,0,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Brooke Norton-Cuffy,33.39,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_0QEqXT,FirstHalf,18,,95.93,30.05,0.11,0.68,Goal,True,RegularPlay,RightFoot,True,True,Vítinha,36.21,False
+m_4T3UsB,2025-11-22,Cagliari,away,against,t_3V0mmv,s_0fH8Wn,FirstHalf,23,,96.7,25.36,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Gennaro Borrelli,33.47,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_4Id8q5,FirstHalf,26,,95.93,37.51,0.35,0.85,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Lorenzo Colombo,36.67,False
+m_4T3UsB,2025-11-22,Cagliari,away,against,t_3V0mmv,s_2iqglV,FirstHalf,33,,100.73,36.29,0.19,0.54,Goal,True,FromCorner,Header,True,True,Gennaro Borrelli,35.98,False
+m_4T3UsB,2025-11-22,Cagliari,away,against,t_3V0mmv,s_0nYNqF,FirstHalf,37,,95.93,31.25,0.13,0,Miss,False,RegularPlay,Header,True,False,Sebastiano Esposito,42.7,False
+m_4T3UsB,2025-11-22,Cagliari,away,against,t_3V0mmv,s_3QYCnL,FirstHalf,40,,84.29,25.71,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Matteo Prati,43.3,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_3veHR0,FirstHalf,41,,94.48,33.62,0.38,0.9,Goal,True,RegularPlay,LeftFoot,True,True,Leo Østigard,31.18,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_4ARr8m,FirstHalf,41,,91.4,32.4,0.01,0,AttemptSaved,False,SetPiece,Header,True,False,Leo Østigard,32.02,False
+m_4T3UsB,2025-11-22,Cagliari,away,against,t_3V0mmv,s_15gDNy,FirstHalf,43,,91.3,36.44,0.12,0.64,Goal,True,RegularPlay,RightFoot,True,True,Sebastiano Esposito,36.29,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_4CO7uC,FirstHalf,45,0,92.5,32.25,0.02,0,Miss,False,SetPiece,Header,True,False,Johan Vásquez,21.06,False
+m_4T3UsB,2025-11-22,Cagliari,away,against,t_3V0mmv,s_1C1VJe,SecondHalf,48,,79.67,30.49,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Matteo Prati,36.59,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_3jMMn3,SecondHalf,49,,81.13,41.37,0.02,0.12,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Lorenzo Colombo,31.1,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_20WKOU,SecondHalf,52,,95.74,40.72,0.02,0,Miss,False,FromCorner,Header,True,False,Johan Vásquez,3.21,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_22aXbY,SecondHalf,54,,93.9,40.55,0.02,0.04,AttemptSaved,False,SetPiece,Header,True,True,Johan Vásquez,34.76,False
+m_4T3UsB,2025-11-22,Cagliari,away,against,t_3V0mmv,s_3bqMFt,SecondHalf,58,,80.35,50.17,0,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Gennaro Borrelli,32.25,False
+m_4T3UsB,2025-11-22,Cagliari,away,against,t_3V0mmv,s_3ddjvs,SecondHalf,60,,99.31,37.51,0.13,0.33,Goal,True,RegularPlay,Header,True,True,Gennaro Borrelli,35.37,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_3BfxWL,SecondHalf,83,,62.89,8.59,0.04,0.1,Goal,True,FreeKick,LeftFoot,False,True,Aarón Martín,35.68,False
+m_4T3UsB,2025-11-22,Cagliari,away,for,t_24sV8w,s_2zNXPH,SecondHalf,87,,96.61,32.02,0.07,0,Miss,False,SetPiece,Header,True,False,Valentin Carboni,2.56,False
+m_4T3UsB,2025-11-22,Cagliari,away,against,t_3V0mmv,s_3ceoTH,SecondHalf,90,1,96.12,29.04,0.02,0,Miss,False,FromCorner,Header,True,False,Yerry Mina,50.94,False
+m_4T3UsB,2025-11-22,Cagliari,away,against,t_3V0mmv,s_3oOiru,SecondHalf,90,1,97.18,47.71,0.02,0.04,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Gianluca Gaetano,34.69,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_3odEET,FirstHalf,9,,95.25,26.94,0.26,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Rafik Belghali,34.61,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_4UMu1e,FirstHalf,11,,91.1,45.47,0.04,0.31,AttemptSaved,False,RegularPlay,RightFoot,True,True,Domagoj Bradarić,37.28,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_4QwezZ,FirstHalf,13,,83.95,28.29,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Mikael Egill Ellertsson,25.53,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_4bKHhG,FirstHalf,16,,82.26,25.13,0.05,0,Miss,False,FreeKick,LeftFoot,False,False,Giovane Nascimento,35.22,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_4cl3Da,FirstHalf,21,,103.48,45.19,0.05,0.17,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Daniel Mosquera,31.1,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_3IM0gK,FirstHalf,21,,101.87,35.98,0.35,0.88,Goal,True,RegularPlay,RightFoot,True,True,Rafik Belghali,30.57,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_1j0RqY,FirstHalf,23,,96.8,46.59,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Vítinha,36.29,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_0WPEuQ,FirstHalf,24,,93.9,39.8,0.01,0,Miss,False,FromCorner,Header,True,False,Morten Thorsby,0.52,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_2SSHTM,FirstHalf,40,,96.8,30.65,0.74,0.62,Goal,True,RegularPlay,LeftFoot,True,True,Lorenzo Colombo,31.18,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_1FpKS9,FirstHalf,41,,97.67,22.25,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Daniel Mosquera,34.84,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_3rfM4r,SecondHalf,46,,86.67,33.77,0.07,0,Miss,False,RegularPlay,RightFoot,False,False,Ruslan Malinovsky,30.49,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_1hKyru,SecondHalf,53,,98.73,33.7,0.16,0,Miss,False,SetPiece,Header,True,False,Morten Thorsby,33.92,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_2YWzVJ,SecondHalf,62,,97.67,36.44,0.21,0,Post,False,SetPiece,Header,True,False,Leo Østigard,37.72,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_0d9WQd,SecondHalf,62,,102.25,37.71,0.39,0.88,Goal,True,SetPiece,Header,True,True,Morten Thorsby,36.97,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_2iYpVP,SecondHalf,65,,90.9,19.52,0.02,0.03,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Mikael Egill Ellertsson,32.25,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_2V6IJB,SecondHalf,67,,91.9,34.08,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Morten Thorsby,33.47,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_33DN2x,SecondHalf,67,,92.3,31.87,0.1,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Mikael Egill Ellertsson,33.39,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_0F2sXg,SecondHalf,68,,94.48,30.23,0.02,0.11,AttemptSaved,False,FromCorner,Header,True,True,Leo Østigard,31.56,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_1tIeIt,SecondHalf,69,,101.11,37.13,0.25,0.52,AttemptSaved,False,RegularPlay,RightFoot,True,True,Gift Orban,33.24,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_4TYagt,SecondHalf,71,,97.47,27.95,0.04,0,Miss,False,SetPiece,Header,True,False,Alessandro Marcandalli,27.11,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_387Kth,SecondHalf,74,,86.89,33.7,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Patrizio Masini,35.53,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,for,t_24sV8w,s_3zTibJ,SecondHalf,76,,86.46,31.71,0.04,0,Miss,False,SetPiece,LeftFoot,False,False,Ruslan Malinovsky,45.05,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_2AdsgN,SecondHalf,84,,102.34,39.55,0.21,0,Post,False,ThrowInSetPiece,Header,True,False,Martin Frese,35.07,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_2GYlnf,SecondHalf,84,,101.49,35.07,0.3,0,AttemptSaved,False,ThrowInSetPiece,Header,True,False,Roberto Gagliardini,35.07,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_1m9kbw,SecondHalf,84,,102.63,32.78,0.47,0,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,False,Gift Orban,33.24,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_0FYdgl,SecondHalf,84,,87.64,33.85,0.1,0,AttemptSaved,False,ThrowInSetPiece,RightFoot,False,False,Moatasem Al Musrati,33.39,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_1mNww7,SecondHalf,84,,90.8,18.81,0.02,0,Miss,False,IndividualPlay,RightFoot,True,False,Daniel Oyegoke,27.78,False
+m_3U0bCJ,2025-11-29,Hellas Verona,home,against,t_0YcbNh,s_4Wjphc,SecondHalf,89,,96.8,29.46,0.16,0.11,AttemptSaved,False,RegularPlay,Header,True,True,Giovane Nascimento,32.55,False
+m_1FSFa1,2025-12-08,Udinese,away,for,t_24sV8w,s_3oF7Wv,FirstHalf,3,,78.88,48.55,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,23.58,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_3veKK1,FirstHalf,9,,93.1,35.83,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jakub Piotrowski,35.22,False
+m_1FSFa1,2025-12-08,Udinese,away,for,t_24sV8w,s_0SDCfe,FirstHalf,13,,84.62,22.6,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Brooke Norton-Cuffy,32.63,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_071PB3,FirstHalf,18,,96.61,46.03,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Keinan Davis,37.2,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_2fJAPy,FirstHalf,25,,97.96,33.01,0.1,0,Miss,False,FromCorner,Header,True,False,Jakub Piotrowski,33.16,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_1Qvan1,FirstHalf,31,,95.25,30.29,0.04,0,Miss,False,RegularPlay,Header,True,False,Jakub Piotrowski,24.28,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_0kIFra,FirstHalf,32,,90.7,43.44,0.05,0.04,AttemptSaved,False,FastBreak,RightFoot,True,True,Jurgen Ekkelenkamp,34.46,False
+m_1FSFa1,2025-12-08,Udinese,away,for,t_24sV8w,s_2kYLwD,FirstHalf,34,,94,34,0.79,0.65,Goal,True,Penalty,LeftFoot,True,True,Ruslan Malinovsky,32.78,False
+m_1FSFa1,2025-12-08,Udinese,away,for,t_24sV8w,s_1kfq82,FirstHalf,38,,87.21,37.2,0.02,0,Miss,False,FromCorner,LeftFoot,False,False,Patrizio Masini,23.79,False
+m_1FSFa1,2025-12-08,Udinese,away,for,t_24sV8w,s_4ML1xN,FirstHalf,38,,91.7,29.38,0.04,0.29,AttemptSaved,False,FromCorner,RightFoot,True,True,Alessandro Marcandalli,31.94,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_27pVkl,FirstHalf,38,,79.67,49.47,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Oumar Solet,25.01,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_3jczCJ,FirstHalf,42,,81.81,48.27,0.01,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Jakub Piotrowski,34.23,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_2UgkvL,FirstHalf,42,,74.38,33.31,0.02,0.08,AttemptSaved,False,SetPiece,RightFoot,False,True,Rui Modesto,32.86,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_1E6DQk,FirstHalf,42,,95.25,42.18,0.08,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Nicolò Bertola,33.39,False
+m_1FSFa1,2025-12-08,Udinese,away,for,t_24sV8w,s_0A44UG,FirstHalf,43,,95.64,47.15,0.03,0.17,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,True,Morten Thorsby,34.99,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_0zsAZr,FirstHalf,45,2,95.54,33.7,0.05,0,Miss,False,ThrowInSetPiece,Header,True,False,Jakub Piotrowski,42.87,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_2lMTV0,FirstHalf,45,4,90.1,43.23,0.03,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Jakub Piotrowski,32.63,False
+m_1FSFa1,2025-12-08,Udinese,away,for,t_24sV8w,s_0dUlAJ,SecondHalf,47,,79.67,36.44,0.03,0.06,AttemptSaved,False,RegularPlay,RightFoot,False,True,Vítinha,32.7,False
+m_1FSFa1,2025-12-08,Udinese,away,for,t_24sV8w,s_3z8bcQ,SecondHalf,48,,93.8,44.56,0.05,0,Miss,False,FromCorner,LeftFoot,True,False,Patrizio Masini,35.22,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_2v3bKL,SecondHalf,49,,80.91,44.35,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Keinan Davis,40.72,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_17zr4v,SecondHalf,51,,94,23.72,0.02,0.46,AttemptSaved,False,FromCorner,LeftFoot,True,True,Nicolò Bertola,30.87,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_3wX4J5,SecondHalf,51,,100.64,46.31,0.03,0,Miss,False,FromCorner,RightFoot,True,False,Nicolò Bertola,39.88,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_3Y3FoC,SecondHalf,56,,92.7,43.86,0.06,0,Miss,False,RegularPlay,LeftFoot,True,False,Nicolò Zaniolo,27.95,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_1YvJK0,SecondHalf,60,,96.61,29.21,0.04,0,AttemptSaved,False,SetPiece,Header,True,False,Keinan Davis,33.7,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_1TyBT7,SecondHalf,65,,94.96,38.45,0.25,0.69,Goal,True,RegularPlay,LeftFoot,True,True,Jakub Piotrowski,36.21,False
+m_1FSFa1,2025-12-08,Udinese,away,for,t_24sV8w,s_1FSz5U,SecondHalf,69,,79.33,26.05,0.01,0,Miss,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,65.25,False
+m_1FSFa1,2025-12-08,Udinese,away,for,t_24sV8w,s_3HI9vG,SecondHalf,69,,101.11,28.96,0.13,0.23,AttemptSaved,False,RegularPlay,Header,True,True,Lorenzo Colombo,32.02,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_3IJw4L,SecondHalf,70,,89.6,45.12,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Oumar Solet,26.86,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_32wTQw,SecondHalf,80,,86.46,33.31,0.06,0.02,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Nicolò Zaniolo,34.08,False
+m_1FSFa1,2025-12-08,Udinese,away,for,t_24sV8w,s_2X62yH,SecondHalf,81,,90.5,30.29,0.02,0,Miss,False,RegularPlay,Header,True,False,Jeff Ekhator,46.94,False
+m_1FSFa1,2025-12-08,Udinese,away,for,t_24sV8w,s_3EyDOo,SecondHalf,83,,96.51,30.32,0.44,0.97,Goal,True,RegularPlay,LeftFoot,True,True,Brooke Norton-Cuffy,31.03,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_0847j4,SecondHalf,84,,95.74,29.55,0.04,0,Miss,False,RegularPlay,Header,True,False,Adam Buksa,28.37,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_3EaNUu,SecondHalf,85,,75.84,19.59,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Nicolò Zaniolo,34.38,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_1YZi0I,SecondHalf,90,5,86.57,36.9,0.05,0,AttemptSaved,False,ThrowInSetPiece,LeftFoot,False,False,Iker Bravo,34.84,False
+m_1FSFa1,2025-12-08,Udinese,away,against,t_2ur07g,s_1ssVcW,SecondHalf,90,5,94.58,21.76,0.04,0.25,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,True,Sandi Lovrić,31.79,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_3cYVGS,FirstHalf,2,,86.67,14.4,0.04,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Lautaro Martínez,35.45,False
+m_10dxZG,2025-12-14,Inter,home,for,t_24sV8w,s_2VNd72,FirstHalf,4,,94.1,19.73,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Brooke Norton-Cuffy,30.32,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_1HgEGX,FirstHalf,6,,91.1,18.39,0.05,0.12,Goal,True,RegularPlay,LeftFoot,True,True,Yann Aurel Bisseck,31.18,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_2qatCR,FirstHalf,20,,80.68,25.13,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Piotr Zieliński,33.47,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_2Rkd0S,FirstHalf,21,,97.38,37.13,0.08,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Manuel Akanji,34.92,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_34llSm,FirstHalf,22,,90.2,35.14,0.14,0.08,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Lautaro Martínez,34.46,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_2TwNOz,FirstHalf,24,,87.32,30.05,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Yann Aurel Bisseck,33.7,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_27rpBY,FirstHalf,24,,76.07,41.48,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Carlos Augusto,38.2,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_2CLEGG,FirstHalf,25,,83.95,23.3,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Yann Aurel Bisseck,35.22,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_18lELe,FirstHalf,32,,98.44,26,0.21,0.21,AttemptSaved,False,RegularPlay,RightFoot,True,True,Francesco Pio Esposito,32.86,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_3676F1,FirstHalf,38,,93.6,41.6,0.07,0.66,Goal,True,RegularPlay,LeftFoot,True,True,Lautaro Martínez,31.03,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_3DhAOB,SecondHalf,47,,95.74,34.38,0.12,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Lautaro Martínez,32.17,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_3z4fBX,SecondHalf,65,,88.18,41.6,0.06,0.05,AttemptSaved,False,RegularPlay,RightFoot,False,True,Lautaro Martínez,34.92,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_2A3HbK,SecondHalf,66,,86.46,32.55,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Francesco Pio Esposito,33.39,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_1Htvue,SecondHalf,66,,77.53,27.28,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Piotr Zieliński,33.24,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_1EY1rV,SecondHalf,66,,95.35,26.05,0.17,0.21,AttemptSaved,False,RegularPlay,RightFoot,True,True,Francesco Pio Esposito,33.01,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_13zkRd,SecondHalf,67,,98.82,27.11,0.04,0,Miss,False,FromCorner,Header,True,False,Yann Aurel Bisseck,30.87,False
+m_10dxZG,2025-12-14,Inter,home,for,t_24sV8w,s_18yrTH,SecondHalf,68,,97.67,35.6,0.84,0.99,Goal,True,RegularPlay,RightFoot,True,True,Vítinha,33.39,False
+m_10dxZG,2025-12-14,Inter,home,for,t_24sV8w,s_0fLsgq,SecondHalf,81,,74.26,35.14,0.03,0.01,AttemptSaved,False,FreeKick,RightFoot,False,True,Albert Grønbæk,33.7,False
+m_10dxZG,2025-12-14,Inter,home,for,t_24sV8w,s_3CmB1Z,SecondHalf,82,,77.19,30.34,0.01,0,Miss,False,FromCorner,LeftFoot,False,False,Ruslan Malinovsky,24,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_2mxTYH,SecondHalf,88,,100.92,41.37,0.06,0.47,AttemptSaved,False,FromCorner,Header,True,True,Marcus Thuram,36.44,False
+m_10dxZG,2025-12-14,Inter,home,against,t_3CPHHF,s_2WvbfB,SecondHalf,88,,87.21,36.59,0.02,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Marcus Thuram,35.68,False
+m_10dxZG,2025-12-14,Inter,home,for,t_24sV8w,s_2AgzVr,SecondHalf,90,1,92,40.05,0.03,0.01,AttemptSaved,False,RegularPlay,Header,True,True,Caleb Ekuban,33.39,False
+m_0UIIUM,2025-12-21,Atalanta,home,for,t_24sV8w,s_4Vf2ZR,FirstHalf,1,,97.86,31.41,0.1,0,Miss,False,RegularPlay,Header,True,False,Vítinha,26.29,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_4POzmW,FirstHalf,5,,76.29,32.25,0.04,0,Miss,False,FreeKick,RightFoot,False,False,Gianluca Scamacca,30.34,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_3AkBEq,FirstHalf,10,,89.8,23.23,0.06,0.06,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Charles De Ketelaere,31.79,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_0qrv23,FirstHalf,15,,75.62,41.66,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Éderson,30.87,False
+m_0UIIUM,2025-12-21,Atalanta,home,for,t_24sV8w,s_2zuOek,FirstHalf,17,,95.16,26.63,0.02,0.09,AttemptSaved,False,FromCorner,Header,True,True,Johan Vásquez,35.6,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_2GWhVX,FirstHalf,19,,89.2,39.38,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Éderson,35.91,False
+m_0UIIUM,2025-12-21,Atalanta,home,for,t_24sV8w,s_3U0mMP,FirstHalf,28,,95.45,35.45,0.05,0,Miss,False,FromCorner,Header,True,False,Caleb Ekuban,39.8,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_3bPAoY,FirstHalf,33,,91,20.85,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Yunus Musah,37.43,False
+m_0UIIUM,2025-12-21,Atalanta,home,for,t_24sV8w,s_4Z2gHN,FirstHalf,34,,93.5,49.33,0.04,0.03,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vítinha,34.38,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_4aOxEE,FirstHalf,35,,99.97,40.22,0.07,0,Miss,False,RegularPlay,Header,True,False,Sead Kolašinac,13.12,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_0aeL1N,FirstHalf,45,3,82.03,39.04,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Éderson,33.08,False
+m_0UIIUM,2025-12-21,Atalanta,home,for,t_24sV8w,s_2vGXq8,SecondHalf,46,,96.61,39.63,0.14,0,Post,False,RegularPlay,RightFoot,True,False,Vítinha,37.76,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_2YluPR,SecondHalf,49,,100.92,35.22,0.26,0.33,AttemptSaved,False,FromCorner,RightFoot,True,True,Éderson,34.23,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_27xOxa,SecondHalf,52,,90.5,38.37,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Daniel Maldini,37.51,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_00hHBd,SecondHalf,58,,99.88,37.77,0.13,0,Miss,False,RegularPlay,Header,True,False,Gianluca Scamacca,37.66,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_1SUQsJ,SecondHalf,67,,95.64,31.25,0.05,0,Miss,False,RegularPlay,Header,True,False,Gianluca Scamacca,49.05,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_3H3F0U,SecondHalf,71,,90.9,31.41,0.06,0,Miss,False,RegularPlay,LeftFoot,True,False,Charles De Ketelaere,25.53,False
+m_0UIIUM,2025-12-21,Atalanta,home,for,t_24sV8w,s_3ihHoe,SecondHalf,77,,101.4,37.36,0.46,0.73,AttemptSaved,False,FromCorner,Header,True,True,Lorenzo Colombo,36.06,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_4SklvI,SecondHalf,87,,80.57,49.26,0.02,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Nicola Zalewski,34.31,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_1QiMZ3,SecondHalf,90,0,90.6,31.18,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Lazar Samardžić,30.72,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_3JRQOP,SecondHalf,90,2,101.4,31.64,0.27,0,Miss,False,RegularPlay,Header,True,False,Nikola Krstović,19.52,False
+m_0UIIUM,2025-12-21,Atalanta,home,against,t_0r0zEG,s_2t2nMB,SecondHalf,90,4,100.54,32.7,0.2,0.66,Goal,True,FromCorner,Header,True,True,Isak Hien,34.92,False
+m_0IWt1N,2025-12-29,Roma,away,for,t_24sV8w,s_1RDRXF,FirstHalf,4,,94.68,30.42,0.04,0,Miss,False,RegularPlay,Header,True,False,Brooke Norton-Cuffy,24.14,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_0mDR8n,FirstHalf,14,,96.8,22.18,0.15,0.32,Goal,True,RegularPlay,LeftFoot,True,True,Matias Soulé,32.78,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_1tAErf,FirstHalf,17,,93.8,18.81,0.02,0.07,AttemptSaved,False,RegularPlay,RightFoot,True,True,Evan Ferguson,36.06,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_2lH34C,FirstHalf,19,,92.6,32.4,0.13,0.68,Goal,True,RegularPlay,RightFoot,True,True,Manu Koné,31.56,False
+m_0IWt1N,2025-12-29,Roma,away,for,t_24sV8w,s_3u1ZXB,FirstHalf,22,,76.97,32.02,0.04,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Aarón Martín,33.54,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_4egTzr,FirstHalf,31,,94.1,24.21,0.09,0.19,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Matias Soulé,31.48,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_1u0VRq,FirstHalf,31,,98.63,35.14,0.5,0.46,Goal,True,RegularPlay,LeftFoot,True,True,Evan Ferguson,35.22,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_2CaFHR,FirstHalf,37,,93.3,45.89,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Paulo Dybala,40.3,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_1A9zcp,FirstHalf,38,,95.35,34.08,0.18,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Manu Koné,32.7,False
+m_0IWt1N,2025-12-29,Roma,away,for,t_24sV8w,s_3Q4uve,FirstHalf,41,,90.5,45.89,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Vítinha,36.75,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_0QHxbB,FirstHalf,45,0,96.03,46.03,0.09,0.04,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Paulo Dybala,33.92,False
+m_0IWt1N,2025-12-29,Roma,away,for,t_24sV8w,s_3KbJa9,FirstHalf,45,2,100.45,34.92,0.25,0.52,AttemptSaved,False,SetPiece,Header,True,True,Leo Østigard,35.14,False
+m_0IWt1N,2025-12-29,Roma,away,for,t_24sV8w,s_4Tl3QB,SecondHalf,47,,96.32,37.71,0.05,0,Miss,False,RegularPlay,Header,True,False,Vítinha,26.69,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_2wtgVB,SecondHalf,51,,90.8,18.67,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Evan Ferguson,52.2,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_0gq5Gi,SecondHalf,56,,99.31,17.97,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Zeki Çelik,37.58,False
+m_0IWt1N,2025-12-29,Roma,away,for,t_24sV8w,s_1KUwVn,SecondHalf,62,,94.77,29.04,0.02,0,AttemptSaved,False,SetPiece,Header,True,False,Sebastian Otoa,34.99,False
+m_0IWt1N,2025-12-29,Roma,away,for,t_24sV8w,s_04A3NK,SecondHalf,62,,92,34.99,0.09,0,Miss,False,SetPiece,RightFoot,True,False,Johan Vásquez,35.83,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_3TnOJ1,SecondHalf,65,,94.19,29.46,0.02,0,AttemptSaved,False,FromCorner,Header,True,False,Mario Hermoso,34.84,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_0Ypec6,SecondHalf,65,,82.37,21.97,0.01,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Stephan El Shaarawy,36.36,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_1CM711,SecondHalf,72,,84.51,23.02,0.02,0.23,AttemptSaved,False,RegularPlay,RightFoot,False,True,Bryan Cristante,31.25,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_07fO5e,SecondHalf,73,,90.1,42.58,0.04,0,Miss,False,FromCorner,RightFoot,True,False,Stephan El Shaarawy,38.87,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_2BGFcI,SecondHalf,82,,91.7,37.51,0.05,0.36,AttemptSaved,False,RegularPlay,RightFoot,True,True,Stephan El Shaarawy,32.78,False
+m_0IWt1N,2025-12-29,Roma,away,for,t_24sV8w,s_1vSpL6,SecondHalf,83,,85.92,22.53,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Brooke Norton-Cuffy,38.2,False
+m_0IWt1N,2025-12-29,Roma,away,for,t_24sV8w,s_4Nt892,SecondHalf,86,,90.5,45.47,0.04,0,AttemptSaved,False,IndividualPlay,RightFoot,True,False,Jeff Ekhator,35.91,False
+m_0IWt1N,2025-12-29,Roma,away,for,t_24sV8w,s_44tNhP,SecondHalf,87,,93.6,37.36,0.07,0.52,Goal,True,SetPiece,RightFoot,True,True,Jeff Ekhator,35.75,False
+m_0IWt1N,2025-12-29,Roma,away,against,t_0RhqmW,s_3EPjB3,SecondHalf,90,0,91.5,20.92,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Zeki Çelik,31.94,False
+m_1Neyu8,2026-01-03,Pisa,home,for,t_24sV8w,s_0w6qcG,FirstHalf,4,,98.05,28.12,0.07,0.22,AttemptSaved,False,SetPiece,Header,True,True,Johan Vásquez,31.94,False
+m_1Neyu8,2026-01-03,Pisa,home,against,t_4bV9e3,s_3DPnQP,FirstHalf,6,,84.29,21.41,0.03,0,Miss,False,IndividualPlay,RightFoot,False,False,Mehdi Léris,39.04,False
+m_1Neyu8,2026-01-03,Pisa,home,for,t_24sV8w,s_1vMIZb,FirstHalf,8,,94.39,55.08,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Vítinha,38.45,False
+m_1Neyu8,2026-01-03,Pisa,home,for,t_24sV8w,s_2JrDKJ,FirstHalf,12,,93.2,24.7,0.13,0.61,AttemptSaved,False,FastBreak,LeftFoot,True,True,Vítinha,36.06,False
+m_1Neyu8,2026-01-03,Pisa,home,for,t_24sV8w,s_0aVddm,FirstHalf,15,,82.71,27.61,0.05,0.78,Goal,True,RegularPlay,LeftFoot,False,True,Lorenzo Colombo,37.28,False
+m_1Neyu8,2026-01-03,Pisa,home,for,t_24sV8w,s_2aAGZU,FirstHalf,19,,92.6,35.14,0.04,0,Miss,False,RegularPlay,Header,True,False,Vítinha,14.47,False
+m_1Neyu8,2026-01-03,Pisa,home,for,t_24sV8w,s_3p2AiJ,FirstHalf,27,,95.06,18.53,0.03,0,Miss,False,ThrowInSetPiece,RightFoot,True,False,Morten Frendrup,28.96,False
+m_1Neyu8,2026-01-03,Pisa,home,for,t_24sV8w,s_2ZIwXx,FirstHalf,30,,86.67,30.23,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,33.77,False
+m_1Neyu8,2026-01-03,Pisa,home,against,t_4bV9e3,s_36Sgu8,FirstHalf,31,,79.56,34.84,0.01,0,Miss,False,SetPiece,LeftFoot,False,False,Malthe Højholt,45.4,False
+m_1Neyu8,2026-01-03,Pisa,home,against,t_4bV9e3,s_1scXNU,FirstHalf,33,,98.73,30.29,0.1,0.12,AttemptSaved,False,RegularPlay,Header,True,True,Mehdi Léris,34.15,False
+m_1Neyu8,2026-01-03,Pisa,home,against,t_4bV9e3,s_3oRcC4,FirstHalf,34,,94.87,28.62,0.01,0,Miss,False,FromCorner,OtherBodyParts,True,False,Stefano Moreo,28.2,False
+m_1Neyu8,2026-01-03,Pisa,home,against,t_4bV9e3,s_1j35Xd,FirstHalf,38,,95.93,33.39,0.13,0.29,Goal,True,SetPiece,RightFoot,True,True,Mehdi Léris,33.08,False
+m_1Neyu8,2026-01-03,Pisa,home,for,t_24sV8w,s_0vgU0n,SecondHalf,56,,92.5,33.47,0.03,0.42,AttemptSaved,False,RegularPlay,Header,True,True,Morten Thorsby,30.72,False
+m_1Neyu8,2026-01-03,Pisa,home,for,t_24sV8w,s_0CRkWr,SecondHalf,59,,89.5,33.01,0.01,0,Miss,False,SetPiece,Header,True,False,Vítinha,26.94,False
+m_1Neyu8,2026-01-03,Pisa,home,against,t_4bV9e3,s_2UbdI9,SecondHalf,60,,100.73,23.3,0.03,0,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,False,Idrissa Touré,32.17,False
+m_1Neyu8,2026-01-03,Pisa,home,against,t_4bV9e3,s_2rdisk,SecondHalf,61,,91.3,33.16,0.07,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Raul Albiol,33.24,False
+m_1Neyu8,2026-01-03,Pisa,home,against,t_4bV9e3,s_0ZSoDU,SecondHalf,67,,86.57,33.85,0.04,0,AttemptSaved,False,ThrowInSetPiece,RightFoot,False,False,Idrissa Touré,35.53,False
+m_1Neyu8,2026-01-03,Pisa,home,for,t_24sV8w,s_12sa4M,SecondHalf,74,,85.49,33.77,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Ruslan Malinovsky,0.46,False
+m_1Neyu8,2026-01-03,Pisa,home,against,t_4bV9e3,s_13U3WX,SecondHalf,81,,98.25,34.23,0.13,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Gabriele Piccinini,33.47,False
+m_1Neyu8,2026-01-03,Pisa,home,against,t_4bV9e3,s_1C9SwA,SecondHalf,85,,61.24,20.43,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Antonio Caracciolo,40.22,False
+m_1Neyu8,2026-01-03,Pisa,home,for,t_24sV8w,s_2e34Lq,SecondHalf,85,,92.7,33.47,0.02,0,AttemptSaved,False,SetPiece,Header,True,False,Caleb Ekuban,34.23,False
+m_1Neyu8,2026-01-03,Pisa,home,for,t_24sV8w,s_2Fycae,SecondHalf,88,,89.4,34.99,0.01,0,AttemptSaved,False,SetPiece,Header,True,False,Leo Østigard,32.86,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_3DOAuC,FirstHalf,5,,97.09,33.77,0.07,0,Miss,False,FromCorner,Header,True,False,Strahinja Pavlović,42,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_4J6VOB,FirstHalf,7,,99.88,37.05,0.14,0.6,AttemptSaved,False,FromCorner,Header,True,True,Matteo Gabbia,35.98,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_2995jj,FirstHalf,9,,97.09,36.14,0.09,0,Miss,False,RegularPlay,Header,True,False,Strahinja Pavlović,32.02,False
+m_3gNXad,2026-01-08,Milan,away,for,t_24sV8w,s_169eP5,FirstHalf,10,,86.03,34.38,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Vítinha,34.38,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_0qC2ie,FirstHalf,16,,80.57,30.26,0.07,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Strahinja Pavlović,32.93,False
+m_3gNXad,2026-01-08,Milan,away,for,t_24sV8w,s_2zv2xJ,FirstHalf,18,,100.92,41.6,0.05,0,AttemptSaved,False,RegularPlay,Header,True,False,Vítinha,35.07,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_4MTXRN,FirstHalf,21,,89.9,43.72,0.07,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Rafael Leão,34.31,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_10YsK1,FirstHalf,21,,79.67,20.43,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Youssouf Fofana,33.7,False
+m_3gNXad,2026-01-08,Milan,away,for,t_24sV8w,s_2GR5dl,FirstHalf,23,,92.4,29.38,0.01,0.08,AttemptSaved,False,SetPiece,Header,True,True,Lorenzo Colombo,35.91,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_4EbjZf,FirstHalf,24,,85.06,33.01,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Alexis Saelemaekers,34.61,False
+m_3gNXad,2026-01-08,Milan,away,for,t_24sV8w,s_2daesc,FirstHalf,28,,98.05,33.85,0.34,0.85,Goal,True,RegularPlay,RightFoot,True,True,Lorenzo Colombo,35.45,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_0jGhEJ,FirstHalf,31,,92.3,32.4,0.01,0,Miss,False,FromCorner,Header,True,False,Matteo Gabbia,41.77,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_4KNkAw,FirstHalf,32,,86.57,41.95,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Christian Pulisic,33.77,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_1Yq3vJ,FirstHalf,33,,97.38,37.66,0.09,0,Miss,False,RegularPlay,Header,True,False,Christian Pulisic,39.88,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_47ZTD9,FirstHalf,36,,101.97,37.72,0.43,0.59,AttemptSaved,False,RegularPlay,RightFoot,True,True,Rafael Leão,35.3,False
+m_3gNXad,2026-01-08,Milan,away,for,t_24sV8w,s_2H2FPI,FirstHalf,37,,87,46.73,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Aarón Martín,39.04,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_0MQwob,FirstHalf,41,,92.5,32.02,0.03,0.02,AttemptSaved,False,RegularPlay,Header,True,True,Rafael Leão,33.31,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_1RMPrw,SecondHalf,46,,91.3,24,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Christian Pulisic,36.36,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_3dx91m,SecondHalf,53,,85.82,38.2,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Rafael Leão,34.61,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_0IAnvy,SecondHalf,53,,90.8,26.94,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Ruben Loftus-Cheek,33.85,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_0QJ565,SecondHalf,56,,93.2,20.71,0.05,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Luka Modrić,33.47,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_3PZxN9,SecondHalf,58,,96.32,50.31,0.02,0,Miss,False,RegularPlay,LeftFoot,True,False,Adrien Rabiot,8.92,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_2NnYrk,SecondHalf,58,,101.59,27.95,0.09,0,Post,False,FromCorner,Header,True,False,Matteo Gabbia,37.71,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_1nuTDx,SecondHalf,63,,82.03,43.3,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Christian Pulisic,28.71,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_1tnEkm,SecondHalf,65,,96.22,47.29,0.06,0,Miss,False,RegularPlay,LeftFoot,True,False,Davide Bartesaghi,22.95,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_46qpM1,SecondHalf,76,,96.03,35.75,0.09,0.15,AttemptSaved,False,RegularPlay,Header,True,True,Christian Pulisic,33.01,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_49LCbr,SecondHalf,79,,77.53,37.95,0.02,0.08,AttemptSaved,False,FromCorner,RightFoot,False,True,Zachary Athekame,34.99,False
+m_3gNXad,2026-01-08,Milan,away,for,t_24sV8w,s_20aAdL,SecondHalf,82,,94.68,30.05,0.04,0,Miss,False,RegularPlay,Header,True,False,Lorenzo Colombo,28.37,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_2BjlSS,SecondHalf,85,,92,25.94,0.06,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Adrien Rabiot,33.16,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_2R15vQ,SecondHalf,85,,91,35.14,0.03,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Christian Pulisic,34.99,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_0iCc2J,SecondHalf,86,,101.97,28.62,0.12,0.13,AttemptSaved,False,RegularPlay,Header,True,True,Rafael Leão,33.16,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_11pJpf,SecondHalf,87,,96.99,26.86,0.09,0.13,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Christian Pulisic,34.23,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_4Sl3ua,SecondHalf,88,,90.6,30.32,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Niclas Füllkrug,33.16,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_0ROI5j,SecondHalf,88,,93.6,30.29,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Rafael Leão,33.08,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_0r86ms,SecondHalf,90,1,93.8,24.96,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Christian Pulisic,33.24,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_2tNkM1,SecondHalf,90,2,97.18,31.41,0.07,0.62,Goal,True,FromCorner,Header,True,True,Rafael Leão,37.2,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_1P85EJ,SecondHalf,90,5,100.35,37.2,0.23,0,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,False,Niclas Füllkrug,33.08,False
+m_3gNXad,2026-01-08,Milan,away,against,t_1DYf1D,s_4AtxVd,SecondHalf,90,5,96.61,38.62,0.04,0,Miss,False,ThrowInSetPiece,Header,True,False,Strahinja Pavlović,41.77,False
+m_3gNXad,2026-01-08,Milan,away,for,t_24sV8w,s_46byfg,SecondHalf,90,9,94,34,0.79,0,Miss,False,Penalty,RightFoot,True,False,Nicolae Stanciu,34.61,False
+m_1j2eRw,2026-01-12,Cagliari,home,for,t_24sV8w,s_2M2VPn,FirstHalf,7,,95.54,43.72,0.31,0.23,Goal,True,RegularPlay,LeftFoot,True,True,Lorenzo Colombo,33.47,False
+m_1j2eRw,2026-01-12,Cagliari,home,for,t_24sV8w,s_02MiRb,FirstHalf,13,,84.29,24.07,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Vítinha,35.37,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_3Ud8XI,FirstHalf,21,,98.34,32.25,0.12,0,Miss,False,ThrowInSetPiece,Header,True,False,Michel Ndary Adopo,20.64,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_2m5Itq,FirstHalf,23,,96.89,36.29,0.11,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Michel Ndary Adopo,33.77,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_18TRqg,FirstHalf,23,,96.22,36.59,0.06,0,Miss,False,SetPiece,Header,True,False,Michel Ndary Adopo,24.28,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_3NEGTk,FirstHalf,24,,71.9,35.75,0.01,0,Miss,False,SetPiece,RightFoot,False,False,Luca Mazzitelli,25.42,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_2H6qN7,FirstHalf,24,,88.9,29.8,0.02,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Sebastiano Luperto,32.93,False
+m_1j2eRw,2026-01-12,Cagliari,home,for,t_24sV8w,s_2yTbwt,FirstHalf,31,,79.67,33.77,0.03,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Ruslan Malinovsky,33.31,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_2keuRO,FirstHalf,34,,81.7,36.52,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Semih Kiliçsoy,33.92,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_0keS9v,FirstHalf,34,,77.98,33.16,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Marco Palestra,34.08,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_1iOQIC,FirstHalf,34,,97.09,39.71,0.14,0,Miss,False,RegularPlay,RightFoot,True,False,Semih Kiliçsoy,40.64,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_3tCxK8,FirstHalf,38,,77.42,25.13,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Luca Mazzitelli,37.13,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_4LZ1nu,FirstHalf,40,,78.09,44.21,0.04,0.25,AttemptSaved,False,FreeKick,RightFoot,False,True,Sebastiano Esposito,36.36,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_2MvUgV,FirstHalf,40,,101.97,39.88,0.12,0,Miss,False,FromCorner,Header,True,False,Luca Mazzitelli,31.03,False
+m_1j2eRw,2026-01-12,Cagliari,home,for,t_24sV8w,s_2oscvw,SecondHalf,48,,82.15,46.87,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,34.84,False
+m_1j2eRw,2026-01-12,Cagliari,home,for,t_24sV8w,s_3qytsL,SecondHalf,50,,95.74,30.32,0.05,0.17,AttemptSaved,False,SetPiece,Header,True,True,Lorenzo Colombo,35.37,False
+m_1j2eRw,2026-01-12,Cagliari,home,for,t_24sV8w,s_3fyHtZ,SecondHalf,50,,102.25,41.14,0.09,0,Miss,False,SetPiece,Header,True,False,Leo Østigard,34.84,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_3OWwUq,SecondHalf,55,,92.9,41.06,0.41,0.19,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Zito Luvumbo,33.54,False
+m_1j2eRw,2026-01-12,Cagliari,home,for,t_24sV8w,s_0kgRyv,SecondHalf,58,,90.8,48.13,0.03,0.03,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,True,Lorenzo Colombo,34.46,False
+m_1j2eRw,2026-01-12,Cagliari,home,for,t_24sV8w,s_0F3F5K,SecondHalf,59,,82.82,52.27,0.03,0.01,AttemptSaved,False,FreeKick,LeftFoot,False,True,Ruslan Malinovsky,34,False
+m_1j2eRw,2026-01-12,Cagliari,home,for,t_24sV8w,s_4cW62D,SecondHalf,61,,77.87,43.16,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Lorenzo Colombo,35.45,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_1IlT0X,SecondHalf,70,,87.21,21.48,0.06,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Semih Kiliçsoy,33.01,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_3iVjwd,SecondHalf,70,,77.42,42.29,0.02,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Riyad Idrissi,31.87,False
+m_1j2eRw,2026-01-12,Cagliari,home,for,t_24sV8w,s_2OkmXF,SecondHalf,75,,80.8,26.77,0.04,0.2,Goal,True,RegularPlay,LeftFoot,False,True,Morten Frendrup,35.68,False
+m_1j2eRw,2026-01-12,Cagliari,home,for,t_24sV8w,s_3yvFJE,SecondHalf,78,,99.02,34,0.44,0.49,Goal,True,SetPiece,OtherBodyParts,True,True,Leo Østigard,34.99,False
+m_1j2eRw,2026-01-12,Cagliari,home,against,t_3V0mmv,s_1Dqfgf,SecondHalf,90,0,83.72,21.06,0.05,0,Miss,False,FreeKick,RightFoot,False,False,Matteo Prati,28.12,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_0ohpLL,FirstHalf,1,,81.02,37.51,0.01,0,AttemptSaved,False,SetPiece,LeftFoot,False,False,Adrián Bernabé,31.94,False
+m_0A3XCI,2026-01-18,Parma,away,for,t_24sV8w,s_1GW0P9,FirstHalf,4,,97.86,22.32,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Lorenzo Colombo,33.77,False
+m_0A3XCI,2026-01-18,Parma,away,for,t_24sV8w,s_09ukbv,FirstHalf,5,,98.25,37.36,0.16,0,AttemptSaved,False,IndividualPlay,RightFoot,True,False,Vítinha,35.3,False
+m_0A3XCI,2026-01-18,Parma,away,for,t_24sV8w,s_3Ogipm,FirstHalf,6,,82.37,14.26,0.01,0,Miss,False,RegularPlay,LeftFoot,False,False,Lorenzo Colombo,27.95,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_15gUu9,FirstHalf,8,,76.63,31.71,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Adrián Bernabé,33.47,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_3mjE77,FirstHalf,14,,97.96,25.59,0.01,0,AttemptSaved,False,FromCorner,Header,True,False,Mateo Pellegrino,33.08,False
+m_0A3XCI,2026-01-18,Parma,away,for,t_24sV8w,s_4dtTpf,FirstHalf,16,,91.4,30.32,0.22,0.57,AttemptSaved,False,FastBreak,RightFoot,True,True,Lorenzo Colombo,31.79,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_1Oy2dJ,FirstHalf,29,,93.5,46.59,0.04,0.11,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Adrián Bernabé,32.55,False
+m_0A3XCI,2026-01-18,Parma,away,for,t_24sV8w,s_0LyYfy,FirstHalf,31,,94.48,25.59,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Lorenzo Colombo,33.31,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_11u4SA,FirstHalf,34,,74.49,42.29,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Nahuel Estévez,31.79,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_48sLmz,FirstHalf,35,,98.63,39.55,0.04,0,AttemptSaved,False,FromCorner,Header,True,False,Alessandro Circati,35.07,False
+m_0A3XCI,2026-01-18,Parma,away,for,t_24sV8w,s_0pmFfe,FirstHalf,40,,91.1,32.86,0.02,0,Miss,False,SetPiece,Header,True,False,Stefano Sabelli,25.42,False
+m_0A3XCI,2026-01-18,Parma,away,for,t_24sV8w,s_2rKeJ7,FirstHalf,41,,98.73,30.32,0.21,0,Miss,False,RegularPlay,Header,True,False,Stefano Sabelli,43.04,False
+m_0A3XCI,2026-01-18,Parma,away,for,t_24sV8w,s_2oSJ5X,FirstHalf,45,1,82.6,50.66,0.04,0.11,AttemptSaved,False,FreeKick,RightFoot,False,True,Vítinha,36.21,False
+m_0A3XCI,2026-01-18,Parma,away,for,t_24sV8w,s_0RWItz,SecondHalf,46,,93.3,27.87,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Vítinha,65.44,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_2zvmwv,SecondHalf,54,,96.89,38.54,0.04,0,Miss,False,FromCorner,Header,True,False,Mateo Pellegrino,49.89,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_3AVuZZ,SecondHalf,57,,87.1,36.9,0.03,0,Miss,False,SetPiece,RightFoot,False,False,Sascha Britschgi,25.3,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_00StRZ,SecondHalf,68,,89.7,40.81,0.08,0.13,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Gaetano Oristanio,32.78,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_025txU,SecondHalf,69,,73.02,23.72,0.01,0,Miss,False,RegularPlay,LeftFoot,False,False,Adrián Bernabé,23.65,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_1siszD,SecondHalf,72,,76.29,43.23,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Mandela Keita,29.13,False
+m_0A3XCI,2026-01-18,Parma,away,for,t_24sV8w,s_3Nr2YZ,SecondHalf,75,,84.96,22.18,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Morten Frendrup,35.6,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_1ls2xH,SecondHalf,80,,91.5,36.36,0.01,0,Miss,False,FromCorner,Header,True,False,Milan Djuric,39.46,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_0VzEIA,SecondHalf,85,,96.12,28.03,0.09,0,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,False,Oliver Sørensen,34.08,False
+m_0A3XCI,2026-01-18,Parma,away,for,t_24sV8w,s_2FdiiV,SecondHalf,88,,96.89,44.42,0.07,0.27,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Lorenzo Colombo,33.85,False
+m_0A3XCI,2026-01-18,Parma,away,against,t_2QjZae,s_1fullV,SecondHalf,90,0,77.08,20.15,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Sascha Britschgi,25.13,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_40FuPe,FirstHalf,3,,87.64,47.71,0.03,0.11,AttemptSaved,False,SetPiece,LeftFoot,False,True,Charalambos Lykogiannis,35.83,False
+m_0J7cAi,2026-01-25,Bologna,home,for,t_24sV8w,s_29fFFE,FirstHalf,17,,96.89,30.33,0.15,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jeff Ekhator,33.85,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_3pYdur,FirstHalf,22,,100.45,40.72,0.21,0,Miss,False,RegularPlay,Header,True,False,Lewis Ferguson,20.5,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_3dnhp9,FirstHalf,24,,87,48.55,0.03,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Benja Domínguez,33.01,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_43D9cW,FirstHalf,32,,89.9,54.02,0.01,0,Miss,False,ThrowInSetPiece,RightFoot,True,False,Remo Freuler,0.13,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_30w1F3,FirstHalf,34,,91.4,22.88,0.04,0.02,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Jonathan Rowe,34.38,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_1xCdTZ,FirstHalf,35,,80.8,36.75,0.04,0.01,Goal,True,RegularPlay,RightFoot,False,True,Lewis Ferguson,34.46,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_2WJoXV,FirstHalf,36,,87.21,32.4,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Jonathan Rowe,33.92,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_2IDH0B,FirstHalf,41,,96.32,21.97,0.02,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Ciro Immobile,33.16,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_3p9ouc,FirstHalf,42,,81.13,51.71,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Charalambos Lykogiannis,33.31,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_3wT0E3,FirstHalf,43,,83.05,48.55,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Ciro Immobile,27.36,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_24sV8w,s_3x2OzC,SecondHalf,47,,101.68,30.490000000000002,0,,OwnGoal,True,RegularPlay,RightFoot,True,True,Sebastian Otoa,32.78,True
+m_0J7cAi,2026-01-25,Bologna,home,for,t_24sV8w,s_1xQKY7,SecondHalf,53,,96.22,35.6,0.05,0.31,AttemptSaved,False,FromCorner,Header,True,True,Sebastian Otoa,31.79,False
+m_0J7cAi,2026-01-25,Bologna,home,for,t_24sV8w,s_2Uzwqa,SecondHalf,62,,78.88,20.85,0.04,0.11,Goal,True,FreeKick,LeftFoot,False,True,Ruslan Malinovsky,35.75,False
+m_0J7cAi,2026-01-25,Bologna,home,for,t_24sV8w,s_3kU8oZ,SecondHalf,67,,96.61,38.79,0.14,0,Miss,False,RegularPlay,RightFoot,True,False,Vítinha,25.71,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_207jdI,SecondHalf,71,,100.16,17.13,0.01,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Jonathan Rowe,30.34,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_3RNCX8,SecondHalf,72,,90.8,25.3,0.03,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Lewis Ferguson,33.24,False
+m_0J7cAi,2026-01-25,Bologna,home,for,t_24sV8w,s_03owFX,SecondHalf,78,,97.18,40.72,0.06,0.9,Goal,True,ThrowInSetPiece,RightFoot,True,True,Caleb Ekuban,30.87,False
+m_0J7cAi,2026-01-25,Bologna,home,against,t_2O0E6I,s_2P741c,SecondHalf,84,,95.54,34.38,0.07,0,Miss,False,SetPiece,Header,True,False,Torbjørn Heggem,46.94,False
+m_0J7cAi,2026-01-25,Bologna,home,for,t_24sV8w,s_0S1vz8,SecondHalf,86,,81.47,25.94,0.03,0.2,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Ruslan Malinovsky,35.53,False
+m_0J7cAi,2026-01-25,Bologna,home,for,t_24sV8w,s_00jAHR,SecondHalf,90,1,83.16,20.43,0.03,0.18,Goal,True,RegularPlay,LeftFoot,False,True,Junior Messias,36.75,False
+m_0J7cAi,2026-01-25,Bologna,home,for,t_24sV8w,s_36lAnM,SecondHalf,90,3,88.29,43.16,0.04,0.29,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Junior Messias,37.51,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_3lkZI3,FirstHalf,6,,81.13,22.39,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Toma Bašić,26,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_4ZuTzY,FirstHalf,12,,85.92,20.57,0.04,0.05,AttemptSaved,False,RegularPlay,RightFoot,False,True,Morten Frendrup,31.41,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_4ExgIf,FirstHalf,15,,73.93,41.31,0.01,0,AttemptSaved,False,IndividualPlay,RightFoot,False,False,Danilo Cataldi,34.38,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_0bn9Iq,FirstHalf,19,,93.7,47.5,0.03,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Lorenzo Colombo,37.36,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_2aivie,FirstHalf,25,,100.07,40.39,0.08,0,AttemptSaved,False,RegularPlay,Header,True,False,Vítinha,35.45,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_4Kogg4,FirstHalf,25,,97.18,42.29,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Vítinha,34.92,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_4Asr2l,FirstHalf,26,,97.18,42.58,0.01,0,AttemptSaved,False,FromCorner,Header,True,False,Johan Vásquez,36.67,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_4e0v7v,FirstHalf,35,,100.73,37.7,0.25,0.2,AttemptSaved,False,RegularPlay,Header,True,True,Vítinha,35.14,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_17jpHm,FirstHalf,37,,86.14,41.71,0.05,0,AttemptSaved,False,SetPiece,LeftFoot,False,False,Ruslan Malinovsky,31.33,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_0IAGVG,FirstHalf,37,,86.89,28.79,0.02,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Lorenzo Colombo,33.85,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_0dfm8n,FirstHalf,40,,95.64,37.68,0.04,0,Miss,False,RegularPlay,Header,True,False,Adam Marušić,33.39,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_2TQ96v,FirstHalf,44,,89.9,23.3,0.03,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Toma Bašić,34.69,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_36Z1Vb,FirstHalf,45,0,95.54,42.06,0.1,0,Miss,False,RegularPlay,RightFoot,True,False,Daniel Maldini,0.98,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_2kp7JU,FirstHalf,45,1,79.22,44.14,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Pedro Rodriguez,26.57,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_1P1fmw,SecondHalf,48,,77.3,20.85,0.02,0.08,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Gustav Isaksen,30.57,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_3O0pGR,SecondHalf,50,,85.28,46.87,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Kenneth Taylor,35.14,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_059SBw,SecondHalf,56,,94,34,0.79,0.8,Goal,True,Penalty,RightFoot,True,True,Pedro Rodriguez,37.05,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_1mnh0L,SecondHalf,62,,92.5,30.22,0.07,0.75,Goal,True,RegularPlay,RightFoot,True,True,Kenneth Taylor,37.05,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_2v6vD2,SecondHalf,64,,93.2,40.89,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Mikael Egill Ellertsson,35.68,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_2b7vcK,SecondHalf,64,,79.89,39.88,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,35.37,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_104Y2b,SecondHalf,67,,94,34,0.79,0.71,Goal,True,Penalty,LeftFoot,True,True,Ruslan Malinovsky,36.97,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_3TroGZ,SecondHalf,72,,83.16,25.94,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Toma Bašić,39.29,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_1jp1J3,SecondHalf,75,,101.4,37.73,0.15,0.92,Goal,True,FromCorner,RightFoot,True,True,Vítinha,35.75,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_2iOzca,SecondHalf,83,,87.1,35.6,0.03,0,Miss,False,IndividualPlay,LeftFoot,False,False,Maxwel Cornet,42.35,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_2rnTBp,SecondHalf,85,,79.56,40.89,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,26,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_3V2o8n,SecondHalf,87,,92,21.83,0.05,0,AttemptSaved,False,IndividualPlay,LeftFoot,True,False,Junior Messias,33.77,False
+m_3v2B7M,2026-01-30,Lazio,away,for,t_24sV8w,s_3iLBnB,SecondHalf,87,,79.33,36.44,0.04,0,Miss,False,IndividualPlay,LeftFoot,False,False,Morten Frendrup,33.77,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_09hcfU,SecondHalf,88,,81.7,39.38,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Toma Bašić,34.92,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_19pwHA,SecondHalf,90,5,97.67,36.29,0.12,0,AttemptSaved,False,RegularPlay,Header,True,False,Petar Ratkov,35.91,False
+m_3v2B7M,2026-01-30,Lazio,away,against,t_0KBH0z,s_2mlg2O,SecondHalf,90,10,94,34,0.79,0.95,Goal,True,Penalty,RightFoot,True,True,Danilo Cataldi,37.36,False
+m_3ilSHS,2026-02-07,Napoli,home,for,t_24sV8w,s_12HSYu,FirstHalf,3,,94,34,0.79,0.73,Goal,True,Penalty,LeftFoot,True,True,Ruslan Malinovsky,34.38,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_3hE2wy,FirstHalf,12,,98.82,17.97,0.02,0.16,AttemptSaved,False,FastBreak,RightFoot,True,True,Rasmus Højlund,30.8,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_1RkpHa,FirstHalf,13,,91.9,31.71,0.16,0,Miss,False,RegularPlay,RightFoot,True,False,Scott McTominay,33.92,False
+m_3ilSHS,2026-02-07,Napoli,home,for,t_24sV8w,s_1AeCYd,FirstHalf,16,,91.6,27.78,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Vítinha,34.61,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_0yf31K,FirstHalf,18,,98.54,38.62,0.06,0,Miss,False,FromCorner,Header,True,False,Scott McTominay,26.86,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_2jjtFM,FirstHalf,20,,91.3,23.44,0.11,0.31,AttemptSaved,False,RegularPlay,RightFoot,True,True,Scott McTominay,35.75,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_0n8TOC,FirstHalf,20,,97.18,37.2,0.72,0.99,Goal,True,RegularPlay,LeftFoot,True,True,Rasmus Højlund,35.91,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_0Rt7P0,FirstHalf,21,,75.16,27.61,0.02,0.03,Goal,True,RegularPlay,RightFoot,False,True,Scott McTominay,37.2,False
+m_3ilSHS,2026-02-07,Napoli,home,for,t_24sV8w,s_3aOpaX,FirstHalf,26,,79.78,35.83,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Lorenzo Colombo,27.11,False
+m_3ilSHS,2026-02-07,Napoli,home,for,t_24sV8w,s_0Wo7VG,FirstHalf,28,,100.45,37.13,0.21,0,Miss,False,SetPiece,LeftFoot,True,False,Lorenzo Colombo,21.41,False
+m_3ilSHS,2026-02-07,Napoli,home,for,t_24sV8w,s_3mtDRF,FirstHalf,31,,81.02,35.98,0.02,0,Miss,False,FromCorner,LeftFoot,False,False,Ruslan Malinovsky,35.22,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_0lVJBF,FirstHalf,35,,86.14,33.01,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Scott McTominay,33.31,False
+m_3ilSHS,2026-02-07,Napoli,home,for,t_24sV8w,s_1jn2Wd,FirstHalf,40,,75.73,38.79,0.02,0.06,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Ruslan Malinovsky,32.7,False
+m_3ilSHS,2026-02-07,Napoli,home,for,t_24sV8w,s_4I5JTa,FirstHalf,45,2,81.25,19.02,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Brooke Norton-Cuffy,34.99,False
+m_3ilSHS,2026-02-07,Napoli,home,for,t_24sV8w,s_20dCjN,SecondHalf,57,,91.2,44.14,0.13,0.69,Goal,True,RegularPlay,LeftFoot,True,True,Lorenzo Colombo,31.03,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_1XWuMZ,SecondHalf,61,,92.2,41.48,0.11,0,Miss,False,FastBreak,RightFoot,True,False,Leonardo Spinazzola,2.95,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_0szGPQ,SecondHalf,63,,96.89,30.33,0.36,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Miguel Gutiérrez,36.97,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_3Q2sax,SecondHalf,63,,85.92,33.01,0.07,0,Miss,False,FastBreak,RightFoot,False,False,Stanislav Lobotka,32.93,False
+m_3ilSHS,2026-02-07,Napoli,home,for,t_24sV8w,s_4Vl3JF,SecondHalf,66,,86.57,22.6,0.02,0,Miss,False,ThrowInSetPiece,LeftFoot,False,False,Ruslan Malinovsky,44.35,False
+m_3ilSHS,2026-02-07,Napoli,home,for,t_24sV8w,s_1B1ds5,SecondHalf,70,,91.3,14.96,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Vítinha,29.13,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_31ZMrL,SecondHalf,73,,86.89,24,0.06,0,Miss,False,RegularPlay,RightFoot,False,False,Leonardo Spinazzola,46.66,False
+m_3ilSHS,2026-02-07,Napoli,home,for,t_24sV8w,s_3zrT7Q,SecondHalf,77,,85.28,47.43,0.02,0,Miss,False,SetPiece,RightFoot,False,False,Mikael Egill Ellertsson,28.71,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_1Fp1i7,SecondHalf,81,,95.74,24.9,0.03,0,Miss,False,SetPiece,Header,True,False,Antonio Vergara,17.2,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_3LkdUu,SecondHalf,90,2,83.95,24,0.02,0,Miss,False,FromCorner,LeftFoot,False,False,Miguel Gutiérrez,15.8,False
+m_3ilSHS,2026-02-07,Napoli,home,against,t_2toJRF,s_0WQFW5,SecondHalf,90,5,94,34,0.79,0.76,Goal,True,Penalty,LeftFoot,True,True,Rasmus Højlund,32.55,False
+m_3ilSHS,2026-02-07,Napoli,home,for,t_24sV8w,s_3m3Kv5,SecondHalf,90,8,92.4,45.4,0.02,0,Miss,False,RegularPlay,Header,True,False,Junior Messias,30.22,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_4JiUwZ,FirstHalf,6,,98.54,30.23,0.13,0.2,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jamie Vardy,34,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_4KNmBp,FirstHalf,9,,81.58,31.79,0.03,0.08,AttemptSaved,False,SetPiece,LeftFoot,False,True,Junior Messias,35.22,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_1KLqth,FirstHalf,9,,99.59,36.67,0.13,0,Miss,False,FromCorner,Header,True,False,Johan Vásquez,25.42,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_3GrVho,FirstHalf,10,,82.03,47.57,0.03,0.06,AttemptSaved,False,RegularPlay,RightFoot,False,True,Vítinha,31.87,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_2nb18a,FirstHalf,12,,86.89,30.34,0.04,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Vítinha,34.92,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_0sUfRa,FirstHalf,28,,98.73,29.04,0.08,0.62,AttemptSaved,False,RegularPlay,Header,True,True,Milan Djuric,31.03,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_2QtqNO,FirstHalf,30,,87.75,40.97,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Vítinha,32.93,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_0Ycxlj,FirstHalf,30,,95.45,25.48,0.1,0.45,AttemptSaved,False,RegularPlay,RightFoot,True,True,Brooke Norton-Cuffy,36.36,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_0LZeD8,FirstHalf,32,,97.96,30.32,0.08,0,AttemptSaved,False,SetPiece,Header,True,False,Morten Thorsby,37.13,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_1ICak4,FirstHalf,32,,94.77,39.97,0.06,0,Miss,False,SetPiece,LeftFoot,True,False,Jamie Vardy,22.46,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_4YiSEA,FirstHalf,34,,98.25,36.14,0.16,0.7,AttemptSaved,False,SetPiece,RightFoot,True,True,Federico Baschirotto,32.78,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_4KhhNC,FirstHalf,35,,80.35,37.05,0.02,0.01,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Lorenzo Colombo,34,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_3KJvvT,FirstHalf,36,,79.22,37.2,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Martín Payero,34.84,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_2sEzRs,FirstHalf,36,,88.6,29.55,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Alessio Zerbin,35.14,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_1jgoIX,FirstHalf,39,,95.54,37.68,0.02,0,Miss,False,RegularPlay,OtherBodyParts,True,False,Lorenzo Colombo,32.78,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_01ETRV,FirstHalf,43,,96.8,32.7,0.08,0,Miss,False,FromCorner,RightFoot,True,False,Milan Djuric,43.16,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_0Qc0jl,FirstHalf,45,0,83.61,42.99,0.02,0,Miss,False,FromCorner,LeftFoot,False,False,Mikael Egill Ellertsson,28.71,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_1aD0cN,SecondHalf,47,,97.67,32.02,0.09,0.33,AttemptSaved,False,FromCorner,Header,True,True,Morten Thorsby,35.45,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_2fZuVn,SecondHalf,48,,96.03,30.22,0.16,0,Miss,False,RegularPlay,LeftFoot,True,False,Lorenzo Colombo,68,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_295Qkg,SecondHalf,50,,90.7,44.56,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Junior Messias,32.7,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_0inYRK,SecondHalf,52,,93.2,33.7,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Vítinha,36.44,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_2l0ZHF,SecondHalf,53,,92.5,25.24,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Junior Messias,28.96,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_0XRvCx,SecondHalf,57,,98.05,29.72,0.07,0,Miss,False,RegularPlay,Header,True,False,Milan Djuric,39.04,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_4DvOXA,SecondHalf,63,,100.83,46.87,0.06,0,Miss,False,RegularPlay,LeftFoot,True,False,Caleb Ekuban,39.88,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_1gNJGw,SecondHalf,65,,87.64,33.7,0.11,0.16,AttemptSaved,False,RegularPlay,RightFoot,False,True,Alberto Grassi,33.31,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_2XXKg3,SecondHalf,65,,102.63,32.32,0.49,0.64,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Federico Bonazzoli,32.93,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_43g3RG,SecondHalf,67,,92.7,37.7,0.11,0.07,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Morten Thorsby,34.31,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_2X7PMi,SecondHalf,74,,77.19,29.88,0.02,0,AttemptSaved,False,IndividualPlay,LeftFoot,False,False,Federico Bonazzoli,34.23,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_1TnKkY,SecondHalf,74,,76.52,32.86,0.01,0,AttemptSaved,False,IndividualPlay,LeftFoot,False,False,Youssef Maleh,33.7,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_3waQ5X,SecondHalf,75,,93.9,45.47,0.04,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Jeff Ekhator,35.83,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_47DkjO,SecondHalf,78,,94.29,45.19,0.04,0.12,AttemptSaved,False,SetPiece,LeftFoot,True,True,Youssef Maleh,32.09,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_4P0r2z,SecondHalf,79,,92.2,39.63,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Caleb Ekuban,33.92,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_22NdZF,SecondHalf,81,,98.73,38.54,0.21,0.72,AttemptSaved,False,FromCorner,Header,True,True,Leo Østigard,36.97,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_2pbCTj,SecondHalf,90,2,94.39,29.88,0.11,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Amorim,35.53,False
+m_4EqFOr,2026-02-15,Cremonese,away,for,t_24sV8w,s_1uckkq,SecondHalf,90,2,97.76,34.84,0.1,0,Miss,False,FromCorner,Header,True,False,Caleb Ekuban,34.61,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_0CS5UI,SecondHalf,90,4,86.67,21.83,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Federico Bonazzoli,34,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_2kpWUB,SecondHalf,90,4,93.6,35.22,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Federico Bonazzoli,34.69,False
+m_4EqFOr,2026-02-15,Cremonese,away,against,t_03WIaG,s_1DVG0O,SecondHalf,90,4,98.73,34.53,0.17,0,Miss,False,RegularPlay,Header,True,False,Federico Bonazzoli,32.02,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_3w5uQw,FirstHalf,4,,91.2,16.15,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Mikael Egill Ellertsson,33.85,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_2aVgZl,FirstHalf,5,,90.9,37.51,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Lorenzo Colombo,33.62,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_0NTdqm,FirstHalf,21,,93.1,19.45,0.02,0.03,AttemptSaved,False,RegularPlay,RightFoot,True,True,Caleb Ekuban,33.24,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_4bM9zt,FirstHalf,21,,94.68,37.72,0.13,0.89,Goal,True,RegularPlay,RightFoot,True,True,Brooke Norton-Cuffy,36.52,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_184WKo,FirstHalf,32,,83.84,16.71,0.04,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Ruslan Malinovsky,34.53,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_4BT9uo,FirstHalf,33,,97.47,27.61,0.11,0,Miss,False,SetPiece,Header,True,False,Johan Vásquez,26.23,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_15ZNwE,FirstHalf,33,,96.32,28.12,0.05,0,AttemptSaved,False,SetPiece,Header,True,False,Johan Vásquez,35.22,False
+m_1FY0bQ,2026-02-22,Torino,home,against,t_1fXtzU,s_01riJ0,FirstHalf,35,,83.95,44.56,0.02,0.05,AttemptSaved,False,SetPiece,LeftFoot,False,True,Rafael Obrador,32.63,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_0N1vFJ,FirstHalf,40,,92.2,23.02,0.09,0.07,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Tommaso Baldanzi,34,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_0of0lU,FirstHalf,40,,100.35,37.05,0.83,0.99,Goal,True,RegularPlay,LeftFoot,True,True,Caleb Ekuban,37.2,False
+m_1FY0bQ,2026-02-22,Torino,home,against,t_1fXtzU,s_47hiuW,FirstHalf,42,,100.83,39.12,0.15,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Sandro Kulenović,36.52,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_1Ct2FD,SecondHalf,48,,83.5,49.61,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Brooke Norton-Cuffy,33.7,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_2OMi45,SecondHalf,50,,101.49,42.18,0.06,0,Miss,False,ThrowInSetPiece,RightFoot,True,False,Caleb Ekuban,37.78,False
+m_1FY0bQ,2026-02-22,Torino,home,against,t_1fXtzU,s_3ZVKZV,SecondHalf,54,,92.2,45.4,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Gvidas Gineitis,28.37,False
+m_1FY0bQ,2026-02-22,Torino,home,against,t_1fXtzU,s_3ur6eu,SecondHalf,56,,87.32,21.55,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Matteo Prati,25.82,False
+m_1FY0bQ,2026-02-22,Torino,home,against,t_1fXtzU,s_0Yy05V,SecondHalf,61,,92.2,36.06,0.02,0.02,AttemptSaved,False,FromCorner,Header,True,True,Duván Zapata,34.53,False
+m_1FY0bQ,2026-02-22,Torino,home,against,t_1fXtzU,s_1vmFe3,SecondHalf,68,,92.2,37.51,0.46,0,AttemptSaved,False,RegularPlay,RightFoot,True,True,Duván Zapata,36.29,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_20Qtea,SecondHalf,70,,95.25,42.06,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Brooke Norton-Cuffy,35.6,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_1OgTbj,SecondHalf,72,,89.1,25.53,0.09,0,Miss,False,RegularPlay,RightFoot,True,False,Jeff Ekhator,28.54,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_2gxcW9,SecondHalf,80,,90.4,48.84,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Mikael Egill Ellertsson,39.04,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_49InuM,SecondHalf,83,,96.61,39.04,0.27,0.76,Goal,True,RegularPlay,LeftFoot,True,True,Junior Messias,30.95,False
+m_1FY0bQ,2026-02-22,Torino,home,for,t_24sV8w,s_4aNCrc,SecondHalf,88,,79.67,39.46,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Jean Onana,43.37,False
+m_1FY0bQ,2026-02-22,Torino,home,against,t_1fXtzU,s_29tdAj,SecondHalf,90,0,82.71,35.37,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Matteo Prati,41.14,False
+m_1VTgey,2026-02-28,Inter,away,for,t_24sV8w,s_4gb3ld,FirstHalf,2,,77.87,31.41,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Lorenzo Colombo,41.31,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_0Dahn9,FirstHalf,3,,83.61,30.29,0.04,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Nicolò Barella,34.38,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_0FGtTq,FirstHalf,7,,97.38,29.46,0.04,0.21,AttemptSaved,False,FromCorner,Header,True,True,Stefan de Vrij,35.14,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_38bUI3,FirstHalf,13,,96.89,34.84,0.07,0,Miss,False,FromCorner,Header,True,False,Manuel Akanji,37.28,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_2wpxvp,FirstHalf,17,,90.4,28.62,0.04,0.43,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Ange-Yoan Bonny,31.25,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_0Z5XmY,FirstHalf,18,,90.6,40.72,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Marcus Thuram,37.2,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_0z71jd,FirstHalf,27,,77.98,31.1,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Henrikh Mkhitaryan,34.69,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_0jDVlF,FirstHalf,30,,95.06,32.7,0.06,0.55,AttemptSaved,False,FastBreak,Header,True,True,Ange-Yoan Bonny,36.97,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_05zUzn,FirstHalf,31,,99.88,47.08,0.07,0.41,Goal,True,RegularPlay,LeftFoot,True,True,Federico Dimarco,30.87,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_4WUr9L,FirstHalf,33,,96.8,33.01,0.25,0,Miss,False,RegularPlay,Header,True,False,Nicolò Barella,33.92,False
+m_1VTgey,2026-02-28,Inter,away,for,t_24sV8w,s_3I8qVi,FirstHalf,35,,95.16,21.97,0.05,0.08,AttemptSaved,False,RegularPlay,RightFoot,True,True,Mikael Egill Ellertsson,31.79,False
+m_1VTgey,2026-02-28,Inter,away,for,t_24sV8w,s_2FJxFf,SecondHalf,58,,82.48,34.53,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Vítinha,36.36,False
+m_1VTgey,2026-02-28,Inter,away,for,t_24sV8w,s_233W7R,SecondHalf,62,,95.64,29.97,0.05,0,Miss,False,RegularPlay,Header,True,False,Mikael Egill Ellertsson,33.54,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_3bpSX4,SecondHalf,69,,93.1,19.02,0.04,0.16,AttemptSaved,False,RegularPlay,RightFoot,True,True,Luis Henrique,32.7,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_2xFVOQ,SecondHalf,70,,94,34,0.79,0.7,Goal,True,Penalty,RightFoot,True,True,Hakan Çalhanoglu,31.18,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_4Kop27,SecondHalf,78,,92.2,24.07,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Andy Diouf,32.47,False
+m_1VTgey,2026-02-28,Inter,away,for,t_24sV8w,s_3gIf0l,SecondHalf,80,,94,27.78,0.03,0,Miss,False,SetPiece,Header,True,False,Mikael Egill Ellertsson,28.12,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_26YyOF,SecondHalf,87,,90.1,37.95,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Andy Diouf,34.15,False
+m_1VTgey,2026-02-28,Inter,away,against,t_3CPHHF,s_4DfeRH,SecondHalf,87,,91.1,22.88,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Luis Henrique,31.64,False
+m_1VTgey,2026-02-28,Inter,away,for,t_24sV8w,s_39Rmnc,SecondHalf,90,2,71.45,42.52,0.02,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Leo Østigard,34,False
+m_3YCcyh,2026-03-08,Roma,home,against,t_0RhqmW,s_1DsFJA,FirstHalf,21,,89.5,36.59,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Donyell Malen,33.08,False
+m_3YCcyh,2026-03-08,Roma,home,for,t_24sV8w,s_3os4G9,FirstHalf,24,,91,32.02,0.11,0.08,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,True,Junior Messias,33.7,False
+m_3YCcyh,2026-03-08,Roma,home,for,t_24sV8w,s_4aYhUJ,FirstHalf,27,,81.7,34.08,0.02,0,Miss,False,SetPiece,LeftFoot,False,False,Patrizio Masini,43.65,False
+m_3YCcyh,2026-03-08,Roma,home,against,t_0RhqmW,s_3s1IEW,FirstHalf,35,,98.73,21.55,0.01,0,Miss,False,RegularPlay,Header,True,False,Devyne Rensch,24.84,False
+m_3YCcyh,2026-03-08,Roma,home,for,t_24sV8w,s_45Ka9h,FirstHalf,44,,74.83,37.36,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Junior Messias,42.29,False
+m_3YCcyh,2026-03-08,Roma,home,for,t_24sV8w,s_41hfio,FirstHalf,45,0,94.77,33.85,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Caleb Ekuban,32.78,False
+m_3YCcyh,2026-03-08,Roma,home,for,t_24sV8w,s_39Uf29,SecondHalf,52,,94,34,0.79,0.95,Goal,True,Penalty,LeftFoot,True,True,Junior Messias,33.62,False
+m_3YCcyh,2026-03-08,Roma,home,for,t_24sV8w,s_0AkQGk,SecondHalf,53,,92.5,29.88,0.14,0,Miss,False,FastBreak,LeftFoot,True,False,Caleb Ekuban,43.65,False
+m_3YCcyh,2026-03-08,Roma,home,against,t_0RhqmW,s_48axxr,SecondHalf,55,,97.09,30.32,0.04,0,AttemptSaved,False,FromCorner,Header,True,False,Gianluca Mancini,31.71,False
+m_3YCcyh,2026-03-08,Roma,home,against,t_0RhqmW,s_1HzdWQ,SecondHalf,55,,97.18,33.7,0.08,0.81,Goal,True,FromCorner,Header,True,True,Evan N'Dicka,36.14,False
+m_3YCcyh,2026-03-08,Roma,home,against,t_0RhqmW,s_42N6Gf,SecondHalf,61,,96.89,35.3,0.08,0,Miss,False,RegularPlay,Header,True,False,Donyell Malen,33.31,False
+m_3YCcyh,2026-03-08,Roma,home,for,t_24sV8w,s_4LVdwo,SecondHalf,70,,92.9,44.28,0.05,0,Miss,False,FromCorner,LeftFoot,True,False,Mikael Egill Ellertsson,41.89,False
+m_3YCcyh,2026-03-08,Roma,home,against,t_0RhqmW,s_1qBQCF,SecondHalf,74,,85.92,32.17,0.02,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Manu Koné,33.54,False
+m_3YCcyh,2026-03-08,Roma,home,for,t_24sV8w,s_2kKK13,SecondHalf,76,,80.01,25.48,0.01,0,AttemptSaved,False,IndividualPlay,LeftFoot,False,False,Lorenzo Colombo,34.76,False
+m_3YCcyh,2026-03-08,Roma,home,for,t_24sV8w,s_0hOQN9,SecondHalf,77,,92.9,24.35,0.03,0.53,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Lorenzo Colombo,30.57,False
+m_3YCcyh,2026-03-08,Roma,home,for,t_24sV8w,s_16LfUl,SecondHalf,80,,102.25,33.24,0.96,0.99,Goal,True,ThrowInSetPiece,RightFoot,True,True,Vítinha,33.77,False
+m_3YCcyh,2026-03-08,Roma,home,against,t_0RhqmW,s_0x6noJ,SecondHalf,90,0,89.7,30.65,0.03,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Bryan Cristante,32.55,False
+m_3YCcyh,2026-03-08,Roma,home,for,t_24sV8w,s_4Ei8V2,SecondHalf,90,1,97.18,28.96,0.56,0.98,AttemptSaved,False,FastBreak,LeftFoot,True,True,Ruslan Malinovsky,31.1,False
+m_3YCcyh,2026-03-08,Roma,home,against,t_0RhqmW,s_2ZbgbI,SecondHalf,90,4,97.47,27.45,0.04,0,AttemptSaved,False,RegularPlay,Header,True,False,Bryan Cristante,32.09,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,for,t_24sV8w,s_2TN1xo,FirstHalf,8,,92.7,27.45,0.15,0.23,AttemptSaved,False,RegularPlay,RightFoot,True,True,Caleb Ekuban,33.24,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,for,t_24sV8w,s_4IRA7R,FirstHalf,10,,94.58,39.12,0.03,0,Miss,False,ThrowInSetPiece,Header,True,False,Lorenzo Colombo,41.31,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,against,t_0YcbNh,s_3qt7gL,FirstHalf,12,,86.46,21.83,0.02,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Kieron Bowie,33.31,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,for,t_24sV8w,s_3rR60u,FirstHalf,15,,76.52,42.58,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Junior Messias,33.16,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,for,t_24sV8w,s_3KNS0h,FirstHalf,33,,80.68,33.01,0.01,0,AttemptSaved,False,IndividualPlay,LeftFoot,False,False,Junior Messias,31.41,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,against,t_0YcbNh,s_20aqFT,FirstHalf,34,,83.84,19.3,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Kieron Bowie,36.21,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,against,t_0YcbNh,s_3p37xR,FirstHalf,43,,83.61,30.49,0.03,0,Miss,False,ThrowInSetPiece,RightFoot,False,False,Jean-Daniel Akpa-Akpro,42.06,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,for,t_24sV8w,s_1X6PeU,FirstHalf,45,3,78.88,18.95,0.03,0,Miss,False,FreeKick,LeftFoot,False,False,Ruslan Malinovsky,37.13,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,against,t_0YcbNh,s_04R2eA,SecondHalf,49,,75.73,44.56,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Gift Orban,30.34,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,against,t_0YcbNh,s_1lmdoZ,SecondHalf,49,,93.3,45.75,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Abdou Harroui,39.29,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,for,t_24sV8w,s_01myGz,SecondHalf,52,,92.3,41.31,0.16,0,Miss,False,RegularPlay,RightFoot,True,False,Stefano Sabelli,28.71,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,for,t_24sV8w,s_29xWDE,SecondHalf,57,,96.03,29.38,0.03,0,AttemptSaved,False,SetPiece,OtherBodyParts,True,False,Lorenzo Colombo,36.14,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,for,t_24sV8w,s_4C5ONR,SecondHalf,61,,74.49,28.79,0.02,0.01,Goal,True,RegularPlay,RightFoot,False,True,Vítinha,33.85,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,against,t_0YcbNh,s_1LjHYU,SecondHalf,70,,97.38,30.8,0.07,0,Miss,False,FromCorner,Header,True,False,Nicolás Valentini,27.36,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,for,t_24sV8w,s_0Z530y,SecondHalf,72,,91.7,43.16,0.04,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Vítinha,33.54,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,against,t_0YcbNh,s_10f5KD,SecondHalf,76,,96.89,37.71,0.06,0,AttemptSaved,False,RegularPlay,Header,True,False,Gift Orban,35.45,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,for,t_24sV8w,s_3SQS3F,SecondHalf,86,,93.9,34.99,0.03,0.27,Goal,True,SetPiece,Header,True,True,Leo Østigard,37.05,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,against,t_0YcbNh,s_0ULSSr,SecondHalf,90,0,74.15,43.16,0.03,0,Miss,False,FreeKick,LeftFoot,False,False,Tomás Suslov,37.7,False
+m_1xe6PR,2026-03-15,Hellas Verona,away,for,t_24sV8w,s_2RXaMn,SecondHalf,90,0,90.4,37.36,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jeff Ekhator,34.38,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_1Ki9qU,FirstHalf,7,,75.84,27.78,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,40.05,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_4XGvAU,FirstHalf,8,,95.25,30.87,0.07,0,Miss,False,RegularPlay,LeftFoot,True,False,Mikael Egill Ellertsson,31.79,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_494djD,FirstHalf,25,,91.3,8.07,0.04,0,Post,False,FreeKick,LeftFoot,False,False,Ruslan Malinovsky,36.9,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_4LpdpF,FirstHalf,27,,87.64,39.55,0.42,0,Miss,False,RegularPlay,RightFoot,False,False,Vítinha,39.63,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_1Hbkvc,FirstHalf,35,,103.29,38.62,0.16,0,Miss,False,FromCorner,LeftFoot,True,False,Lorenzo Colombo,0.2,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_1GqG8q,FirstHalf,37,,95.25,51.01,0.02,0,Post,False,RegularPlay,LeftFoot,True,False,Lorenzo Colombo,32.55,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_3HFiAw,FirstHalf,38,,78.66,20.57,0.01,0,Miss,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,27.95,False
+m_2dqvg2,2026-03-20,Udinese,home,against,t_2ur07g,s_01hILQ,FirstHalf,39,,78.54,34.84,0.02,0.14,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Nicolò Zaniolo,35.83,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_4Himyg,FirstHalf,41,,88.29,41.6,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Vítinha,34.69,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_0DF2GV,FirstHalf,41,,91.9,25.3,0.02,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Vítinha,33.39,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_0oOC9s,FirstHalf,43,,77.87,43.16,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,43.16,False
+m_2dqvg2,2026-03-20,Udinese,home,against,t_2ur07g,s_4eZlec,FirstHalf,44,,98.92,40.55,0.04,0,Miss,False,FromCorner,Header,True,False,Christian Kabasele,39.88,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_3XwvIF,SecondHalf,47,,86.89,16.85,0.01,0.07,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Junior Messias,34.99,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_4I83Mo,SecondHalf,58,,94.68,24.42,0.02,0,Miss,False,SetPiece,Header,True,False,Johan Vásquez,44.21,False
+m_2dqvg2,2026-03-20,Udinese,home,against,t_2ur07g,s_0y2qYv,SecondHalf,66,,98.05,33.01,0.41,0.21,Goal,True,RegularPlay,Header,True,True,Jurgen Ekkelenkamp,33.92,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_31Bt82,SecondHalf,77,,90.4,21.41,0.04,0,Miss,False,ThrowInSetPiece,RightFoot,True,False,Mikael Egill Ellertsson,32.63,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_3QQqN7,SecondHalf,79,,94,22.81,0.14,0,Miss,False,RegularPlay,RightFoot,True,False,Mikael Egill Ellertsson,43.04,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_3QM5Mq,SecondHalf,80,,87.21,45.12,0.04,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Brooke Norton-Cuffy,34,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_09lYMT,SecondHalf,83,,81.13,34.69,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,30.42,False
+m_2dqvg2,2026-03-20,Udinese,home,against,t_2ur07g,s_44h337,SecondHalf,89,,92.9,31.25,0.09,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Jakub Piotrowski,33.77,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_2WU1qM,SecondHalf,90,1,91.3,40.89,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Brooke Norton-Cuffy,37.28,False
+m_2dqvg2,2026-03-20,Udinese,home,against,t_2ur07g,s_4JXxSz,SecondHalf,90,3,85.6,19.3,0.04,0.02,AttemptSaved,False,FastBreak,LeftFoot,False,True,Nicolò Zaniolo,32.78,False
+m_2dqvg2,2026-03-20,Udinese,home,against,t_2ur07g,s_0QAxzs,SecondHalf,90,6,95.64,41.23,0.43,0.58,Goal,True,RegularPlay,LeftFoot,True,True,Keinan Davis,31.71,False
+m_2dqvg2,2026-03-20,Udinese,home,for,t_24sV8w,s_12KLlx,SecondHalf,90,8,85.49,37.66,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Amorim,34.76,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_0RJcWi,FirstHalf,4,,96.61,29.88,0.03,0,AttemptSaved,False,FromCorner,Header,True,False,Gleison Bremer,36.21,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_4E84Ve,FirstHalf,4,,96.61,32.02,0.08,0.17,Goal,True,FromCorner,Header,True,True,Gleison Bremer,32.78,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_2GnhW5,FirstHalf,6,,93.2,48.98,0.05,0.04,AttemptSaved,False,RegularPlay,RightFoot,True,True,Kenan Yildiz,35.75,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_30iBU4,FirstHalf,8,,75.16,30.65,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Khéphren Thuram-Ulien,41.48,False
+m_4G8O0p,2026-04-06,Juventus,away,for,t_24sV8w,s_2bADPU,FirstHalf,15,,77.64,17.83,0.03,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Ruslan Malinovsky,35.91,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_1ghlJu,FirstHalf,17,,90.8,32.47,0.17,0.68,Goal,True,RegularPlay,RightFoot,True,True,Weston McKennie,36.21,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_2947Bp,FirstHalf,20,,81.36,35.53,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Khéphren Thuram-Ulien,34.38,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_06G7sm,FirstHalf,24,,76.97,41.95,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Manuel Locatelli,45.89,False
+m_4G8O0p,2026-04-06,Juventus,away,for,t_24sV8w,s_3gkHY2,FirstHalf,25,,91.8,29.46,0.07,0,Miss,False,FromCorner,LeftFoot,True,False,Leo Østigard,53.74,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_0WgysB,FirstHalf,33,,92.4,50.66,0.03,0.1,AttemptSaved,False,RegularPlay,RightFoot,True,True,Kenan Yildiz,31.64,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_09jWWh,FirstHalf,43,,102.53,34.53,0.82,0,Miss,False,RegularPlay,RightFoot,True,False,Weston McKennie,35.45,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_2u9AYK,FirstHalf,44,,95.64,23.16,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Francisco Conceição,41.71,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_4LPV2X,SecondHalf,47,,100.26,35.68,0.6,0,Miss,False,SetPiece,LeftFoot,True,False,Weston McKennie,42.06,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_2sFrpE,SecondHalf,48,,86.57,25.94,0.05,0,Post,False,RegularPlay,RightFoot,False,False,Jonathan David,37.73,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_4LhBd9,SecondHalf,50,,96.51,30.49,0.13,0,Miss,False,RegularPlay,LeftFoot,True,False,Francisco Conceição,67.67,False
+m_4G8O0p,2026-04-06,Juventus,away,for,t_24sV8w,s_3qMEwK,SecondHalf,53,,89.1,15.87,0.03,0.02,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Tommaso Baldanzi,34.61,False
+m_4G8O0p,2026-04-06,Juventus,away,for,t_24sV8w,s_2VpfgH,SecondHalf,53,,87.64,26.05,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Vítinha,30.95,False
+m_4G8O0p,2026-04-06,Juventus,away,for,t_24sV8w,s_3Wkhlp,SecondHalf,54,,98.54,45.19,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Aarón Martín,35.45,False
+m_4G8O0p,2026-04-06,Juventus,away,for,t_24sV8w,s_3TdBvp,SecondHalf,56,,88.6,19.87,0.03,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Vítinha,32.86,False
+m_4G8O0p,2026-04-06,Juventus,away,for,t_24sV8w,s_47NuW4,SecondHalf,68,,85.17,24.56,0.02,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Vítinha,33.47,False
+m_4G8O0p,2026-04-06,Juventus,away,for,t_24sV8w,s_31vfBP,SecondHalf,70,,92.2,28.54,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Tommaso Baldanzi,29.21,False
+m_4G8O0p,2026-04-06,Juventus,away,for,t_24sV8w,s_0pBrNc,SecondHalf,72,,82.15,34.38,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Patrizio Masini,34.08,False
+m_4G8O0p,2026-04-06,Juventus,away,for,t_24sV8w,s_2G5y97,SecondHalf,75,,94,34,0.79,0.76,AttemptSaved,False,Penalty,LeftFoot,True,True,Aarón Martín,36.59,False
+m_4G8O0p,2026-04-06,Juventus,away,for,t_24sV8w,s_1c8HAL,SecondHalf,80,,87,22.39,0.07,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Aarón Martín,33.85,False
+m_4G8O0p,2026-04-06,Juventus,away,for,t_24sV8w,s_4THB4c,SecondHalf,81,,96.7,33.85,0.18,0.1,AttemptSaved,False,RegularPlay,Header,True,True,Patrizio Masini,35.37,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_4IyVEV,SecondHalf,82,,82.15,38.28,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Khéphren Thuram-Ulien,31.64,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_4CAdVP,SecondHalf,82,,60.94,41.48,0.01,0.1,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Arkadiusz Milik,31.79,False
+m_4G8O0p,2026-04-06,Juventus,away,against,t_4ZwKDn,s_0Xue7u,SecondHalf,89,,96.8,36.36,0.07,0,Miss,False,FromCorner,Header,True,False,Emil Holm,36.14,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_3eak31,FirstHalf,5,,91.5,26.17,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Lorenzo Colombo,35.37,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_09IGEE,FirstHalf,6,,83.39,44.77,0.01,0,Miss,False,SetPiece,LeftFoot,False,False,Josh Doig,30.57,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_1yaJNE,FirstHalf,9,,96.89,31.41,0.08,0,Miss,False,RegularPlay,Header,True,False,Andrea Pinamonti,37.7,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_3leh3C,FirstHalf,12,,93.6,30.26,0.03,0,Miss,False,RegularPlay,Header,True,False,Armand Laurienté,8.79,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_0ZL4gp,FirstHalf,12,,102.25,20.5,0.05,0.07,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Domenico Berardi,32.32,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_2FIGIK,FirstHalf,15,,90.1,17.41,0.03,0.11,AttemptSaved,False,FastBreak,LeftFoot,True,True,Domenico Berardi,32.09,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_05CotZ,FirstHalf,15,,94.48,21.41,0.06,0.26,AttemptSaved,False,RegularPlay,RightFoot,True,True,Vítinha,31.03,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_2Sug77,FirstHalf,16,,97.18,27.61,0.08,0,Miss,False,FromCorner,RightFoot,True,False,Vítinha,29.38,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_2WzDSl,FirstHalf,18,,78.66,27.11,0.03,0.41,Goal,True,IndividualPlay,LeftFoot,False,True,Ruslan Malinovsky,30.95,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_04Wmcs,FirstHalf,21,,74.49,35.91,0.03,0,Miss,False,FreeKick,RightFoot,False,False,Armand Laurienté,30.3,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_3tPi8Q,FirstHalf,25,,88.5,37.71,0.05,0.37,AttemptSaved,False,RegularPlay,RightFoot,False,True,Tommaso Baldanzi,36.21,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_04p57f,FirstHalf,27,,79.56,30.24,0.07,0.1,AttemptSaved,False,FreeKick,LeftFoot,False,True,Ruslan Malinovsky,35.75,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_1NpyVI,FirstHalf,28,,86.14,48.7,0.03,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Armand Laurienté,35.6,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_2itjMm,FirstHalf,28,,91.9,46.38,0.04,0.17,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Domenico Berardi,36.44,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_3bGNum,FirstHalf,29,,96.41,31.87,0.07,0.08,AttemptSaved,False,FromCorner,Header,True,True,Kristian Thorstvedt,34.31,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_3AtCt7,FirstHalf,30,,97.67,48.13,0.05,0.1,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Lorenzo Colombo,36.36,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_3wSF48,FirstHalf,31,,77.3,36.59,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Tommaso Baldanzi,41.14,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_3NkZlT,FirstHalf,33,,81.7,24,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Ismaël Koné,42.35,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_179dzy,FirstHalf,39,,92.2,8.2,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Stefano Sabelli,27.78,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_0zeeoV,FirstHalf,41,,80.12,46.8,0.04,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Ruslan Malinovsky,33.39,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_0Nt0Fb,FirstHalf,43,,100.35,22.18,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Vítinha,33.39,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_3vZ6Dm,SecondHalf,47,,88.5,33.62,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Tommaso Baldanzi,50.24,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_3AH42y,SecondHalf,57,,93.2,37.66,0.02,0.03,AttemptSaved,False,FromCorner,Header,True,True,Tarik Muharemović,35.22,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_09qleQ,SecondHalf,57,,101.97,33.92,0.7,0.91,Goal,True,FromCorner,RightFoot,True,True,Ismaël Koné,33.24,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_3ZD8q2,SecondHalf,70,,98.34,47.85,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Andrea Pinamonti,34.84,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_1qC4Xj,SecondHalf,74,,77.19,46.73,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Armand Laurienté,35.75,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_2iz4sf,SecondHalf,76,,84.51,34.69,0.06,0.16,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Caleb Ekuban,36.44,False
+m_22LG3R,2026-04-12,Sassuolo,home,for,t_24sV8w,s_0zq5Gk,SecondHalf,84,,102.16,31.1,0.61,0.99,Goal,True,RegularPlay,RightFoot,True,True,Caleb Ekuban,32.55,False
+m_22LG3R,2026-04-12,Sassuolo,home,against,t_20vMky,s_0trDyK,SecondHalf,90,0,86.89,35.3,0.08,0,Miss,False,RegularPlay,RightFoot,False,False,Armand Laurienté,30.28,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_0UdvFV,FirstHalf,10,,76.4,19.87,0.01,0,AttemptSaved,False,IndividualPlay,LeftFoot,False,False,Aarón Martín,33.85,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_3Yvw9n,FirstHalf,11,,84.96,33.47,0.11,0,Miss,False,RegularPlay,RightFoot,False,False,Tommaso Baldanzi,40.89,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_2ZZcPO,FirstHalf,14,,95.64,37.2,0.05,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Patrizio Masini,35.37,False
+m_38Mujf,2026-04-19,Pisa,away,against,t_4bV9e3,s_2PuF7n,FirstHalf,19,,96.51,30.42,0.04,0.52,Goal,True,FromCorner,Header,True,True,Simone Canestrelli,31.03,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_2oxmvz,FirstHalf,22,,74.83,39.55,0.01,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Stefano Sabelli,32.86,False
+m_38Mujf,2026-04-19,Pisa,away,against,t_4bV9e3,s_266obr,FirstHalf,22,,94.48,29.88,0.63,0.78,AttemptSaved,False,FastBreak,LeftFoot,True,True,Samuele Angori,36.14,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_08oPV3,FirstHalf,32,,79.33,24.7,0.05,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Aarón Martín,33.39,False
+m_38Mujf,2026-04-19,Pisa,away,against,t_4bV9e3,s_0HStJa,FirstHalf,35,,83.05,43.65,0.02,0,AttemptSaved,False,IndividualPlay,LeftFoot,False,False,Samuele Angori,36.75,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_2psqTH,FirstHalf,41,,91.6,34.61,0.08,0.69,Goal,True,ThrowInSetPiece,LeftFoot,True,True,Jeff Ekhator,30.87,False
+m_38Mujf,2026-04-19,Pisa,away,against,t_4bV9e3,s_0MHzyJ,FirstHalf,43,,98.05,28.2,0.04,0,Miss,False,FromCorner,Header,True,False,Stefano Moreo,31.87,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_1HqcnH,FirstHalf,45,0,100.92,21.83,0.06,0,Miss,False,FastBreak,LeftFoot,True,False,Lorenzo Colombo,37.76,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_00j6SU,SecondHalf,50,,99.88,18.81,0.02,0.05,AttemptSaved,False,RegularPlay,RightFoot,True,True,Lorenzo Colombo,32.7,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_4Rpiuc,SecondHalf,51,,100.26,34.46,0.35,0.79,AttemptSaved,False,FromCorner,Header,True,True,Lorenzo Colombo,35.75,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_4K2tO4,SecondHalf,53,,93.1,39.55,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Tommaso Baldanzi,34.76,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_2uBEv2,SecondHalf,55,,94,34,0.79,0.99,Goal,True,Penalty,LeftFoot,True,True,Lorenzo Colombo,36.82,False
+m_38Mujf,2026-04-19,Pisa,away,against,t_4bV9e3,s_0WxumX,SecondHalf,63,,92.9,41.37,0.02,0.18,AttemptSaved,False,RegularPlay,Header,True,True,Stefano Moreo,36.67,False
+m_38Mujf,2026-04-19,Pisa,away,against,t_4bV9e3,s_1AHepi,SecondHalf,69,,84.62,52.69,0.04,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Juan Cuadrado,33.31,False
+m_38Mujf,2026-04-19,Pisa,away,against,t_4bV9e3,s_24KNV4,SecondHalf,72,,96.89,21.13,0.09,0.26,AttemptSaved,False,RegularPlay,RightFoot,True,True,Michel Aebischer,35.14,False
+m_38Mujf,2026-04-19,Pisa,away,against,t_4bV9e3,s_2Df0pJ,SecondHalf,72,,94.68,41.83,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Samuele Angori,32.7,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_1ORpeV,SecondHalf,77,,96.51,21.13,0.04,0.09,AttemptSaved,False,RegularPlay,RightFoot,True,True,Lorenzo Colombo,34.15,False
+m_38Mujf,2026-04-19,Pisa,away,against,t_4bV9e3,s_07JXtj,SecondHalf,81,,96.51,17.97,0.02,0,Miss,False,RegularPlay,RightFoot,True,False,Gabriele Piccinini,45.89,False
+m_38Mujf,2026-04-19,Pisa,away,for,t_24sV8w,s_1i9ubD,SecondHalf,86,,100.45,51.85,0.02,0,Miss,False,RegularPlay,LeftFoot,True,False,Vítinha,18.39,False
+m_38Mujf,2026-04-19,Pisa,away,against,t_4bV9e3,s_1NZRrD,SecondHalf,88,,94.29,29.21,0.07,0,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,False,Gabriele Piccinini,34.23,False
+m_38Mujf,2026-04-19,Pisa,away,against,t_4bV9e3,s_1hi7bG,SecondHalf,90,1,82.48,51.85,0.02,0,Miss,False,SetPiece,LeftFoot,False,False,Samuele Angori,37.76,False
+m_38Mujf,2026-04-19,Pisa,away,against,t_4bV9e3,s_12Eymy,SecondHalf,90,3,95.64,37.2,0.06,0,Miss,False,SetPiece,Header,True,False,Stefano Moreo,18.6,False
+m_0iyZSv,2026-04-26,Como,home,for,t_24sV8w,s_0rLH3B,FirstHalf,8,,101.59,21.97,0.21,0,Miss,False,RegularPlay,RightFoot,True,False,Vítinha,27.53,False
+m_0iyZSv,2026-04-26,Como,home,against,t_0oXTvZ,s_1sVO98,FirstHalf,10,,100.07,29.72,0.33,0.93,Goal,True,RegularPlay,Header,True,True,Anastasios Douvikas,36.82,False
+m_0iyZSv,2026-04-26,Como,home,against,t_0oXTvZ,s_1QfQmu,FirstHalf,23,,90.1,45.75,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Nico Paz,28.71,False
+m_0iyZSv,2026-04-26,Como,home,against,t_0oXTvZ,s_4Mvk86,FirstHalf,29,,96.22,37.73,0.04,0,Miss,False,FromCorner,Header,True,False,Diego Carlos,22.74,False
+m_0iyZSv,2026-04-26,Como,home,against,t_0oXTvZ,s_0Yi52h,FirstHalf,33,,96.03,25.24,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Ivan Smolčić,35.22,False
+m_0iyZSv,2026-04-26,Como,home,against,t_0oXTvZ,s_23rLg6,FirstHalf,34,,91.7,37.13,0.02,0,Post,False,ThrowInSetPiece,Header,True,False,Nico Paz,30.3,False
+m_0iyZSv,2026-04-26,Como,home,for,t_24sV8w,s_0xyP8t,FirstHalf,38,,91.9,36.9,0.02,0.04,AttemptSaved,False,SetPiece,Header,True,True,Sebastian Otoa,34.84,False
+m_0iyZSv,2026-04-26,Como,home,for,t_24sV8w,s_1Lr01A,SecondHalf,47,,83.5,31.64,0.03,0,Miss,False,FromCorner,LeftFoot,False,False,Mikael Egill Ellertsson,30.49,False
+m_0iyZSv,2026-04-26,Como,home,against,t_0oXTvZ,s_4Y8MDA,SecondHalf,54,,81.47,21.83,0.01,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Máximo Perrone,35.37,False
+m_0iyZSv,2026-04-26,Como,home,for,t_24sV8w,s_3SJtMo,SecondHalf,63,,86.67,23.16,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Junior Messias,37.72,False
+m_0iyZSv,2026-04-26,Como,home,for,t_24sV8w,s_1CvyPZ,SecondHalf,65,,92.1,45.96,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Mikael Egill Ellertsson,33.7,False
+m_0iyZSv,2026-04-26,Como,home,against,t_0oXTvZ,s_2or6cU,SecondHalf,68,,96.61,40.55,0.18,0,Miss,False,RegularPlay,RightFoot,True,False,Maxence Caqueret,1.9,False
+m_0iyZSv,2026-04-26,Como,home,against,t_0oXTvZ,s_40EyJy,SecondHalf,68,,99.88,30.42,0.37,0.47,Goal,True,RegularPlay,Header,True,True,Assane Diao,33.01,False
+m_0iyZSv,2026-04-26,Como,home,for,t_24sV8w,s_2j9HPZ,SecondHalf,74,,98.92,43.44,0.18,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Junior Messias,36.44,False
+m_0iyZSv,2026-04-26,Como,home,for,t_24sV8w,s_4QRT21,SecondHalf,89,,80.8,24.96,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Junior Messias,42.47,False
+m_0iyZSv,2026-04-26,Como,home,for,t_24sV8w,s_1cIiJJ,SecondHalf,90,1,77.19,28.29,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,36.14,False
+m_0iyZSv,2026-04-26,Como,home,for,t_24sV8w,s_0wP4ki,SecondHalf,90,6,79.67,55.34,0.04,0,Miss,False,FreeKick,LeftFoot,False,False,Ruslan Malinovsky,37.74,False
+m_0qXvBy,2026-05-02,Atalanta,away,for,t_24sV8w,s_1OeKdV,FirstHalf,2,,94.19,44.98,0.04,0.02,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Vítinha,34.38,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_2aN7G5,FirstHalf,8,,77.64,31.71,0.03,0.03,AttemptSaved,False,RegularPlay,RightFoot,False,True,Nikola Krstović,32.7,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_4Q9Y1h,FirstHalf,11,,98.44,30.8,0.26,0,Miss,False,SetPiece,LeftFoot,True,False,Honest Ahanor,26.69,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_0ilNK3,FirstHalf,26,,93.5,29.38,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Nikola Krstović,40.89,False
+m_0qXvBy,2026-05-02,Atalanta,away,for,t_24sV8w,s_49x7fm,FirstHalf,28,,86.89,29.72,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Vítinha,34.69,False
+m_0qXvBy,2026-05-02,Atalanta,away,for,t_24sV8w,s_09H6Ai,FirstHalf,29,,95.74,32.55,0.05,0,Miss,False,FromCorner,Header,True,False,Leo Østigard,36.59,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_07emDC,FirstHalf,38,,95.93,43.72,0.15,0.15,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Charles De Ketelaere,34.31,False
+m_0qXvBy,2026-05-02,Atalanta,away,for,t_24sV8w,s_2UBCOX,FirstHalf,40,,85.92,28.96,0.06,0,Miss,False,RegularPlay,LeftFoot,False,False,Lorenzo Colombo,25.53,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_2YTTJD,FirstHalf,41,,92.2,40.89,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Nikola Krstović,36.14,False
+m_0qXvBy,2026-05-02,Atalanta,away,for,t_24sV8w,s_39pE8h,FirstHalf,42,,91.4,35.14,0.16,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jeff Ekhator,33.92,False
+m_0qXvBy,2026-05-02,Atalanta,away,for,t_24sV8w,s_1hl6Uu,FirstHalf,42,,77.64,24,0.01,0,Miss,False,RegularPlay,LeftFoot,False,False,Lorenzo Colombo,27.11,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_21XfLr,FirstHalf,45,0,102.16,39.55,0.11,0.5,AttemptSaved,False,RegularPlay,RightFoot,True,True,Nikola Krstović,36.21,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_3tlyPq,SecondHalf,49,,99.02,47.29,0.03,0.19,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Honest Ahanor,37.13,False
+m_0qXvBy,2026-05-02,Atalanta,away,for,t_24sV8w,s_0dYbQP,SecondHalf,51,,74.71,34.69,0.02,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Lorenzo Colombo,31.79,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_3ZMwY0,SecondHalf,62,,98.34,45.4,0.1,0,Miss,False,FastBreak,LeftFoot,True,False,Charles De Ketelaere,39.63,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_2rdtdP,SecondHalf,63,,82.37,30.32,0.12,0.07,AttemptSaved,False,FastBreak,RightFoot,False,True,Éderson,34.76,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_4Bml1Q,SecondHalf,63,,96.8,34.84,0.72,0.33,AttemptSaved,False,FastBreak,RightFoot,True,True,Giacomo Raspadori,34.46,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_3Y3iO4,SecondHalf,66,,80.68,47.15,0.02,0,Miss,False,FromCorner,RightFoot,False,False,Davide Zappacosta,18.6,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_0tEPzY,SecondHalf,75,,94.68,23.02,0.04,0.14,AttemptSaved,False,RegularPlay,RightFoot,True,True,Nikola Krstović,31.71,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_2rqd7a,SecondHalf,75,,97.76,44.14,0.01,0,AttemptSaved,False,FromCorner,Header,True,False,Giorgio Scalvini,35.75,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_4ILozz,SecondHalf,75,,81.47,41.48,0.03,0,Miss,False,FromCorner,RightFoot,False,False,Nicola Zalewski,41.48,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_2PovjJ,SecondHalf,75,,93.8,43.3,0.02,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Giacomo Raspadori,35.75,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_25IrEr,SecondHalf,79,,85.28,40.05,0.03,0,Post,False,RegularPlay,RightFoot,False,False,Giacomo Raspadori,31.64,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_0kz9kP,SecondHalf,90,0,90.8,37.76,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Nikola Krstović,34.69,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_2hIlu5,SecondHalf,90,0,92.9,47.29,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Nicola Zalewski,34.76,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_23zyXt,SecondHalf,90,0,100.45,22.88,0.04,0,Miss,False,FromCorner,RightFoot,True,False,Giorgio Scalvini,34.31,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_28pkF3,SecondHalf,90,4,91.1,28.45,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Mario Pašalić,35.83,False
+m_0qXvBy,2026-05-02,Atalanta,away,against,t_0r0zEG,s_0cJAP5,SecondHalf,90,6,79.56,37.76,0.03,0,Miss,False,FromCorner,RightFoot,False,False,Éderson,30.3,False
+m_2vuQkF,2026-05-10,Fiorentina,away,for,t_24sV8w,s_2S9VA7,FirstHalf,7,,80.68,44,0.02,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Vítinha,35.75,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_11drla,FirstHalf,14,,90.1,48.13,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Manor Solomon,34.38,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_2IgNZW,FirstHalf,19,,84.29,20.99,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Dodô,36.9,False
+m_2vuQkF,2026-05-10,Fiorentina,away,for,t_24sV8w,s_137E9Q,FirstHalf,24,,97.18,36.75,0.07,0,Miss,False,FromCorner,Header,True,False,Leo Østigard,31.03,False
+m_2vuQkF,2026-05-10,Fiorentina,away,for,t_24sV8w,s_4Ufhr1,FirstHalf,26,,91.7,23.72,0.04,0,Miss,False,FastBreak,RightFoot,True,False,Jeff Ekhator,26.29,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_1it82P,FirstHalf,27,,96.61,32.86,0.08,0,AttemptSaved,False,RegularPlay,Header,True,False,Luca Ranieri,33.7,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_0V5BcM,FirstHalf,28,,84.29,26.05,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Rolando Mandragora,35.37,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_3BXO9I,FirstHalf,29,,96.7,39.88,0.04,0,Miss,False,SetPiece,Header,True,False,Robin Gosens,41.89,False
+m_2vuQkF,2026-05-10,Fiorentina,away,for,t_24sV8w,s_257ZIX,FirstHalf,35,,81.13,44.56,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Lorenzo Colombo,33.39,False
+m_2vuQkF,2026-05-10,Fiorentina,away,for,t_24sV8w,s_1nb2pY,FirstHalf,39,,96.61,30.87,0.08,0.52,AttemptSaved,False,SetPiece,Header,True,True,Leo Østigard,31.79,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_0ScN0p,FirstHalf,41,,100.16,39.88,0.08,0,Miss,False,FromCorner,Header,True,False,Robin Gosens,25.42,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_25olpE,FirstHalf,45,0,97.38,28.29,0.1,0,Miss,False,ThrowInSetPiece,RightFoot,True,False,Riccardo Braschi,29.55,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_4B1YFm,SecondHalf,46,,78.21,46.87,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Cher Ndour,34.15,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_0ZXICc,SecondHalf,50,,86.46,34.99,0.11,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Cher Ndour,34,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_0ri0Sj,SecondHalf,51,,92.5,24.96,0.01,0,Miss,False,RegularPlay,Header,True,False,Riccardo Braschi,46.8,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_3OWeWH,SecondHalf,52,,101.21,27.61,0.08,0,Miss,False,FromCorner,Header,True,False,Luca Ranieri,39.29,False
+m_2vuQkF,2026-05-10,Fiorentina,away,for,t_24sV8w,s_1mIhkb,SecondHalf,54,,87.64,46.17,0.03,0.02,AttemptSaved,False,FastBreak,LeftFoot,False,True,Vítinha,34.76,False
+m_2vuQkF,2026-05-10,Fiorentina,away,for,t_24sV8w,s_0qpRZW,SecondHalf,60,,95.74,30.34,0.14,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Caleb Ekuban,31.87,False
+m_2vuQkF,2026-05-10,Fiorentina,away,for,t_24sV8w,s_26h87O,SecondHalf,65,,77.87,26.52,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Caleb Ekuban,46.94,False
+m_2vuQkF,2026-05-10,Fiorentina,away,for,t_24sV8w,s_4SsKOf,SecondHalf,74,,92.5,23.44,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Caleb Ekuban,27.95,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_0eC49b,SecondHalf,79,,95.93,34.84,0.38,0,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Fabiano Parisi,33.16,False
+m_2vuQkF,2026-05-10,Fiorentina,away,against,t_3QzSiW,s_2Fz0CA,SecondHalf,90,3,99.69,17.97,0.02,0,Miss,False,RegularPlay,RightFoot,True,False,Albert Guðmundsson,27.95,False
+m_3YqQA1,2026-05-17,Milan,home,for,t_24sV8w,s_19P3xn,FirstHalf,8,,97.09,23.44,0.08,0,Miss,False,SetPiece,LeftFoot,True,False,Vítinha,37.78,False
+m_3YqQA1,2026-05-17,Milan,home,for,t_24sV8w,s_4Gefuo,FirstHalf,18,,76.85,13.45,0.03,0,Miss,False,FreeKick,LeftFoot,False,False,Ruslan Malinovsky,35.83,False
+m_3YqQA1,2026-05-17,Milan,home,for,t_24sV8w,s_0GnE4A,FirstHalf,24,,90.8,22.25,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Tommaso Baldanzi,32.63,False
+m_3YqQA1,2026-05-17,Milan,home,for,t_24sV8w,s_12u3tc,FirstHalf,27,,84.85,43.72,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Ruslan Malinovsky,35.98,False
+m_3YqQA1,2026-05-17,Milan,home,against,t_1DYf1D,s_2FdDyR,FirstHalf,29,,93.5,38.28,0.09,0,Miss,False,RegularPlay,LeftFoot,True,False,Santiago Giménez,54.09,False
+m_3YqQA1,2026-05-17,Milan,home,against,t_1DYf1D,s_27nbgg,FirstHalf,39,,100.35,26.52,0.01,0.12,AttemptSaved,False,FromCorner,OtherBodyParts,True,True,Youssouf Fofana,34.23,False
+m_3YqQA1,2026-05-17,Milan,home,against,t_1DYf1D,s_2UjX9U,SecondHalf,50,,94,34,0.79,0.88,Goal,True,Penalty,RightFoot,True,True,Christopher Nkunku,31.03,False
+m_3YqQA1,2026-05-17,Milan,home,for,t_24sV8w,s_39U55G,SecondHalf,59,,78.32,34.53,0.07,0,Miss,False,FreeKick,LeftFoot,False,False,Ruslan Malinovsky,30.72,False
+m_3YqQA1,2026-05-17,Milan,home,against,t_1DYf1D,s_4Mtbmk,SecondHalf,65,,96.51,29.72,0.34,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Christopher Nkunku,34.31,False
+m_3YqQA1,2026-05-17,Milan,home,for,t_24sV8w,s_1kaSyu,SecondHalf,67,,79.56,25.82,0.06,0,Miss,False,FreeKick,LeftFoot,False,False,Ruslan Malinovsky,31.1,False
+m_3YqQA1,2026-05-17,Milan,home,for,t_24sV8w,s_1hzbtN,SecondHalf,73,,93.3,27.45,0.01,0,AttemptSaved,False,SetPiece,Header,True,False,Alessandro Marcandalli,34.31,False
+m_3YqQA1,2026-05-17,Milan,home,for,t_24sV8w,s_4Zbc0h,SecondHalf,78,,96.61,37.73,0.21,0,Miss,False,RegularPlay,RightFoot,True,False,Vítinha,35.83,False
+m_3YqQA1,2026-05-17,Milan,home,against,t_1DYf1D,s_1oBB5O,SecondHalf,81,,86.89,36.9,0.12,0.2,Goal,True,ThrowInSetPiece,LeftFoot,False,True,Zachary Athekame,35.98,False
+m_3YqQA1,2026-05-17,Milan,home,for,t_24sV8w,s_3U6bGj,SecondHalf,83,,91.9,37.68,0.48,0.32,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Jeff Ekhator,32.63,False
+m_3YqQA1,2026-05-17,Milan,home,for,t_24sV8w,s_16R3CK,SecondHalf,85,,96.61,39.55,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Jeff Ekhator,35.45,False
+m_3YqQA1,2026-05-17,Milan,home,for,t_24sV8w,s_0R9QFg,SecondHalf,86,,102.82,37.51,0.22,0.35,Goal,True,SetPiece,LeftFoot,True,True,Johan Vásquez,36.36,False
+m_3YqQA1,2026-05-17,Milan,home,against,t_1DYf1D,s_3bXR69,SecondHalf,90,6,94.39,47.01,0.04,0.05,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Davide Bartesaghi,32.93,False
+m_3YqQA1,2026-05-17,Milan,home,against,t_1DYf1D,s_1bF14x,SecondHalf,90,8,77.53,29.38,0.01,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Adrien Rabiot,32.25,False
+m_3YqQA1,2026-05-17,Milan,home,against,t_1DYf1D,s_1x9C2Y,SecondHalf,90,10,101.4,25.3,0.35,0.39,AttemptSaved,False,FastBreak,RightFoot,True,True,Christian Pulisic,34.76,False
+m_0oKzBO,2026-05-24,Lecce,away,against,t_35suku,s_36xsmv,FirstHalf,6,,97.76,28.96,0.18,0.25,AttemptSaved,False,FastBreak,RightFoot,True,True,Walid Cheddira,34,False
+m_0oKzBO,2026-05-24,Lecce,away,against,t_35suku,s_1Hry6Z,FirstHalf,6,,99.78,30.32,0.27,0.64,Goal,True,FastBreak,RightFoot,True,True,Lameck Banda,33.24,False
+m_0oKzBO,2026-05-24,Lecce,away,against,t_35suku,s_4CNwYs,FirstHalf,11,,98.44,46.45,0.05,0,Miss,False,RegularPlay,LeftFoot,True,False,Antonino Gallo,25.65,False
+m_0oKzBO,2026-05-24,Lecce,away,against,t_35suku,s_11bKCU,FirstHalf,15,,101.59,41.71,0.26,0.43,AttemptSaved,False,IndividualPlay,RightFoot,True,True,Lameck Banda,36.67,False
+m_0oKzBO,2026-05-24,Lecce,away,against,t_35suku,s_1ntiq8,FirstHalf,16,,96.22,22.88,0.01,0,Miss,False,FromCorner,Header,True,False,Lassana Coulibaly,27.53,False
+m_0oKzBO,2026-05-24,Lecce,away,for,t_24sV8w,s_4JujwF,FirstHalf,20,,97.96,22.39,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Stefano Sabelli,31.03,False
+m_0oKzBO,2026-05-24,Lecce,away,for,t_24sV8w,s_13if9R,FirstHalf,20,,100.73,31.87,0.19,0,Miss,False,FromCorner,Header,True,False,Alessandro Marcandalli,31.1,False
+m_0oKzBO,2026-05-24,Lecce,away,for,t_24sV8w,s_0blQM9,FirstHalf,43,,102.25,27.95,0.03,0,Miss,False,FromCorner,OtherBodyParts,True,False,Patrizio Masini,31.25,False
+m_0oKzBO,2026-05-24,Lecce,away,against,t_35suku,s_3ejtK1,FirstHalf,44,,84.62,47.71,0.02,0.58,AttemptSaved,False,RegularPlay,RightFoot,False,True,Lameck Banda,31.25,False
+m_0oKzBO,2026-05-24,Lecce,away,for,t_24sV8w,s_35css0,SecondHalf,48,,89.5,20.43,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Stefano Sabelli,54.55,False
+m_0oKzBO,2026-05-24,Lecce,away,for,t_24sV8w,s_46WgHc,SecondHalf,49,,75.84,26.05,0.01,0,Miss,False,FromCorner,RightFoot,False,False,Stefano Sabelli,37.28,False
+m_0oKzBO,2026-05-24,Lecce,away,against,t_35suku,s_3xViQv,SecondHalf,52,,97.67,18.11,0.46,0,Post,False,FastBreak,RightFoot,True,False,Walid Cheddira,30.24,False
+m_0oKzBO,2026-05-24,Lecce,away,for,t_24sV8w,s_3q6eKl,SecondHalf,62,,96.8,39.04,0.3,0.19,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Patrizio Masini,34.76,False
+m_0oKzBO,2026-05-24,Lecce,away,for,t_24sV8w,s_1Lk8DA,SecondHalf,63,,97.67,42.18,0.02,0,Miss,False,FromCorner,Header,True,False,Lorenzo Colombo,23.65,False
+m_0oKzBO,2026-05-24,Lecce,away,against,t_35suku,s_0LIdL1,SecondHalf,68,,98.25,34.69,0.15,0,Post,False,RegularPlay,Header,True,False,Santiago Pierotti,37.73,False
+m_0oKzBO,2026-05-24,Lecce,away,against,t_35suku,s_0L7rXx,SecondHalf,71,,78.66,42.93,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Lassana Coulibaly,26.57,False
+m_0oKzBO,2026-05-24,Lecce,away,for,t_24sV8w,s_4Inldr,SecondHalf,77,,84.85,46.03,0.06,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Jacopo Grossi,34.61,False

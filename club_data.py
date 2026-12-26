@@ -99,7 +99,7 @@ def teams_from_fixtures(fixtures: list[dict]) -> dict[str, Team]:
     return make_teams(list(seen.items()))
 
 
-# ---------- local paths (gitignored output/) ----------
+# ---------- local paths (output/) ----------
 
 def comp_dir(comp: Competition) -> Path:
     return OUTPUT_DIR / comp.key

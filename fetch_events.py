@@ -17,7 +17,7 @@ events_status is 'verified' (all pairs exact), 'verified ±1 min' (some pairs on
 reason. Only statuses starting with 'verified' get goal markers in the app.
 
 Run:  .venv\\Scripts\\python.exe fetch_events.py --team barcelona
-Output: output/<competition>/<team>_goals.csv (gitignored), one row per goal event, plus one row per
+Output: output/<competition>/<team>_goals.csv, one row per goal event, plus one row per
         match with no goals so every match's verification status is recorded.
 """
 

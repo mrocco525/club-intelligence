@@ -1,0 +1,77 @@
+match_id,date,opponent,venue,side,scoreline_goals_fixtures,shot_goals_shots,own_goals_credited,goal_status,match_xg_stats,shot_xg_shots,xg_diff_shots_minus_stats,rounding_tolerance,shots_stats,shots_shots,open_xg_stats,open_xg_shots,set_xg_stats,set_xg_shots,pen_xg_stats,pen_xg_shots,xg_status
+m_0b41Pg,2025-08-23,Genoa,away,for,0,0,0,equal,0.37,0.37,0.0,0.04,7.0,7,0.28,0.28,0.09,0.09,0.0,0,equal
+m_0b41Pg,2025-08-23,Genoa,away,against,0,0,0,equal,0.5,0.5,0.0,0.03,5.0,5,0.45,0.45,0.05,0.05,0.0,0,equal
+m_0BIphW,2025-08-29,Milan,home,for,0,0,0,equal,0.3,0.31,0.01,0.04,7.0,7,0.18,0.19,0.11,0.12,0.0,0,within rounding tolerance
+m_0BIphW,2025-08-29,Milan,home,against,2,2,0,equal,1.85,1.83,-0.02,0.075,14.0,14,1.41,1.4,0.44,0.43,0.0,0,within rounding tolerance
+m_16nBNC,2025-09-14,Atalanta,away,for,1,1,0,equal,0.46,0.47,0.01,0.065,12.0,12,0.26,0.26,0.2,0.21,0.0,0,within rounding tolerance
+m_16nBNC,2025-09-14,Atalanta,away,against,4,4,0,equal,2.12,2.16,0.04,0.1,19.0,19,1.58,1.59,0.54,0.57,0.0,0,within rounding tolerance
+m_4bi8j8,2025-09-19,Cagliari,home,for,1,1,0,equal,0.99,1.0,0.01,0.06,11.0,11,0.25,0.25,0.74,0.75,0.0,0,within rounding tolerance
+m_4bi8j8,2025-09-19,Cagliari,home,against,2,2,0,equal,2.24,2.23,-0.01,0.08,15.0,15,1.0,1.05,0.45,0.39,0.79,0.79,within rounding tolerance
+m_3POGfU,2025-09-28,Bologna,home,for,2,2,0,equal,1.8,1.81,0.01,0.065,12.0,12,1.29,1.31,0.51,0.5,0.0,0,within rounding tolerance
+m_3POGfU,2025-09-28,Bologna,home,against,2,2,0,equal,1.37,1.35,-0.02,0.075,14.0,14,0.31,0.3,0.27,0.26,0.79,0.79,within rounding tolerance
+m_1jGOAY,2025-10-04,Parma,away,for,1,1,0,equal,0.5,0.5,0.0,0.04,7.0,7,0.28,0.28,0.21,0.22,0.0,0,equal
+m_1jGOAY,2025-10-04,Parma,away,against,0,0,0,equal,0.59,0.58,-0.01,0.055,10.0,10,0.28,0.31,0.31,0.27,0.0,0,within rounding tolerance
+m_3GZEzI,2025-10-18,Sassuolo,home,for,0,0,0,equal,0.7,0.7,0.0,0.06,11.0,11,0.49,0.49,0.21,0.21,0.0,0,equal
+m_3GZEzI,2025-10-18,Sassuolo,home,against,0,0,0,equal,0.39,0.43,0.04,0.05,9.0,9,0.32,0.39,0.07,0.04,0.0,0,within rounding tolerance
+m_2el4n3,2025-10-25,Udinese,away,for,2,2,0,equal,0.38,0.38,0.0,0.07,13.0,13,0.24,0.24,0.14,0.14,0.0,0,equal
+m_2el4n3,2025-10-25,Udinese,away,against,3,3,0,equal,1.03,1.03,0.0,0.045,8.0,8,0.95,0.95,0.08,0.08,0.0,0,equal
+m_2bSW04,2025-10-28,Napoli,home,for,0,0,0,equal,1.16,1.16,0.0,0.04,7.0,7,0.12,0.12,0.26,0.25,0.79,0.79,equal
+m_2bSW04,2025-10-28,Napoli,home,against,1,1,0,equal,0.83,0.83,0.0,0.075,14.0,14,0.52,0.51,0.31,0.32,0.0,0,equal
+m_3YSWO3,2025-11-02,Fiorentina,away,for,1,1,0,equal,1.15,1.18,0.03,0.06,11.0,11,0.55,0.57,0.61,0.61,0.0,0,within rounding tolerance
+m_3YSWO3,2025-11-02,Fiorentina,away,against,0,0,0,equal,1.46,1.46,0.0,0.08,15.0,15,0.41,0.4,1.06,1.06,0.0,0,equal
+m_0bi5Bt,2025-11-08,Hellas Verona,home,for,0,0,0,equal,0.49,0.51,0.02,0.06,11.0,11,0.44,0.46,0.05,0.05,0.0,0,within rounding tolerance
+m_0bi5Bt,2025-11-08,Hellas Verona,home,against,0,0,0,equal,0.65,0.63,-0.02,0.03,5.0,5,0.65,0.63,0.0,0,0.0,0,within rounding tolerance
+m_0tcCin,2025-11-23,Lazio,away,for,0,0,0,equal,0.62,0.43,-0.19,0.03,5.0,5,0.49,0.3,0.13,0.13,0.0,0,unresolved: open play xG differs by -0.19; shot counts equal
+m_0tcCin,2025-11-23,Lazio,away,against,2,2,0,equal,1.89,2.04,0.15,0.1,19.0,19,1.32,1.47,0.57,0.57,0.0,0,unresolved: open play xG differs by +0.15; shot counts equal
+m_25t9vs,2025-11-30,Torino,home,for,2,2,0,equal,1.0,0.98,-0.02,0.055,10.0,10,0.73,0.72,0.27,0.26,0.0,0,within rounding tolerance
+m_25t9vs,2025-11-30,Torino,home,against,1,1,0,equal,1.74,1.74,0.0,0.08,15.0,15,0.57,0.57,0.38,0.38,0.78,0.79,equal
+m_4ezFfK,2025-12-07,Cremonese,away,for,0,0,0,equal,0.92,0.91,-0.01,0.05,9.0,9,0.79,0.77,0.13,0.14,0.0,0,within rounding tolerance
+m_4ezFfK,2025-12-07,Cremonese,away,against,2,2,0,equal,2.08,2.08,0.0,0.06,11.0,11,0.76,0.76,0.53,0.53,0.79,0.79,equal
+m_3IpzMA,2025-12-12,Pisa,home,for,1,1,0,equal,2.2,2.22,0.02,0.11,21.0,21,0.67,0.66,1.54,1.56,0.0,0,within rounding tolerance
+m_3IpzMA,2025-12-12,Pisa,home,against,0,0,0,equal,0.22,0.26,0.04,0.03,5.0,5,0.13,0.13,0.09,0.13,0.0,0,unresolved: set play xG differs by +0.04; shot counts equal
+m_39CfVa,2025-12-27,Como,home,for,0,0,0,equal,0.76,0.78,0.02,0.06,11.0,11,0.3,0.31,0.47,0.47,0.0,0,within rounding tolerance
+m_39CfVa,2025-12-27,Como,home,against,3,3,0,equal,1.63,1.44,-0.19,0.065,12.0,12,0.77,0.68,0.85,0.76,0.0,0,unresolved: open play xG differs by -0.09; shot counts equal
+m_1IAWU1,2026-01-03,Juventus,away,for,1,1,0,equal,0.26,0.28,0.02,0.035,6.0,6,0.26,0.28,0.0,0,0.0,0,within rounding tolerance
+m_1IAWU1,2026-01-03,Juventus,away,against,1,1,0,equal,2.77,2.78,0.01,0.13,25.0,25,1.41,1.41,0.58,0.58,0.79,0.79,within rounding tolerance
+m_3NcBOU,2026-01-06,Roma,home,for,0,0,0,equal,0.55,0.56,0.01,0.035,6.0,6,0.53,0.54,0.02,0.02,0.0,0,within rounding tolerance
+m_3NcBOU,2026-01-06,Roma,home,against,2,2,0,equal,1.33,1.34,0.01,0.055,10.0,10,0.38,0.41,0.95,0.93,0.0,0,within rounding tolerance
+m_0l146y,2026-01-11,Parma,home,for,1,1,0,equal,0.85,0.86,0.01,0.055,10.0,10,0.6,0.65,0.25,0.21,0.0,0,within rounding tolerance
+m_0l146y,2026-01-11,Parma,home,against,2,1,1,own goal (confirmed),1.04,1.05,0.01,0.065,12.0,12,0.76,0.78,0.28,0.27,0.0,0,within rounding tolerance
+m_4fYgMA,2026-01-14,Inter,away,for,0,0,0,equal,0.48,0.49,0.01,0.055,10.0,10,0.46,0.47,0.02,0.02,0.0,0,within rounding tolerance
+m_4fYgMA,2026-01-14,Inter,away,against,1,1,0,equal,1.83,1.88,0.05,0.11,21.0,21,1.5,1.59,0.32,0.29,0.0,0,within rounding tolerance
+m_0zayq3,2026-01-18,Milan,away,for,0,0,0,equal,0.17,0.18,0.01,0.02,3.0,3,0.17,0.18,0.0,0,0.0,0,within rounding tolerance
+m_0zayq3,2026-01-18,Milan,away,against,1,1,0,equal,3.4,3.39,-0.01,0.105,20.0,20,2.19,2.19,1.21,1.2,0.0,0,within rounding tolerance
+m_32dYs8,2026-01-24,Lazio,home,for,0,0,0,equal,0.59,0.57,-0.02,0.08,15.0,15,0.46,0.44,0.13,0.13,0.0,0,within rounding tolerance
+m_32dYs8,2026-01-24,Lazio,home,against,0,0,0,equal,0.38,0.37,-0.01,0.035,6.0,6,0.38,0.37,0.0,0,0.0,0,within rounding tolerance
+m_2DXyMJ,2026-02-01,Torino,away,for,0,0,0,equal,0.64,0.65,0.01,0.075,14.0,14,0.48,0.5,0.16,0.15,0.0,0,within rounding tolerance
+m_2DXyMJ,2026-02-01,Torino,away,against,1,1,0,equal,1.81,1.81,0.0,0.09,17.0,17,1.27,1.28,0.54,0.53,0.0,0,equal
+m_4AXRMi,2026-02-08,Udinese,home,for,2,2,0,equal,1.47,1.49,0.02,0.085,16.0,16,0.93,0.95,0.54,0.54,0.0,0,within rounding tolerance
+m_4AXRMi,2026-02-08,Udinese,home,against,1,1,0,equal,0.88,0.89,0.01,0.035,6.0,6,0.08,0.1,0.02,0,0.79,0.79,within rounding tolerance
+m_34XFKd,2026-02-16,Cagliari,away,for,2,2,0,equal,1.38,1.39,0.01,0.07,13.0,13,0.46,0.46,0.92,0.93,0.0,0,within rounding tolerance
+m_34XFKd,2026-02-16,Cagliari,away,against,0,0,0,equal,1.19,1.17,-0.02,0.06,11.0,11,0.31,0.3,0.88,0.87,0.0,0,within rounding tolerance
+m_3J5ct4,2026-02-21,Inter,home,for,0,0,0,equal,0.12,0.09,-0.03,0.02,3.0,3,0.11,0.08,0.01,0.01,0.0,0,unresolved: open play xG differs by -0.03; shot counts equal
+m_3J5ct4,2026-02-21,Inter,home,against,2,2,0,equal,2.46,2.59,0.13,0.125,24.0,24,1.63,1.82,0.83,0.77,0.0,0,unresolved: open play xG differs by +0.19; shot counts equal
+m_16ZFqO,2026-02-28,Como,away,for,1,1,0,equal,0.25,0.27,0.02,0.03,5.0,5,0.2,0.21,0.04,0.06,0.0,0,within rounding tolerance
+m_16ZFqO,2026-02-28,Como,away,against,3,3,0,equal,3.29,3.27,-0.02,0.065,12.0,12,2.86,2.84,0.43,0.43,0.0,0,within rounding tolerance
+m_4CASAY,2026-03-08,Cremonese,home,for,2,2,0,equal,1.6,1.54,-0.06,0.05,9.0,9,0.33,0.32,0.48,0.43,0.79,0.79,unresolved: set play xG differs by -0.05; shot counts equal
+m_4CASAY,2026-03-08,Cremonese,home,against,1,1,0,equal,1.06,1.09,0.03,0.055,10.0,10,0.96,0.98,0.11,0.11,0.0,0,within rounding tolerance
+m_3OejtE,2026-03-14,Napoli,away,for,1,1,0,equal,1.29,1.29,0.0,0.065,12.0,12,0.38,0.38,0.91,0.91,0.0,0,equal
+m_3OejtE,2026-03-14,Napoli,away,against,2,2,0,equal,1.28,1.26,-0.02,0.065,12.0,12,1.18,1.16,0.1,0.1,0.0,0,within rounding tolerance
+m_2nOrZj,2026-03-22,Roma,away,for,0,0,0,equal,1.03,1.06,0.03,0.045,8.0,8,0.8,0.83,0.23,0.23,0.0,0,within rounding tolerance
+m_2nOrZj,2026-03-22,Roma,away,against,1,1,0,equal,0.83,0.84,0.01,0.075,14.0,14,0.53,0.53,0.31,0.31,0.0,0,within rounding tolerance
+m_2bZvDt,2026-04-06,Atalanta,home,for,0,0,0,equal,0.44,0.43,-0.01,0.06,11.0,11,0.27,0.26,0.17,0.17,0.0,0,within rounding tolerance
+m_2bZvDt,2026-04-06,Atalanta,home,against,3,3,0,equal,2.78,2.78,0.0,0.085,16.0,16,2.54,2.54,0.25,0.24,0.0,0,equal
+m_49shDm,2026-04-12,Bologna,away,for,0,0,0,equal,0.32,0.33,0.01,0.035,6.0,6,0.23,0.23,0.09,0.1,0.0,0,within rounding tolerance
+m_49shDm,2026-04-12,Bologna,away,against,2,2,0,equal,2.16,2.29,0.13,0.065,12.0,12,1.52,1.65,0.63,0.64,0.0,0,unresolved: open play xG differs by +0.13; shot counts equal
+m_3iuzhl,2026-04-20,Fiorentina,home,for,1,1,0,equal,1.26,1.26,0.0,0.075,14.0,14,0.93,0.94,0.33,0.32,0.0,0,equal
+m_3iuzhl,2026-04-20,Fiorentina,home,against,1,1,0,equal,1.14,1.13,-0.01,0.03,5.0,5,1.0,0.99,0.14,0.14,0.0,0,within rounding tolerance
+m_1iRFOu,2026-04-25,Hellas Verona,away,for,0,0,0,equal,0.66,0.65,-0.01,0.065,12.0,12,0.44,0.43,0.23,0.22,0.0,0,within rounding tolerance
+m_1iRFOu,2026-04-25,Hellas Verona,away,against,0,0,0,equal,0.32,0.33,0.01,0.035,6.0,6,0.29,0.31,0.04,0.02,0.0,0,within rounding tolerance
+m_3mAUQI,2026-05-01,Pisa,away,for,2,2,0,equal,0.88,0.87,-0.01,0.04,7.0,7,0.82,0.81,0.06,0.06,0.0,0,within rounding tolerance
+m_3mAUQI,2026-05-01,Pisa,away,against,1,1,0,equal,2.23,2.79,0.56,0.09,17.0,17,2.05,2.62,0.18,0.17,0.0,0,unresolved: open play xG differs by +0.57; shot counts equal
+m_3kVvHE,2026-05-09,Juventus,home,for,0,0,0,equal,0.88,0.87,-0.01,0.045,8.0,8,0.73,0.72,0.15,0.15,0.0,0,within rounding tolerance
+m_3kVvHE,2026-05-09,Juventus,home,against,1,1,0,equal,2.29,2.29,0.0,0.08,15.0,15,1.71,1.71,0.58,0.58,0.0,0,equal
+m_1pFj4w,2026-05-17,Sassuolo,away,for,3,3,0,equal,1.26,1.24,-0.02,0.06,11.0,11,1.14,1.12,0.12,0.12,0.0,0,within rounding tolerance
+m_1pFj4w,2026-05-17,Sassuolo,away,against,2,2,0,equal,2.45,2.45,0.0,0.08,15.0,15,2.23,2.24,0.22,0.21,0.0,0,equal
+m_0oKzBO,2026-05-24,Genoa,home,for,1,1,0,equal,1.43,1.43,0.0,0.05,9.0,9,1.15,1.42,0.28,0.01,0.0,0,equal
+m_0oKzBO,2026-05-24,Genoa,home,against,0,0,0,equal,0.68,0.68,0.0,0.045,8.0,8,0.37,0.37,0.31,0.31,0.0,0,equal

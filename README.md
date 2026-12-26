@@ -1,6 +1,8 @@
 # Club intelligence
 
-A local dashboard for club xG and player analysis in Europe's Big 5 football leagues: the Premier League, LaLiga, Serie A, the Bundesliga and Ligue 1. The app is Python (Streamlit). The player analysis is R.
+**Live app:** coming soon
+
+A dashboard for club xG and player analysis in Europe's Big 5 football leagues: the Premier League, LaLiga, Serie A, the Bundesliga and Ligue 1. The app is Python (Streamlit). The player analysis is R.
 
 ![Player map: wingers placed by playing style](docs/screenshots/player_map.png)
 
@@ -46,11 +48,15 @@ python -m venv .venv
 .venv\Scripts\python.exe -m streamlit run app.py
 ```
 
-The three player views work straight away, because their tables are in this repository. The three club views need an export first (below). Until then they show the command to run.
+All six views work straight away. The app only reads the CSVs in this repository, so it needs no API key and makes no API calls.
+
+## Deploy the app
+
+The app runs on [Streamlit Community Cloud](https://share.streamlit.io) as it is: branch `master`, main file `app.py`, Python 3.14, no secrets. `requirements.txt` holds the pinned packages. A push to `master` updates the live app.
 
 ## Build the data
 
-You need a [PitchAPI](https://pitchapi.dev) key, saved as `PITCH_API_KEY` in your user `.Renviron`. Python and R both read it from there. Never put it in this folder.
+Only needed to refresh the data. You need a [PitchAPI](https://pitchapi.dev) key, saved as `PITCH_API_KEY` in your user `.Renviron`. Python and R both read it from there. Never put it in this folder.
 
 **Club views (Python).** One full league-season takes about 900 to 1,150 calls.
 
@@ -90,7 +96,7 @@ If new data contradicts a sentence in the findings, `R/run_players.R` stops at i
 & $r tests/test_player_analysis.R
 & $r R/write_findings.R --check
 .venv\Scripts\python.exe tests/check_player_views.py   # player views
-.venv\Scripts\python.exe tests/check_app.py            # club views; needs every competition exported
+.venv\Scripts\python.exe tests/check_app.py            # club views
 ```
 
 ## Screenshots
@@ -103,7 +109,7 @@ If new data contradicts a sentence in the findings, `R/run_players.R` stops at i
 
 ## Data sources
 
-- **[PitchAPI](https://pitchapi.dev)** supplies fixtures, results, shots, xG, line-ups and player stats. Its [terms](https://pitchapi.dev/terms) allow redistribution, so the tidy player tables are included here. Raw responses are not.
+- **[PitchAPI](https://pitchapi.dev)** supplies fixtures, results, shots, xG, line-ups and player stats. Its [terms](https://pitchapi.dev/terms) allow redistribution, so the tidy club files (`output/`) and player tables (`data/processed/players/`) are included here. Raw responses are not.
 - **[football-data.co.uk](https://www.football-data.co.uk)** supplies the official shot counts used in the shot count check. That data is for private use, so only averages are published.
 
 Every player table and column is described in the [data dictionary](docs/data_dictionary.md).

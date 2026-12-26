@@ -7,7 +7,7 @@ is also the app's team list for the competition (team ID, name, file slug, point
 
 Run:  .venv\\Scripts\\python.exe league_xg.py                              # LaLiga 2025/26
       .venv\\Scripts\\python.exe league_xg.py --competition ligue-1-2025-26
-Output: output/<competition>/league_team_xg.csv (gitignored)
+Output: output/<competition>/league_team_xg.csv
 """
 
 from __future__ import annotations

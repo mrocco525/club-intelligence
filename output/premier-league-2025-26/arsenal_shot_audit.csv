@@ -1,0 +1,77 @@
+match_id,date,opponent,venue,side,scoreline_goals_fixtures,shot_goals_shots,own_goals_credited,goal_status,match_xg_stats,shot_xg_shots,xg_diff_shots_minus_stats,rounding_tolerance,shots_stats,shots_shots,open_xg_stats,open_xg_shots,set_xg_stats,set_xg_shots,pen_xg_stats,pen_xg_shots,xg_status
+m_2RfPIg,2025-08-17,Manchester United,away,for,1,1,0,equal,1.31,1.31,0.0,0.05,9.0,9,0.28,0.28,1.02,1.03,0.0,0,equal
+m_2RfPIg,2025-08-17,Manchester United,away,against,0,0,0,equal,1.52,1.54,0.02,0.115,22.0,22,1.29,1.3,0.23,0.24,0.0,0,within rounding tolerance
+m_3yuZtZ,2025-08-23,Leeds United,home,for,5,5,0,equal,2.88,2.89,0.01,0.095,18.0,18,0.96,0.96,1.13,1.14,0.79,0.79,within rounding tolerance
+m_3yuZtZ,2025-08-23,Leeds United,home,against,0,0,0,equal,0.17,0.17,0.0,0.02,3.0,3,0.07,0.07,0.1,0.1,0.0,0,equal
+m_0lzfjT,2025-08-31,Liverpool,away,for,0,0,0,equal,0.49,0.49,0.0,0.06,11.0,11,0.3,0.29,0.19,0.2,0.0,0,equal
+m_0lzfjT,2025-08-31,Liverpool,away,against,1,1,0,equal,0.52,0.51,-0.01,0.05,9.0,9,0.45,0.44,0.07,0.07,0.0,0,within rounding tolerance
+m_361ZRb,2025-09-13,Nottingham Forest,home,for,3,3,0,equal,1.84,1.84,0.0,0.085,16.0,16,1.01,1.06,0.82,0.78,0.0,0,equal
+m_361ZRb,2025-09-13,Nottingham Forest,home,against,0,0,0,equal,0.2,0.19,-0.01,0.03,5.0,5,0.18,0.19,0.02,0,0.0,0,within rounding tolerance
+m_2OpPvp,2025-09-21,Manchester City,home,for,1,1,0,equal,0.89,0.89,0.0,0.065,12.0,12,0.57,0.57,0.32,0.32,0.0,0,equal
+m_2OpPvp,2025-09-21,Manchester City,home,against,1,1,0,equal,0.87,0.91,0.04,0.03,5.0,5,0.87,0.91,0.0,0,0.0,0,unresolved: open play xG differs by +0.04; shot counts equal
+m_1nGTH2,2025-09-28,Newcastle United,away,for,2,2,0,equal,2.04,2.03,-0.01,0.105,20.0,20,1.42,1.4,0.62,0.63,0.0,0,within rounding tolerance
+m_1nGTH2,2025-09-28,Newcastle United,away,against,1,1,0,equal,0.61,0.61,0.0,0.045,8.0,8,0.18,0.18,0.43,0.43,0.0,0,equal
+m_2Kmid1,2025-10-04,West Ham United,home,for,2,2,0,equal,2.77,2.93,0.16,0.11,21.0,21,1.61,1.77,0.37,0.37,0.78,0.79,unresolved: open play xG differs by +0.16; shot counts equal
+m_2Kmid1,2025-10-04,West Ham United,home,against,0,0,0,equal,0.49,0.43,-0.06,0.025,4.0,4,0.03,0.02,0.46,0.41,0.0,0,unresolved: set play xG differs by -0.05; shot counts equal
+m_0P1hMC,2025-10-18,Fulham,away,for,1,1,0,equal,1.87,1.92,0.05,0.085,16.0,16,1.34,1.39,0.53,0.53,0.0,0,within rounding tolerance
+m_0P1hMC,2025-10-18,Fulham,away,against,0,0,0,equal,0.44,0.4,-0.04,0.05,9.0,9,0.3,0.32,0.14,0.08,0.0,0,within rounding tolerance
+m_1L3wwP,2025-10-26,Crystal Palace,home,for,1,1,0,equal,0.92,0.95,0.03,0.055,10.0,10,0.17,0.17,0.75,0.78,0.0,0,within rounding tolerance
+m_1L3wwP,2025-10-26,Crystal Palace,home,against,0,0,0,equal,0.45,0.51,0.06,0.04,7.0,7,0.4,0.45,0.06,0.06,0.0,0,unresolved: open play xG differs by +0.05; shot counts equal
+m_0vzkVa,2025-11-01,Burnley,away,for,2,2,0,equal,2.42,2.42,0.0,0.065,12.0,12,1.37,1.36,1.06,1.06,0.0,0,equal
+m_0vzkVa,2025-11-01,Burnley,away,against,0,0,0,equal,0.42,0.35,-0.07,0.02,3.0,3,0.02,0.02,0.4,0.33,0.0,0,unresolved: set play xG differs by -0.07; shot counts equal
+m_2KM5ri,2025-11-08,Sunderland,away,for,2,2,0,equal,1.91,2.01,0.1,0.09,17.0,17,1.56,1.66,0.35,0.35,0.0,0,unresolved: open play xG differs by +0.10; shot counts equal
+m_2KM5ri,2025-11-08,Sunderland,away,against,2,2,0,equal,0.44,0.43,-0.01,0.035,6.0,6,0.3,0.3,0.13,0.13,0.0,0,within rounding tolerance
+m_3r4Nzz,2025-11-23,Tottenham Hotspur,home,for,4,4,0,equal,1.93,1.92,-0.01,0.09,17.0,17,1.22,1.22,0.71,0.7,0.0,0,within rounding tolerance
+m_3r4Nzz,2025-11-23,Tottenham Hotspur,home,against,1,1,0,equal,0.07,0.08,0.01,0.02,3.0,3,0.07,0.08,0.0,0,0.0,0,within rounding tolerance
+m_3Qv1uX,2025-11-30,Chelsea,away,for,1,1,0,equal,1.26,1.05,-0.21,0.045,8.0,8,1.13,0.92,0.13,0.13,0.0,0,unresolved: open play xG differs by -0.21; shot counts equal
+m_3Qv1uX,2025-11-30,Chelsea,away,against,1,1,0,equal,0.79,0.8,0.01,0.06,11.0,11,0.38,0.38,0.42,0.42,0.0,0,within rounding tolerance
+m_02U7RD,2025-12-03,Brentford,home,for,2,2,0,equal,1.77,1.81,0.04,0.08,15.0,15,1.77,1.81,0.0,0,0.0,0,within rounding tolerance
+m_02U7RD,2025-12-03,Brentford,home,against,0,0,0,equal,0.35,0.3,-0.05,0.035,6.0,6,0.07,0.07,0.27,0.23,0.0,0,unresolved: set play xG differs by -0.04; shot counts equal
+m_4eiVBq,2025-12-06,Aston Villa,away,for,1,1,0,equal,1.92,1.92,0.0,0.08,15.0,15,1.52,1.52,0.4,0.4,0.0,0,equal
+m_4eiVBq,2025-12-06,Aston Villa,away,against,2,2,0,equal,2.16,2.28,0.12,0.08,15.0,15,1.99,2.16,0.17,0.12,0.0,0,unresolved: open play xG differs by +0.17; shot counts equal
+m_3p7rH6,2025-12-13,Wolverhampton Wanderers,home,for,2,0,2,own goal (confirmed),1.39,1.1,-0.29,0.085,16.0,16,1.09,0.82,0.3,0.28,0.0,0,unresolved: open play xG differs by -0.27; shot counts equal
+m_3p7rH6,2025-12-13,Wolverhampton Wanderers,home,against,1,1,0,equal,0.31,0.32,0.01,0.02,3.0,3,0.31,0.32,0.0,0,0.0,0,within rounding tolerance
+m_3lrEz0,2025-12-20,Everton,away,for,1,1,0,equal,2.0,2.14,0.14,0.07,13.0,13,1.19,1.33,0.02,0.02,0.78,0.79,unresolved: open play xG differs by +0.14; shot counts equal
+m_3lrEz0,2025-12-20,Everton,away,against,0,0,0,equal,0.2,0.19,-0.01,0.03,5.0,5,0.12,0.11,0.09,0.08,0.0,0,within rounding tolerance
+m_2BEAbD,2025-12-27,Brighton & Hove Albion,home,for,2,1,1,own goal (confirmed),3.08,3.26,0.18,0.125,24.0,24,2.99,3.18,0.08,0.08,0.0,0,unresolved: open play xG differs by +0.19; shot counts equal
+m_2BEAbD,2025-12-27,Brighton & Hove Albion,home,against,1,1,0,equal,0.85,0.85,0.0,0.045,8.0,8,0.62,0.62,0.23,0.23,0.0,0,equal
+m_313M59,2025-12-30,Aston Villa,home,for,4,4,0,equal,3.04,3.04,0.0,0.115,22.0,22,2.37,2.36,0.68,0.68,0.0,0,equal
+m_313M59,2025-12-30,Aston Villa,home,against,1,1,0,equal,2.52,3.38,0.86,0.06,11.0,11,2.51,3.37,0.01,0.01,0.0,0,unresolved: open play xG differs by +0.86; shot counts equal
+m_2qrEtZ,2026-01-03,AFC Bournemouth,away,for,3,3,0,equal,1.13,1.13,0.0,0.065,12.0,12,0.74,0.74,0.39,0.39,0.0,0,equal
+m_2qrEtZ,2026-01-03,AFC Bournemouth,away,against,2,2,0,equal,1.43,1.35,-0.08,0.08,15.0,15,1.32,1.23,0.12,0.12,0.0,0,within rounding tolerance
+m_3tA8DI,2026-01-08,Liverpool,home,for,0,0,0,equal,0.57,0.58,0.01,0.05,9.0,9,0.43,0.44,0.14,0.14,0.0,0,within rounding tolerance
+m_3tA8DI,2026-01-08,Liverpool,home,against,0,0,0,equal,0.31,0.31,0.0,0.045,8.0,8,0.23,0.22,0.09,0.09,0.0,0,equal
+m_3mBN1T,2026-01-17,Nottingham Forest,away,for,0,0,0,equal,2.1,2.1,0.0,0.08,15.0,15,0.7,0.7,1.39,1.4,0.0,0,equal
+m_3mBN1T,2026-01-17,Nottingham Forest,away,against,0,0,0,equal,0.34,0.34,0.0,0.035,6.0,6,0.32,0.32,0.02,0.02,0.0,0,equal
+m_4Qdjxp,2026-01-25,Manchester United,home,for,2,1,1,own goal (confirmed),1.19,1.19,0.0,0.08,15.0,15,0.42,0.41,0.78,0.78,0.0,0,equal
+m_4Qdjxp,2026-01-25,Manchester United,home,against,3,3,0,equal,0.71,0.71,0.0,0.055,10.0,10,0.71,0.71,0.0,0,0.0,0,equal
+m_3WIA6P,2026-01-31,Leeds United,away,for,4,4,0,equal,2.19,2.19,0.0,0.08,15.0,15,1.35,1.34,0.85,0.85,0.0,0,equal
+m_3WIA6P,2026-01-31,Leeds United,away,against,0,0,0,equal,0.15,0.11,-0.04,0.02,3.0,3,0.05,0.05,0.1,0.06,0.0,0,unresolved: set play xG differs by -0.04; shot counts equal
+m_3O1CUP,2026-02-07,Sunderland,home,for,3,3,0,equal,1.49,1.48,-0.01,0.085,16.0,16,1.29,1.29,0.2,0.19,0.0,0,within rounding tolerance
+m_3O1CUP,2026-02-07,Sunderland,home,against,0,0,0,equal,0.19,0.15,-0.04,0.03,5.0,5,0.08,0.08,0.11,0.07,0.0,0,unresolved: set play xG differs by -0.04; shot counts equal
+m_2myjEe,2026-02-12,Brentford,away,for,1,1,0,equal,0.6,0.59,-0.01,0.04,7.0,7,0.29,0.29,0.31,0.3,0.0,0,within rounding tolerance
+m_2myjEe,2026-02-12,Brentford,away,against,1,1,0,equal,1.51,1.5,-0.01,0.065,12.0,12,0.69,0.69,0.81,0.81,0.0,0,within rounding tolerance
+m_0GlV5j,2026-02-18,Wolverhampton Wanderers,away,for,2,2,0,equal,1.6,1.61,0.01,0.055,10.0,10,1.54,1.55,0.06,0.06,0.0,0,within rounding tolerance
+m_0GlV5j,2026-02-18,Wolverhampton Wanderers,away,against,2,2,0,equal,0.29,0.3,0.01,0.03,5.0,5,0.21,0.26,0.08,0.04,0.0,0,within rounding tolerance
+m_38aGMH,2026-02-22,Tottenham Hotspur,away,for,4,4,0,equal,2.07,2.06,-0.01,0.105,20.0,20,1.59,1.82,0.48,0.24,0.0,0,within rounding tolerance
+m_38aGMH,2026-02-22,Tottenham Hotspur,away,against,1,1,0,equal,0.76,0.69,-0.07,0.035,6.0,6,0.76,0.69,0.0,0,0.0,0,unresolved: open play xG differs by -0.07; shot counts equal
+m_1wEgWt,2026-03-01,Chelsea,home,for,2,2,0,equal,1.09,1.08,-0.01,0.065,12.0,12,0.56,0.55,0.53,0.53,0.0,0,within rounding tolerance
+m_1wEgWt,2026-03-01,Chelsea,home,against,1,0,1,own goal (confirmed),1.07,1.08,0.01,0.05,9.0,9,0.31,0.31,0.76,0.77,0.0,0,within rounding tolerance
+m_0Z4lMM,2026-03-04,Brighton & Hove Albion,away,for,1,1,0,equal,0.47,0.46,-0.01,0.04,7.0,7,0.22,0.22,0.25,0.24,0.0,0,within rounding tolerance
+m_0Z4lMM,2026-03-04,Brighton & Hove Albion,away,against,0,0,0,equal,0.82,0.82,0.0,0.06,11.0,11,0.82,0.82,0.0,0,0.0,0,equal
+m_0aQZpr,2026-03-14,Everton,home,for,2,2,0,equal,2.7,2.71,0.01,0.13,25.0,25,2.4,1.42,0.3,1.29,0.0,0,within rounding tolerance
+m_0aQZpr,2026-03-14,Everton,home,against,0,0,0,equal,1.05,1.2,0.15,0.05,9.0,9,0.89,1.03,0.16,0.17,0.0,0,unresolved: open play xG differs by +0.14; shot counts equal
+m_2eItHo,2026-04-11,AFC Bournemouth,home,for,1,1,0,equal,2.32,2.31,-0.01,0.08,15.0,15,0.18,0.2,1.35,1.32,0.78,0.79,within rounding tolerance
+m_2eItHo,2026-04-11,AFC Bournemouth,home,against,2,2,0,equal,1.19,1.34,0.15,0.045,8.0,8,1.19,1.34,0.0,0,0.0,0,unresolved: open play xG differs by +0.15; shot counts equal
+m_2JYOOZ,2026-04-19,Manchester City,away,for,1,1,0,equal,1.62,1.56,-0.06,0.05,9.0,9,1.32,1.25,0.3,0.31,0.0,0,unresolved: open play xG differs by -0.07; shot counts equal
+m_2JYOOZ,2026-04-19,Manchester City,away,against,2,2,0,equal,1.36,1.37,0.01,0.08,15.0,15,0.98,1.03,0.38,0.34,0.0,0,within rounding tolerance
+m_3msroG,2026-04-25,Newcastle United,home,for,1,1,0,equal,0.49,0.5,0.01,0.06,11.0,11,0.38,0.38,0.11,0.12,0.0,0,within rounding tolerance
+m_3msroG,2026-04-25,Newcastle United,home,against,0,0,0,equal,1.0,0.99,-0.01,0.07,13.0,13,0.81,0.81,0.19,0.18,0.0,0,within rounding tolerance
+m_3Pk8ty,2026-05-02,Fulham,home,for,3,3,0,equal,3.22,3.26,0.04,0.095,18.0,18,0.9,0.9,2.32,2.36,0.0,0,within rounding tolerance
+m_3Pk8ty,2026-05-02,Fulham,home,against,0,0,0,equal,0.37,0.38,0.01,0.055,10.0,10,0.11,0.12,0.26,0.26,0.0,0,within rounding tolerance
+m_4W0FFm,2026-05-10,West Ham United,away,for,1,1,0,equal,1.18,1.22,0.04,0.08,15.0,15,0.35,0.34,0.83,0.88,0.0,0,within rounding tolerance
+m_4W0FFm,2026-05-10,West Ham United,away,against,0,0,0,equal,1.15,1.16,0.01,0.05,9.0,9,1.11,1.11,0.05,0.05,0.0,0,within rounding tolerance
+m_1kMDO1,2026-05-18,Burnley,home,for,1,1,0,equal,1.29,1.29,0.0,0.07,13.0,13,0.91,0.9,0.39,0.39,0.0,0,equal
+m_1kMDO1,2026-05-18,Burnley,home,against,0,0,0,equal,0.19,0.19,0.0,0.03,5.0,5,0.17,0.17,0.02,0.02,0.0,0,equal
+m_1gBZfF,2026-05-24,Crystal Palace,away,for,2,2,0,equal,2.53,2.53,0.0,0.09,17.0,17,2.42,2.49,0.12,0.04,0.0,0,equal
+m_1gBZfF,2026-05-24,Crystal Palace,away,against,1,1,0,equal,0.98,0.98,0.0,0.045,8.0,8,0.88,0.88,0.1,0.1,0.0,0,equal

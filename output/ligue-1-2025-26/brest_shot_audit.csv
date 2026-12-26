@@ -1,0 +1,69 @@
+match_id,date,opponent,venue,side,scoreline_goals_fixtures,shot_goals_shots,own_goals_credited,goal_status,match_xg_stats,shot_xg_shots,xg_diff_shots_minus_stats,rounding_tolerance,shots_stats,shots_shots,open_xg_stats,open_xg_shots,set_xg_stats,set_xg_shots,pen_xg_stats,pen_xg_shots,xg_status
+m_3Iplye,2025-08-17,Lille,home,for,3,3,0,equal,2.01,2.02,0.01,0.095,18.0,18,1.73,1.16,0.28,0.86,0.0,0,within rounding tolerance
+m_3Iplye,2025-08-17,Lille,home,against,3,3,0,equal,1.62,1.61,-0.01,0.055,10.0,10,1.22,1.21,0.4,0.4,0.0,0,within rounding tolerance
+m_3BokTO,2025-08-24,Toulouse,away,for,0,0,0,equal,0.97,0.94,-0.03,0.085,16.0,16,0.35,0.34,0.62,0.6,0.0,0,within rounding tolerance
+m_3BokTO,2025-08-24,Toulouse,away,against,2,2,0,equal,1.28,1.29,0.01,0.035,6.0,6,1.22,1.22,0.06,0.07,0.0,0,within rounding tolerance
+m_2Hze8K,2025-08-29,Lens,away,for,1,1,0,equal,1.08,1.06,-0.02,0.05,9.0,9,0.98,0.96,0.1,0.1,0.0,0,within rounding tolerance
+m_2Hze8K,2025-08-29,Lens,away,against,3,3,0,equal,3.99,4.0,0.01,0.155,30.0,30,1.97,1.97,1.23,1.24,0.79,0.79,within rounding tolerance
+m_08GWr2,2025-09-14,Paris FC,home,for,1,1,0,equal,2.57,2.74,0.17,0.12,23.0,23,0.86,0.94,0.92,1.01,0.79,0.79,unresolved: set play xG differs by +0.09; shot counts equal
+m_08GWr2,2025-09-14,Paris FC,home,against,2,2,0,equal,1.55,1.71,0.16,0.04,7.0,7,1.55,1.71,0.0,0,0.0,0,unresolved: open play xG differs by +0.16; shot counts equal
+m_1JNMA0,2025-09-20,Nice,home,for,4,4,0,equal,2.03,2.02,-0.01,0.06,11.0,11,1.93,1.95,0.1,0.07,0.0,0,within rounding tolerance
+m_1JNMA0,2025-09-20,Nice,home,against,1,1,0,equal,2.33,2.32,-0.01,0.11,21.0,21,1.78,1.77,0.55,0.55,0.0,0,within rounding tolerance
+m_1CefB6,2025-09-28,Angers,away,for,2,2,0,equal,1.56,1.53,-0.03,0.04,7.0,7,0.59,0.59,0.19,0.15,0.79,0.79,within rounding tolerance
+m_1CefB6,2025-09-28,Angers,away,against,0,0,0,equal,0.48,0.5,0.02,0.06,11.0,11,0.28,0.3,0.2,0.2,0.0,0,within rounding tolerance
+m_1ipNk1,2025-10-04,Nantes,home,for,0,0,0,equal,1.51,1.5,-0.01,0.09,17.0,17,1.36,1.36,0.15,0.14,0.0,0,within rounding tolerance
+m_1ipNk1,2025-10-04,Nantes,home,against,0,0,0,equal,0.15,0.18,0.03,0.035,6.0,6,0.13,0.16,0.02,0.02,0.0,0,within rounding tolerance
+m_3I2lTQ,2025-10-19,Lorient,away,for,3,2,1,own goal (confirmed),1.59,1.6,0.01,0.045,8.0,8,0.68,0.69,0.12,0.12,0.79,0.79,within rounding tolerance
+m_3I2lTQ,2025-10-19,Lorient,away,against,3,3,0,equal,1.2,1.2,0.0,0.065,12.0,12,0.85,0.85,0.36,0.35,0.0,0,equal
+m_2m0e0O,2025-10-25,Paris Saint-Germain,home,for,0,0,0,equal,1.62,1.61,-0.01,0.045,8.0,8,0.78,0.78,0.05,0.04,0.79,0.79,within rounding tolerance
+m_2m0e0O,2025-10-25,Paris Saint-Germain,home,against,3,3,0,equal,2.07,2.07,0.0,0.095,18.0,18,1.77,1.76,0.3,0.31,0.0,0,equal
+m_2D2KKQ,2025-10-29,Le Havre,away,for,0,0,0,equal,0.55,0.55,0.0,0.045,8.0,8,0.52,0.51,0.04,0.04,0.0,0,equal
+m_2D2KKQ,2025-10-29,Le Havre,away,against,1,1,0,equal,1.01,1.0,-0.01,0.07,13.0,13,0.9,0.91,0.1,0.09,0.0,0,within rounding tolerance
+m_3Qr8J5,2025-11-02,Lyon,home,for,0,0,0,equal,1.49,1.5,0.01,0.07,13.0,13,1.32,1.33,0.17,0.17,0.0,0,within rounding tolerance
+m_3Qr8J5,2025-11-02,Lyon,home,against,0,0,0,equal,0.2,0.2,0.0,0.025,4.0,4,0.15,0.15,0.05,0.05,0.0,0,equal
+m_2lKiE7,2025-11-08,Marseille,away,for,0,0,0,equal,0.74,0.94,0.2,0.025,4.0,4,0.74,0.94,0.0,0,0.0,0,unresolved: open play xG differs by +0.20; shot counts equal
+m_2lKiE7,2025-11-08,Marseille,away,against,3,3,0,equal,3.46,3.46,0.0,0.1,19.0,19,2.54,2.53,0.14,0.14,0.78,0.79,equal
+m_09HWjP,2025-11-23,Metz,home,for,3,3,0,equal,3.11,3.11,0.0,0.105,20.0,20,1.31,1.33,0.22,0.2,1.58,1.58,equal
+m_09HWjP,2025-11-23,Metz,home,against,2,1,1,own goal (confirmed),1.05,0.95,-0.1,0.04,7.0,7,0.99,0.89,0.06,0.06,0.0,0,unresolved: open play xG differs by -0.10; shot counts equal
+m_1MRup7,2025-11-30,Strasbourg,away,for,2,2,0,equal,1.05,1.05,0.0,0.04,7.0,7,0.27,0.26,0.0,0,0.78,0.79,equal
+m_1MRup7,2025-11-30,Strasbourg,away,against,1,1,0,equal,0.8,0.79,-0.01,0.075,14.0,14,0.55,0.55,0.25,0.24,0.0,0,within rounding tolerance
+m_47Arud,2025-12-05,Monaco,home,for,1,1,0,equal,1.53,1.57,0.04,0.065,12.0,12,0.85,0.85,0.68,0.72,0.0,0,within rounding tolerance
+m_47Arud,2025-12-05,Monaco,home,against,0,0,0,equal,0.6,0.61,0.01,0.055,10.0,10,0.6,0.61,0.0,0,0.0,0,within rounding tolerance
+m_1k7Ns4,2025-12-13,Rennes,away,for,1,1,0,equal,0.82,0.83,0.01,0.075,14.0,14,0.72,0.73,0.1,0.1,0.0,0,within rounding tolerance
+m_1k7Ns4,2025-12-13,Rennes,away,against,3,3,0,equal,2.23,2.24,0.01,0.05,9.0,9,2.13,2.14,0.1,0.1,0.0,0,within rounding tolerance
+m_4CRbU8,2026-01-04,Auxerre,home,for,2,2,0,equal,1.88,1.88,0.0,0.06,11.0,11,1.7,1.7,0.18,0.18,0.0,0,equal
+m_4CRbU8,2026-01-04,Auxerre,home,against,0,0,0,equal,0.74,0.72,-0.02,0.055,10.0,10,0.67,0.66,0.07,0.06,0.0,0,within rounding tolerance
+m_476kY9,2026-01-18,Lyon,away,for,1,1,0,equal,0.68,0.68,0.0,0.03,5.0,5,0.08,0.08,0.6,0.6,0.0,0,equal
+m_476kY9,2026-01-18,Lyon,away,against,2,2,0,equal,1.98,2.01,0.03,0.1,19.0,19,1.69,1.71,0.29,0.3,0.0,0,within rounding tolerance
+m_4M9b0X,2026-01-25,Toulouse,home,for,0,0,0,equal,1.0,1.04,0.04,0.07,13.0,13,0.79,0.82,0.21,0.22,0.0,0,within rounding tolerance
+m_4M9b0X,2026-01-25,Toulouse,home,against,2,2,0,equal,0.37,0.43,0.06,0.045,8.0,8,0.19,0.27,0.18,0.16,0.0,0,unresolved: open play xG differs by +0.08; shot counts equal
+m_2zCcpT,2026-02-01,Nice,away,for,2,2,0,equal,1.68,1.82,0.14,0.065,12.0,12,0.73,0.85,0.16,0.18,0.79,0.79,unresolved: open play xG differs by +0.12; shot counts equal
+m_2zCcpT,2026-02-01,Nice,away,against,2,2,0,equal,1.2,1.19,-0.01,0.08,15.0,15,0.95,0.95,0.25,0.24,0.0,0,within rounding tolerance
+m_1nJX2C,2026-02-07,Lorient,home,for,2,2,0,equal,1.73,1.83,0.1,0.065,12.0,12,1.46,1.53,0.27,0.3,0.0,0,unresolved: open play xG differs by +0.07; shot counts equal
+m_1nJX2C,2026-02-07,Lorient,home,against,0,0,0,equal,0.74,0.72,-0.02,0.07,13.0,13,0.63,0.62,0.11,0.1,0.0,0,within rounding tolerance
+m_38y9el,2026-02-14,Lille,away,for,1,1,0,equal,0.7,0.68,-0.02,0.06,11.0,11,0.69,0.67,0.01,0.01,0.0,0,within rounding tolerance
+m_38y9el,2026-02-14,Lille,away,against,1,1,0,equal,1.65,1.65,0.0,0.105,20.0,20,1.09,1.09,0.56,0.56,0.0,0,equal
+m_03AVLb,2026-02-20,Marseille,home,for,2,2,0,equal,1.26,1.27,0.01,0.065,12.0,12,1.09,1.09,0.17,0.18,0.0,0,within rounding tolerance
+m_03AVLb,2026-02-20,Marseille,home,against,0,0,0,equal,1.69,1.7,0.01,0.09,17.0,17,0.68,0.69,0.22,0.22,0.79,0.79,within rounding tolerance
+m_2LMelm,2026-03-01,Metz,away,for,1,1,0,equal,0.87,0.91,0.04,0.035,6.0,6,0.87,0.91,0.0,0,0.0,0,unresolved: open play xG differs by +0.04; shot counts equal
+m_2LMelm,2026-03-01,Metz,away,against,0,0,0,equal,1.52,1.52,0.0,0.125,24.0,24,0.72,0.72,0.8,0.8,0.0,0,equal
+m_1ryuAZ,2026-03-08,Le Havre,home,for,2,2,0,equal,1.11,1.09,-0.02,0.06,11.0,11,0.95,0.99,0.16,0.1,0.0,0,within rounding tolerance
+m_1ryuAZ,2026-03-08,Le Havre,home,against,0,0,0,equal,0.91,0.91,0.0,0.075,14.0,14,0.83,0.84,0.08,0.07,0.0,0,equal
+m_3xgegX,2026-03-14,Monaco,away,for,0,0,0,equal,1.48,1.48,0.0,0.07,13.0,13,0.47,0.47,1.0,1.01,0.0,0,equal
+m_3xgegX,2026-03-14,Monaco,away,against,2,2,0,equal,2.29,2.31,0.02,0.055,10.0,10,1.67,1.67,0.62,0.64,0.0,0,within rounding tolerance
+m_1PEpzh,2026-03-21,Auxerre,away,for,0,0,0,equal,0.94,0.93,-0.01,0.05,9.0,9,0.83,0.82,0.11,0.11,0.0,0,within rounding tolerance
+m_1PEpzh,2026-03-21,Auxerre,away,against,3,3,0,equal,1.28,1.29,0.01,0.06,11.0,11,0.86,0.87,0.42,0.42,0.0,0,within rounding tolerance
+m_1RPGFZ,2026-04-04,Rennes,home,for,3,3,0,equal,1.3,1.3,0.0,0.055,10.0,10,0.96,0.96,0.34,0.34,0.0,0,equal
+m_1RPGFZ,2026-04-04,Rennes,home,against,4,4,0,equal,2.95,2.99,0.04,0.08,15.0,15,1.15,1.17,0.23,0.24,1.57,1.58,within rounding tolerance
+m_0Hjil2,2026-04-19,Nantes,away,for,1,1,0,equal,0.42,0.39,-0.03,0.025,4.0,4,0.11,0.11,0.31,0.28,0.0,0,unresolved: set play xG differs by -0.03; shot counts equal
+m_0Hjil2,2026-04-19,Nantes,away,against,1,1,0,equal,0.92,0.93,0.01,0.09,17.0,17,0.58,0.61,0.34,0.32,0.0,0,within rounding tolerance
+m_07KQy4,2026-04-24,Lens,home,for,3,3,0,equal,0.25,0.25,0.0,0.035,6.0,6,0.23,0.23,0.02,0.02,0.0,0,equal
+m_07KQy4,2026-04-24,Lens,home,against,3,3,0,equal,2.76,2.9,0.14,0.13,25.0,25,2.68,2.82,0.08,0.08,0.0,0,unresolved: open play xG differs by +0.14; shot counts equal
+m_41rhSn,2026-05-03,Paris FC,away,for,0,0,0,equal,0.79,0.8,0.01,0.055,10.0,10,0.67,0.68,0.12,0.12,0.0,0,within rounding tolerance
+m_41rhSn,2026-05-03,Paris FC,away,against,4,4,0,equal,1.86,1.87,0.01,0.09,17.0,17,1.08,1.08,0.78,0.79,0.0,0,within rounding tolerance
+m_4I1MNK,2026-05-10,Paris Saint-Germain,away,for,0,0,0,equal,0.17,0.17,0.0,0.02,3.0,3,0.12,0.12,0.05,0.05,0.0,0,equal
+m_4I1MNK,2026-05-10,Paris Saint-Germain,away,against,1,1,0,equal,1.49,1.52,0.03,0.12,23.0,23,0.99,1.03,0.5,0.49,0.0,0,within rounding tolerance
+m_4dxUuk,2026-05-13,Strasbourg,home,for,1,1,0,equal,3.06,3.09,0.03,0.11,21.0,21,1.75,1.77,1.31,1.32,0.0,0,within rounding tolerance
+m_4dxUuk,2026-05-13,Strasbourg,home,against,2,2,0,equal,2.02,2.01,-0.01,0.055,10.0,10,1.99,1.98,0.03,0.03,0.0,0,within rounding tolerance
+m_3bBYZ4,2026-05-17,Angers,home,for,1,1,0,equal,1.57,1.59,0.02,0.095,18.0,18,0.8,0.81,0.78,0.78,0.0,0,within rounding tolerance
+m_3bBYZ4,2026-05-17,Angers,home,against,1,1,0,equal,0.68,0.68,0.0,0.045,8.0,8,0.65,0.65,0.03,0.03,0.0,0,equal

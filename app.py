@@ -5,7 +5,7 @@ Views: Season Overview (KPIs, league benchmarks, weakest five-match stretch, rol
 maps, reconciliation) and Club Comparison (any two clubs in the same competition). Player map, Similar
 players and Shot projections live in player_views.py and read data/processed/players/ instead.
 
-Local-only, no API calls. Reads the gitignored CSVs under output/<competition>/ written by
+No API calls and no API key. Reads the committed CSVs under output/<competition>/ written by
 export_competition.py (league_xg, season_xg, fetch_shots and fetch_events for every team):
   league_team_xg.csv      every team's results and xG/xGA: the club list and the league benchmark
   <club>_xg.csv           results and full-match xG (/stats)
@@ -1029,7 +1029,7 @@ def main():
 
     if view == "Club Comparison":
         st.title(f"Club comparison — {comp.label}")
-        st.caption("Data source: PitchAPI (api.pitchapi.dev), read locally from output/. Both clubs, same competition.")
+        st.caption("Data source: PitchAPI (api.pitchapi.dev). Both clubs, same competition.")
         club_comparison(comp, teams)
         data_inventory(comp, teams)
         return

@@ -4,7 +4,7 @@ Match list comes from output/<competition>/<team>_xg.csv (written by season_xg.p
 responses are cached as responses/shots_<match_id>.json / stats_<match_id>.json and reused,
 so fixtures shared between teams are fetched once.
 
-Outputs (gitignored):
+Outputs:
   output/<competition>/<team>_shots.csv       one row per shot, side = for/against the selected team
   output/<competition>/<team>_shot_audit.csv  per match and side: scoreline vs shot goals, /stats xG vs
                                          summed /shots xG, with both sources' values kept

@@ -1,0 +1,935 @@
+match_id,date,opponent,venue,side,team_id,shot_id,period,minute,minute_added,x,y,xg,xgot,outcome,is_goal,situation,shot_type,is_inside_box,is_on_target,player,goal_crossed_y,own_goal
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_1deVxa,FirstHalf,2,,93.8,36.97,0.21,0,Miss,False,RegularPlay,LeftFoot,True,False,Dženan Pejčinović,25.94,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_2mIM7b,FirstHalf,10,,80.01,15.38,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Maximilian Arnold,45.61,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_3y0Tdg,FirstHalf,15,,76.97,24.84,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Lovro Majer,34.61,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_1ouyAt,FirstHalf,20,,86.46,21.55,0.02,0.8,Goal,True,RegularPlay,LeftFoot,False,True,Andreas Skov Olsen,37.13,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_3wJJoi,FirstHalf,22,,80.68,22.74,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Kilian Fischer,27.7,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_2ShC6e,FirstHalf,24,,81.58,28.45,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Maximilian Arnold,29.13,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,against,t_2m5aqN,s_2tyFRS,FirstHalf,25,,85.82,49.19,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Léo Scienza,42.29,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,against,t_2m5aqN,s_1uM38V,FirstHalf,29,,82.71,44.42,0.05,0.44,Goal,True,FreeKick,RightFoot,False,True,Léo Scienza,31.25,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,against,t_2m5aqN,s_1aMz0W,FirstHalf,30,,73.93,34.46,0.02,0.01,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Budu Zivzivadze,34.23,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,against,t_2m5aqN,s_2vT4Hj,FirstHalf,31,,86.57,48.7,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Tim Siersleben,23.23,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,against,t_2m5aqN,s_0Gr4Hv,FirstHalf,35,,101.3,37.28,0.53,0,Miss,False,RegularPlay,LeftFoot,True,False,Budu Zivzivadze,41.48,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_2gzzdb,FirstHalf,36,,100.83,34.31,0.45,0,Miss,False,RegularPlay,Header,True,False,Dženan Pejčinović,33.39,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_48WfkQ,FirstHalf,38,,87.21,30.87,0.36,0.24,AttemptSaved,False,RegularPlay,RightFoot,False,True,Patrick Wimmer,33.31,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_2EYY8s,FirstHalf,39,,92.2,32.47,0.07,0,Miss,False,FromCorner,RightFoot,True,False,Patrick Wimmer,26.4,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,against,t_2m5aqN,s_1sgTyr,SecondHalf,48,,83.05,49.05,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Léo Scienza,33.24,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_4Ven3A,SecondHalf,49,,80.68,21.83,0.03,0.01,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Maximilian Arnold,34.15,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_3BrEsk,SecondHalf,58,,101.21,40.39,0.07,0,Miss,False,FromCorner,Header,True,False,Dženan Pejčinović,40.22,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_2CoSHI,SecondHalf,64,,79.33,33.92,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Vini Souza,21.55,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_1v4YUM,SecondHalf,66,,97.96,32.25,0.23,0.83,Goal,True,RegularPlay,Header,True,True,Mattias Svanberg,31.18,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,against,t_2m5aqN,s_1hzrGZ,SecondHalf,83,,97.47,30.14,0.03,0,Miss,False,RegularPlay,OtherBodyParts,True,False,Mathias Honsak,28.2,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_3VIcO2,SecondHalf,87,,94,34,0.79,0.89,Goal,True,Penalty,RightFoot,True,True,Mohamed Amoura,31.03,False
+m_2ptum7,2025-08-23,FC Heidenheim,away,for,t_2lPgUL,s_31y4g5,SecondHalf,90,3,84.06,39.88,0.1,0,Miss,False,FreeKick,RightFoot,False,False,Mattias Svanberg,37.72,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_4Ze99n,FirstHalf,5,,94.19,18.39,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Arnaud Nordin,34.08,False
+m_2wRDa6,2025-08-31,Mainz 05,home,for,t_2lPgUL,s_1SGbG4,FirstHalf,9,,89.1,46.87,0.06,0.2,Goal,True,RegularPlay,LeftFoot,True,True,Aaron Zehnter,35.68,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_03LMKF,FirstHalf,12,,82.71,33.47,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Kaishu Sano,41.89,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_3MOeGF,FirstHalf,20,,101.3,27.03,0.13,0,Miss,False,RegularPlay,LeftFoot,True,False,Jae-Sung Lee,26.69,False
+m_2wRDa6,2025-08-31,Mainz 05,home,for,t_2lPgUL,s_3Z4iq8,FirstHalf,21,,90.2,21.48,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Lovro Majer,25.82,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_081M5F,FirstHalf,25,,83.27,17.97,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Nadiem Amiri,35.53,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_1xbKgW,FirstHalf,25,,96.22,39.38,0.02,0.02,AttemptSaved,False,FromCorner,Header,True,True,Dominik Kohr,33.54,False
+m_2wRDa6,2025-08-31,Mainz 05,home,for,t_2lPgUL,s_2YvCgM,FirstHalf,27,,97.67,47.01,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Dženan Pejčinović,27.95,False
+m_2wRDa6,2025-08-31,Mainz 05,home,for,t_2lPgUL,s_3JSAWk,FirstHalf,28,,83.16,48.7,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Aaron Zehnter,5.31,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_2hM1ef,FirstHalf,32,,90.7,26.52,0.08,0,Miss,False,RegularPlay,LeftFoot,True,False,Arnaud Nordin,32.78,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_15ueP5,FirstHalf,45,1,92,21.41,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Anthony Caci,33.7,False
+m_2wRDa6,2025-08-31,Mainz 05,home,for,t_2lPgUL,s_0JCxNs,FirstHalf,45,4,100.64,46.87,0.03,0,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,False,Dženan Pejčinović,35.68,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_4ekY0A,SecondHalf,47,,100.07,40.89,0.05,0,AttemptSaved,False,FromCorner,Header,True,False,Jae-Sung Lee,36.36,False
+m_2wRDa6,2025-08-31,Mainz 05,home,for,t_2lPgUL,s_3BYtoC,SecondHalf,50,,97.67,21.62,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Václav Cerny,33.16,False
+m_2wRDa6,2025-08-31,Mainz 05,home,for,t_2lPgUL,s_0MfVFJ,SecondHalf,51,,100.35,38.12,0.11,0,Miss,False,FromCorner,Header,True,False,Konstantinos Koulierakis,41.48,False
+m_2wRDa6,2025-08-31,Mainz 05,home,for,t_2lPgUL,s_2j79fQ,SecondHalf,66,,93.2,45.12,0.13,0,Miss,False,FastBreak,LeftFoot,True,False,Patrick Wimmer,8.79,False
+m_2wRDa6,2025-08-31,Mainz 05,home,for,t_2lPgUL,s_0JjGEw,SecondHalf,66,,78.21,43.1,0.03,0.02,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Konstantinos Koulierakis,32.93,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_2fkvky,SecondHalf,67,,97.18,34.53,0.1,0,AttemptSaved,False,RegularPlay,Header,True,False,Jae-Sung Lee,34.15,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_1HZO6z,SecondHalf,68,,98.73,25.3,0.04,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Andreas Hanche-Olsen,34.99,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_0PYMJL,SecondHalf,68,,96.41,24.14,0.06,0,Miss,False,FromCorner,RightFoot,True,False,Anthony Caci,46.45,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_1Rxx27,SecondHalf,70,,79.67,49.4,0.02,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Nadiem Amiri,33.77,False
+m_2wRDa6,2025-08-31,Mainz 05,home,for,t_2lPgUL,s_3auQca,SecondHalf,74,,80.12,43.44,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Konstantinos Koulierakis,33.54,False
+m_2wRDa6,2025-08-31,Mainz 05,home,for,t_2lPgUL,s_3QFBuG,SecondHalf,76,,83.84,38.96,0.08,0.13,AttemptSaved,False,IndividualPlay,RightFoot,False,True,Mattias Svanberg,34.92,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_3QElH3,SecondHalf,79,,97.67,34.69,0.1,0,Post,False,FromCorner,Header,True,False,Dominik Kohr,30.26,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_0m1D6x,SecondHalf,79,,94.19,28.45,0.04,0,Miss,False,FromCorner,RightFoot,True,False,Kaishu Sano,26.23,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_2mkhvy,SecondHalf,84,,98.25,21.13,0.05,0.1,AttemptSaved,False,RegularPlay,RightFoot,True,True,Armindo Sieb,32.02,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_1CyOZb,SecondHalf,89,,94,34,0.79,0.96,Goal,True,Penalty,RightFoot,True,True,Nadiem Amiri,37.05,False
+m_2wRDa6,2025-08-31,Mainz 05,home,against,t_3pp390,s_4gb4OA,SecondHalf,90,4,95.74,25.77,0.33,0,Post,False,RegularPlay,RightFoot,True,False,Armindo Sieb,31.94,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_2Za7Rw,FirstHalf,1,,75.16,44.63,0,0,Miss,False,IndividualPlay,LeftFoot,False,False,Kristoffer Lund Hansen,51.85,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_3N4ynm,FirstHalf,5,,91.3,36.44,0.09,0.05,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jan Thielmann,34.38,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_0YHHhz,FirstHalf,5,,101.3,35.53,0.74,0.78,Goal,True,RegularPlay,RightFoot,True,True,Gian-Luca Waldschmidt,33.08,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_10ZVWC,FirstHalf,15,,90.7,24,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Sebastian Sebulonsen,36.97,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_2fC1lA,FirstHalf,18,,91.3,28.96,0.14,0.56,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jan Thielmann,31.18,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_0OJnv8,FirstHalf,19,,88.18,25.94,0.06,0,Miss,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,30.72,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_2TGbpB,FirstHalf,26,,76.85,25.65,0,0,Miss,False,SetPiece,RightFoot,False,False,Kristoffer Lund Hansen,30.24,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_1bULrr,FirstHalf,28,,78.21,32.7,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Joakim Mæhle,28.12,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_1msKnp,FirstHalf,38,,82.03,24.84,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Lovro Majer,37.13,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_4EQIni,FirstHalf,42,,101.02,30.95,0.22,0.69,Goal,True,SetPiece,Header,True,True,Mohamed Amoura,32.25,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_3Jprwe,FirstHalf,44,,96.03,21.41,0.11,0,Miss,False,RegularPlay,LeftFoot,True,False,Andreas Skov Olsen,38.87,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_01CE4S,FirstHalf,45,0,90.6,43.23,0.04,0.2,AttemptSaved,False,SetPiece,LeftFoot,True,True,Jan Thielmann,36.21,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_4XbUMK,FirstHalf,45,1,81.58,33.7,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Andreas Skov Olsen,40.22,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_1tVJHX,FirstHalf,45,3,95.25,33.77,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Joakim Mæhle,30.57,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_3LNbx8,SecondHalf,52,,98.25,28.62,0.05,0,AttemptSaved,False,FromCorner,Header,True,False,Mohamed Amoura,36.06,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_0QiqTh,SecondHalf,54,,93.1,19.52,0.07,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Jan Thielmann,30.8,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_339JIt,SecondHalf,63,,97.67,30.22,0.11,0,Miss,False,RegularPlay,LeftFoot,True,False,Mohamed Amoura,28.54,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_1UbFnp,SecondHalf,65,,100.45,31.1,0.33,0.48,Goal,True,RegularPlay,RightFoot,True,True,Lovro Majer,33.01,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_0XLqJJ,SecondHalf,74,,97.09,25.82,0.1,0.06,AttemptSaved,False,SetPiece,LeftFoot,True,True,Andreas Skov Olsen,34,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_1dhIWV,SecondHalf,76,,91.9,47.85,0.08,0.32,AttemptSaved,False,FastBreak,LeftFoot,True,True,Dženan Pejčinović,31.87,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_0nvq7h,SecondHalf,82,,97.67,45.75,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Saïd El Mala,32.78,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_1CYkFm,SecondHalf,84,,80.46,26.4,0.04,0.04,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Marius Bülter,34.99,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_1ykFAK,SecondHalf,90,1,95.74,41.71,0.3,0.93,Goal,True,RegularPlay,LeftFoot,True,True,Ísak Jóhannesson,30.95,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_0O8aeH,SecondHalf,90,2,101.3,41.23,0.23,0.31,AttemptSaved,False,RegularPlay,RightFoot,True,True,Joakim Mæhle,34.53,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,for,t_2lPgUL,s_3rdj3n,SecondHalf,90,9,85.06,49.54,0.04,0.12,Goal,True,FreeKick,LeftFoot,False,True,Maximilian Arnold,31.79,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_35rcVR,SecondHalf,90,11,91.1,44.14,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Marius Bülter,35.91,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_0c6q3A,SecondHalf,90,14,97.09,30.32,0.13,0.77,Goal,True,RegularPlay,RightFoot,True,True,Jakub Kamiński,35.98,False
+m_0Jg8V0,2025-09-13,1. FC Köln,home,against,t_0x6Gji,s_09G5ZW,SecondHalf,90,16,82.48,48.41,0.03,0.01,AttemptSaved,False,IndividualPlay,RightFoot,False,True,Saïd El Mala,34.53,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,t_386iz1,s_0LbwnZ,FirstHalf,2,,87.1,23.65,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Karim Adeyemi,40.22,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,t_386iz1,s_2Lzv6l,FirstHalf,5,,85.28,33.08,0.04,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Nico Schlotterbeck,36.59,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,t_386iz1,s_30KsAE,FirstHalf,5,,82.82,40.72,0.02,0,Miss,False,FromCorner,LeftFoot,False,False,Karim Adeyemi,25.82,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,for,t_2lPgUL,s_1eD0CY,FirstHalf,8,,90.4,32.25,0.02,0,Miss,False,ThrowInSetPiece,Header,True,False,Vini Souza,50.45,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,for,t_2lPgUL,s_0ts5nV,FirstHalf,9,,82.48,41.6,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Patrick Wimmer,34.76,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,for,t_2lPgUL,s_37Y61s,FirstHalf,10,,84.85,17.97,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Andreas Skov Olsen,32.93,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,for,t_2lPgUL,s_0Pe3La,FirstHalf,18,,83.84,35.75,0.06,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Lovro Majer,36.21,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,for,t_2lPgUL,s_2LKTeW,FirstHalf,18,,87.21,46.17,0.03,0,Miss,False,FastBreak,RightFoot,False,False,Mohamed Amoura,25.13,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,t_386iz1,s_41JXB2,FirstHalf,20,,78.77,25.59,0.01,0.16,Goal,True,RegularPlay,LeftFoot,False,True,Karim Adeyemi,31.03,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,t_386iz1,s_33mzB2,FirstHalf,28,,95.64,44.42,0.1,0,Miss,False,RegularPlay,LeftFoot,True,False,Karim Adeyemi,44.91,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,t_386iz1,s_2Rrfco,FirstHalf,34,,98.63,32.7,0.41,0,Miss,False,RegularPlay,Header,True,False,Maximilian Beier,39.04,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,t_386iz1,s_3V1ADd,FirstHalf,44,,93.5,42.47,0.21,0.26,AttemptSaved,False,FastBreak,RightFoot,True,True,Maximilian Beier,32.25,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,t_386iz1,s_2nwr0k,FirstHalf,45,2,83.84,26.17,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Karim Adeyemi,20.01,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,t_386iz1,s_2YET5R,SecondHalf,47,,93,31.1,0.02,0.34,AttemptSaved,False,FromCorner,Header,True,True,Maximilian Beier,37.36,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,t_386iz1,s_0QHlyl,SecondHalf,55,,96.22,36.9,0.06,0,Miss,False,RegularPlay,Header,True,False,Daniel Svensson,47.5,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,for,t_2lPgUL,s_0J7Jgs,SecondHalf,58,,97.28,26.4,0.05,0,Miss,False,SetPiece,Header,True,False,Mohamed Amoura,43.16,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,for,t_2lPgUL,s_1cH2FI,SecondHalf,58,,101.59,35.68,0.52,0,Post,False,SetPiece,LeftFoot,True,False,Konstantinos Koulierakis,32.02,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,t_386iz1,s_1EOSLI,SecondHalf,75,,100.92,39.04,0.11,0.39,AttemptSaved,False,FromCorner,Header,True,True,Felix Nmecha,34.92,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,against,t_386iz1,s_2RFaBO,SecondHalf,87,,97.76,21.97,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Serhou Guirassy,32.86,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,for,t_2lPgUL,s_00MC7i,SecondHalf,90,0,79.56,46.17,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Konstantinos Koulierakis,22.39,False
+m_126UIh,2025-09-21,Borussia Dortmund,away,for,t_2lPgUL,s_3jAEv1,SecondHalf,90,4,94.77,33.77,0.04,0,Miss,False,SetPiece,Header,True,False,Kamil Grabara,0.33,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_0kCaEf,FirstHalf,1,,90.2,51.64,0.03,0.03,AttemptSaved,False,FastBreak,RightFoot,True,True,Mohamed Amoura,35.45,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_0ZYeuF,FirstHalf,4,,97.76,36.67,0.17,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Moritz Jenz,35.14,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_31nsAq,FirstHalf,4,,99.69,46.38,0.04,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Mohamed Amoura,36.75,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_4gOM6z,FirstHalf,8,,88.7,34,0.05,0.15,Goal,True,RegularPlay,LeftFoot,True,True,Johan Bakayoko,31.56,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_1UKZbI,FirstHalf,11,,85.39,46.59,0.03,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Yan Diomande,34.76,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_1tigph,FirstHalf,14,,91.4,47.08,0.02,0,Miss,False,RegularPlay,RightFoot,True,False,Christoph Baumgartner,26.69,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_2zx01s,FirstHalf,16,,92.1,26,0.09,0,Miss,False,RegularPlay,LeftFoot,True,False,Kilian Fischer,42.35,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_3uSMuB,FirstHalf,25,,98.05,35.75,0.2,0.32,AttemptSaved,False,RegularPlay,RightFoot,True,True,Johan Bakayoko,35.45,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_1icMHu,FirstHalf,28,,85.6,25.3,0.04,0.07,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Ridle Baku,32.09,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_2PapcB,FirstHalf,30,,82.37,41.37,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Patrick Wimmer,28.71,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_0wL5gr,FirstHalf,33,,100.54,32.47,0.26,0,Miss,False,RegularPlay,Header,True,False,Jonas Wind,26.11,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_1q5TZx,FirstHalf,34,,91.6,26.34,0.12,0.16,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Johan Bakayoko,32.78,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_0mC5Sk,FirstHalf,42,,100.35,36.29,0.18,0,Miss,False,FromCorner,Header,True,False,Konstantinos Koulierakis,26.23,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_0DCkzd,SecondHalf,47,,87.96,46.17,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,32.78,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_1n6hMi,SecondHalf,47,,87.64,30.28,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Assan Ouédraogo,37.05,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_1Dh44C,SecondHalf,48,,86.57,21.34,0.04,0,Post,False,FromCorner,LeftFoot,False,False,Johan Bakayoko,30.26,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_3aRUBQ,SecondHalf,51,,83.61,18.18,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Adam Daghim,39.63,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_3nnaWM,SecondHalf,53,,96.8,34.08,0.28,0.16,AttemptSaved,False,SetPiece,Header,True,True,Konstantinos Koulierakis,34.76,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_2JLHXU,SecondHalf,55,,91.9,30.28,0.18,0.13,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jonas Wind,32.09,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_2BQ1WI,SecondHalf,56,,102.82,38.96,0.34,0,Miss,False,FromCorner,Header,True,False,Mohamed Amoura,38.62,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_2sqgDm,SecondHalf,58,,85.17,30.22,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Ridle Baku,39.21,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_0jtXlv,SecondHalf,60,,87.64,34.53,0.19,0,Miss,False,FreeKick,LeftFoot,False,False,David Raum,31.1,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_4NPSF7,SecondHalf,63,,87,34.84,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Mattias Svanberg,31.71,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_4CIAfc,SecondHalf,63,,100.64,43.58,0.24,0.4,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Jonas Wind,34.46,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_1goTwy,SecondHalf,65,,92.7,30.05,0.26,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Adam Daghim,31.87,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_0FS2AY,SecondHalf,65,,84.06,25.42,0.06,0.05,AttemptSaved,False,FastBreak,RightFoot,False,True,Ezechiel Banzuzi,32.7,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_2qShak,SecondHalf,66,,83.72,24.7,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ridle Baku,34.61,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_0scV1F,SecondHalf,66,,92.8,34.99,0.18,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Rômulo,35.3,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_2odacS,SecondHalf,69,,98.44,35.14,0.2,0,Miss,False,FromCorner,Header,True,False,Ezechiel Banzuzi,28.12,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_0a3rUV,SecondHalf,70,,79.44,27.19,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Johan Bakayoko,34.08,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_2ynt7g,SecondHalf,71,,90,44,0.03,0.15,AttemptSaved,False,FromCorner,RightFoot,True,True,Yan Diomande,36.44,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_0jedT5,SecondHalf,72,,92.9,21.69,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Ezechiel Banzuzi,32.32,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_1BD0uV,SecondHalf,74,,72.35,23.72,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Christian Eriksen,34.08,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_0VutrU,SecondHalf,74,,96.7,35.22,0.04,0,AttemptSaved,False,ThrowInSetPiece,OtherBodyParts,True,False,Dženan Pejčinović,34.15,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_0iseTr,SecondHalf,75,,95.54,33.92,0.07,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Dženan Pejčinović,34.69,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_0PrntK,SecondHalf,75,,99.4,39.63,0.08,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Mohamed Amoura,35.6,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_0hF5tz,SecondHalf,75,,94.19,37.68,0.05,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Konstantinos Koulierakis,34.46,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_2h2eiW,SecondHalf,77,,97.09,38.28,0.57,0,Miss,False,RegularPlay,RightFoot,True,False,Christian Eriksen,29.13,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_03GDgN,SecondHalf,80,,90.1,43.44,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Antonio Nusa,34.92,False
+m_49ca54,2025-09-27,RB Leipzig,home,for,t_2lPgUL,s_3L4PAe,SecondHalf,83,,98.34,25.3,0.03,0,Miss,False,RegularPlay,Header,True,False,Adam Daghim,49.4,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_3AGbDy,SecondHalf,90,0,94,34,0.79,0,Miss,False,Penalty,RightFoot,True,False,Christoph Baumgartner,29.55,False
+m_49ca54,2025-09-27,RB Leipzig,home,against,t_0oqUbb,s_19BaFx,SecondHalf,90,7,83.27,37.95,0.07,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Ezechiel Banzuzi,35.22,False
+m_2b7yph,2025-10-04,Augsburg,away,against,t_14USF9,s_0y516B,FirstHalf,3,,101.3,35.98,0.62,0.98,Goal,True,FromCorner,LeftFoot,True,True,Noahkai Banks,36.06,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_4Toy0Y,FirstHalf,10,,92,32.25,0.02,0,Miss,False,RegularPlay,Header,True,False,Dženan Pejčinović,43.65,False
+m_2b7yph,2025-10-04,Augsburg,away,against,t_14USF9,s_2PMAIy,FirstHalf,26,,75.28,37.78,0.03,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Elias Saad,34.38,False
+m_2b7yph,2025-10-04,Augsburg,away,against,t_14USF9,s_39WI2S,FirstHalf,29,,99.59,26.77,0.26,0.28,AttemptSaved,False,RegularPlay,RightFoot,True,True,Elias Saad,34.92,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_1tMQH0,FirstHalf,32,,83.5,33.54,0.08,0,Post,False,RegularPlay,RightFoot,False,False,Mattias Svanberg,30.26,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_3QPzO8,FirstHalf,34,,97.47,36.14,0.05,0,Miss,False,FromCorner,Header,True,False,Adam Daghim,44.56,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_1AMdGa,FirstHalf,35,,78.32,21.41,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,42,False
+m_2b7yph,2025-10-04,Augsburg,away,against,t_14USF9,s_4aVuFy,FirstHalf,37,,101.3,26.94,0.07,0,Miss,False,FromCorner,Header,True,False,Robin Fellhauer,37.51,False
+m_2b7yph,2025-10-04,Augsburg,away,against,t_14USF9,s_19lXRP,FirstHalf,43,,95.64,38.79,0.1,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Mert Kömür,32.32,False
+m_2b7yph,2025-10-04,Augsburg,away,against,t_14USF9,s_1Nzl2F,SecondHalf,51,,97.18,30.32,0.45,0.59,Goal,True,RegularPlay,LeftFoot,True,True,Mert Kömür,31.03,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_1eN0Mq,SecondHalf,53,,90,37.86,0.1,0,Miss,False,RegularPlay,RightFoot,True,False,Mohamed Amoura,40.47,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_0Lnmmi,SecondHalf,57,,94.96,32.63,0.23,0.8,AttemptSaved,False,RegularPlay,RightFoot,True,True,Mohamed Amoura,31.25,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_3tA3U2,SecondHalf,60,,97.76,47.15,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Adam Daghim,36.44,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_3h6ZOQ,SecondHalf,60,,95.93,34.69,0.05,0,AttemptSaved,False,FromCorner,Header,True,False,Moritz Jenz,31.71,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_2Nw2Mz,SecondHalf,61,,97.28,35.3,0.3,0.09,AttemptSaved,False,RegularPlay,Header,True,True,Mattias Svanberg,35.07,False
+m_2b7yph,2025-10-04,Augsburg,away,against,t_14USF9,s_4DrnYu,SecondHalf,63,,92.2,30.8,0.08,0.87,Goal,True,RegularPlay,LeftFoot,True,True,Robin Fellhauer,37.05,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_3oFGIS,SecondHalf,65,,93.8,29.72,0.09,0.32,Goal,True,RegularPlay,LeftFoot,True,True,Adam Daghim,31.03,False
+m_2b7yph,2025-10-04,Augsburg,away,against,t_14USF9,s_3S92aS,SecondHalf,72,,85.82,45.4,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Mert Kömür,37.95,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_2gMOcD,SecondHalf,81,,81.47,44.42,0.01,0,Miss,False,FromCorner,RightFoot,False,False,Joakim Mæhle,34.61,False
+m_2b7yph,2025-10-04,Augsburg,away,against,t_14USF9,s_0EGeK1,SecondHalf,82,,91,28.29,0.14,0,Miss,False,RegularPlay,LeftFoot,True,False,Samuel Essende,28.79,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_3qeFxr,SecondHalf,90,0,95.45,29.13,0.15,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Mohamed Amoura,35.07,False
+m_2b7yph,2025-10-04,Augsburg,away,against,t_14USF9,s_29bQTw,SecondHalf,90,1,91.7,45.61,0.07,0.47,AttemptSaved,False,FastBreak,RightFoot,True,True,Mert Kömür,36.9,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_1LDnfA,SecondHalf,90,3,98.34,24,0.03,0,Miss,False,ThrowInSetPiece,Header,True,False,Andreas Skov Olsen,32.78,False
+m_2b7yph,2025-10-04,Augsburg,away,for,t_2lPgUL,s_35c7Db,SecondHalf,90,5,79.89,42.29,0.02,0.19,AttemptSaved,False,RegularPlay,RightFoot,False,True,Christian Eriksen,36.82,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_0oNzg2,FirstHalf,4,,74.38,42.93,0.02,0.23,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Jeff Chabot,37.05,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_0PYitM,FirstHalf,12,,98.73,21.76,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Tiago Tomás,44.56,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,for,t_2lPgUL,s_02XEuw,FirstHalf,13,,85.92,17.76,0.01,0.04,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Christian Eriksen,32.32,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_3nMuZ9,FirstHalf,26,,96.32,30.49,0.1,0.18,AttemptSaved,False,FromCorner,Header,True,True,Chema Andrés,35.45,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_3VWtGS,FirstHalf,27,,98.25,31.25,0.09,0,Miss,False,FromCorner,Header,True,False,Jeff Chabot,28.79,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,for,t_2lPgUL,s_0N2u4s,FirstHalf,28,,93.9,18.11,0.03,0.21,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Mattias Svanberg,31.33,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_0rHx58,FirstHalf,35,,97.96,33.85,0.29,0.48,Goal,True,FromCorner,Header,True,True,Tiago Tomás,32.55,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_2aO27e,FirstHalf,37,,85.82,36.59,0.04,0.36,AttemptSaved,False,FromCorner,LeftFoot,False,True,Maximilian Mittelstädt,36.9,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_4AqWxF,FirstHalf,38,,79.33,28.71,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Lorenz Assignon,33.16,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_0XnZZD,SecondHalf,50,,98.34,32.47,0.28,0,Miss,False,RegularPlay,Header,True,False,Bilal El Khannouss,42.87,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,for,t_2lPgUL,s_0liEEe,SecondHalf,53,,100.73,42.29,0.04,0,AttemptSaved,False,FromCorner,Header,True,False,Mattias Svanberg,37.36,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_1R8vLG,SecondHalf,55,,94.48,29.55,0.16,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Angelo Stiller,34.31,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_3oBrBB,SecondHalf,55,,96.22,32.4,0.14,0.69,Goal,True,RegularPlay,LeftFoot,True,True,Maximilian Mittelstädt,33.08,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_1EuD7d,SecondHalf,58,,93.6,44.98,0.06,0.04,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Maximilian Mittelstädt,34.38,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_0JC3z7,SecondHalf,59,,91.4,30.8,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Chema Andrés,29.13,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,for,t_2lPgUL,s_4KW5HB,SecondHalf,61,,94,48.06,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Joakim Mæhle,34.84,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,for,t_2lPgUL,s_0Ac2n8,SecondHalf,73,,77.53,29.38,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Andreas Skov Olsen,40.22,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,for,t_2lPgUL,s_4VR8tJ,SecondHalf,75,,89.7,41.23,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Christian Eriksen,35.07,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,for,t_2lPgUL,s_4V6knv,SecondHalf,76,,96.22,30.29,0.04,0,AttemptSaved,False,FromCorner,Header,True,False,Konstantinos Koulierakis,34.84,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,for,t_2lPgUL,s_45rJl6,SecondHalf,76,,103.29,42.18,0.06,0,Post,False,FromCorner,LeftFoot,True,False,Jonas Wind,37.74,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_2GsjIj,SecondHalf,80,,97.38,39.88,0.49,0.88,Goal,True,RegularPlay,LeftFoot,True,True,Angelo Stiller,31.79,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,for,t_2lPgUL,s_3LthmW,SecondHalf,84,,81.47,42.47,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Aaron Zehnter,26.57,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_3pPCcH,SecondHalf,90,0,77.98,24.42,0,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Lorenz Assignon,34.84,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,for,t_2lPgUL,s_3GVe17,SecondHalf,90,2,80.01,36.29,0.07,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Lovro Majer,35.68,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,for,t_2lPgUL,s_0uQkG5,SecondHalf,90,5,95.93,40.39,0.05,0.06,AttemptSaved,False,SetPiece,Header,True,True,Konstantinos Koulierakis,35.45,False
+m_1lb6yH,2025-10-18,VfB Stuttgart,home,against,t_0iJNOA,s_2ZHyxC,SecondHalf,90,6,89.4,27.78,0.06,0,Miss,False,FromCorner,RightFoot,True,False,Deniz Undav,32.93,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_3zLMAo,FirstHalf,3,,92.4,28.62,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Rayan Philippe,34.99,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,for,t_2lPgUL,s_4ehODG,FirstHalf,15,,95.74,22.6,0.14,0.41,Goal,True,RegularPlay,LeftFoot,True,True,Adam Daghim,36.97,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_4YWQRR,FirstHalf,18,,100.16,24.49,0.04,0,Miss,False,FromCorner,Header,True,False,Albert Sambi Lokonga,63.47,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_1qZTz8,FirstHalf,18,,80.35,31.56,0.03,0,AttemptSaved,False,FromCorner,RightFoot,False,False,William Mikelbrencis,33.16,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_1w756Y,FirstHalf,18,,97.67,33.31,0.04,0,AttemptSaved,False,FromCorner,OtherBodyParts,True,False,Nicolai Remberg,33.08,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,for,t_2lPgUL,s_1ALffv,FirstHalf,32,,100.92,22.11,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Christian Eriksen,35.83,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,for,t_2lPgUL,s_3Oo7FM,FirstHalf,32,,82.37,51.29,0.01,0.04,AttemptSaved,False,FromCorner,RightFoot,False,True,Mohamed Amoura,35.91,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_07IWWh,FirstHalf,41,,94.19,45.89,0.07,0.11,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jean-Luc Dompé,36.21,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_4aclMy,FirstHalf,45,1,94,34,0.79,0.6,AttemptSaved,False,Penalty,RightFoot,True,True,Ransford Königsdörffer,36.29,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_1JjM3B,FirstHalf,45,1,98.44,44.35,0.08,0,Miss,False,SetPiece,RightFoot,True,False,Miro Muheim,34.31,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_2JWrmw,FirstHalf,45,3,83.05,18.39,0.03,0.1,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Rayan Philippe,30.65,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_1X0qLp,FirstHalf,45,3,97.96,24.28,0.11,0,Post,False,RegularPlay,RightFoot,True,False,Albert Sambi Lokonga,36.29,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_0ymra2,SecondHalf,47,,99.21,44.42,0.09,0,Miss,False,SetPiece,LeftFoot,True,False,Albert Sambi Lokonga,38.79,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_22D3mf,SecondHalf,48,,96.41,33.39,0.07,0,AttemptSaved,False,RegularPlay,Header,True,False,Ransford Königsdörffer,33.85,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_0ZB9An,SecondHalf,49,,87,25.71,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Ransford Königsdörffer,32.17,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_1W9ilt,SecondHalf,52,,85.6,20.99,0.03,0,Miss,False,FromCorner,LeftFoot,False,False,Miro Muheim,38.2,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,for,t_2lPgUL,s_4NNwmf,SecondHalf,55,,96.61,36.44,0.14,0,Miss,False,RegularPlay,LeftFoot,True,False,Aaron Zehnter,29.97,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_04QwiP,SecondHalf,58,,99.88,46.45,0.09,0.09,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Miro Muheim,34.46,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_2GhOQE,SecondHalf,58,,87.21,43.72,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Nicolai Remberg,37.72,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_4cWxOM,SecondHalf,61,,94.96,26.17,0.02,0,Miss,False,RegularPlay,Header,True,False,Ransford Königsdörffer,36.75,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_2JjrAl,SecondHalf,63,,101.4,37.36,0.38,0,Miss,False,FromCorner,Header,True,False,Nicolai Remberg,29.13,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_2GQH7u,SecondHalf,65,,97.09,30.32,0.05,0,Miss,False,FromCorner,Header,True,False,Rayan Philippe,27.7,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_0Soj6O,SecondHalf,66,,84.51,26.17,0.08,0,Miss,False,RegularPlay,LeftFoot,False,False,Fábio Vieira,42.47,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_3aUcYj,SecondHalf,68,,96.03,36.44,0.06,0,Miss,False,RegularPlay,Header,True,False,Yussuf Poulsen,48.48,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_3xoKU1,SecondHalf,71,,101.21,30.27,0.15,0,Miss,False,FromCorner,Header,True,False,Yussuf Poulsen,43.3,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_1IKNXe,SecondHalf,81,,86.67,25.42,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Fábio Vieira,37.05,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_4V2hi2,SecondHalf,81,,98.25,34.23,0.16,0.79,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Rayan Philippe,36.21,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,for,t_2lPgUL,s_1bFMa8,SecondHalf,84,,70.32,60.19,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Adam Daghim,42.58,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_19J1iJ,SecondHalf,86,,89.8,50.03,0.05,0,Miss,False,RegularPlay,LeftFoot,True,False,Miro Muheim,37.74,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_2r5HNH,SecondHalf,87,,87.86,47.99,0.06,0.06,AttemptSaved,False,FastBreak,RightFoot,False,True,Jean-Luc Dompé,35.6,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_1fdR04,SecondHalf,89,,82.48,34.08,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Immanuël Pherai,32.86,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,for,t_2lPgUL,s_4FIumQ,SecondHalf,90,4,51.08,5.64,0.03,0,Post,False,FastBreak,RightFoot,False,False,Joakim Mæhle,37.76,False
+m_0KTPHF,2025-10-25,Hamburger SV,away,against,t_1pQZDX,s_26o9Wz,SecondHalf,90,5,97.38,36.36,0.13,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Luka Vušković,34.69,False
+m_16hqNy,2025-11-02,Hoffenheim,home,against,t_3xyER9,s_0FHyKm,FirstHalf,10,,94.96,36.14,0.04,0,Miss,False,RegularPlay,Header,True,False,Fisnik Asllani,55.34,False
+m_16hqNy,2025-11-02,Hoffenheim,home,for,t_2lPgUL,s_1JmtWy,FirstHalf,14,,101.59,42.93,0.74,0.99,Goal,True,RegularPlay,LeftFoot,True,True,Mohamed Amoura,35.98,False
+m_16hqNy,2025-11-02,Hoffenheim,home,against,t_3xyER9,s_377ILV,FirstHalf,31,,94.48,30.95,0.22,0.82,Goal,True,RegularPlay,LeftFoot,True,True,Wouter Burger,30.72,False
+m_16hqNy,2025-11-02,Hoffenheim,home,for,t_2lPgUL,s_1pQYQm,FirstHalf,33,,84.62,34.53,0.06,0,Miss,False,RegularPlay,RightFoot,False,False,Mattias Svanberg,28.12,False
+m_16hqNy,2025-11-02,Hoffenheim,home,for,t_2lPgUL,s_0Nxx2g,FirstHalf,45,0,75.16,36.75,0.03,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Christian Eriksen,35.22,False
+m_16hqNy,2025-11-02,Hoffenheim,home,for,t_2lPgUL,s_3rfJCG,FirstHalf,45,1,90.5,46.17,0.03,0.14,AttemptSaved,False,FromCorner,RightFoot,True,True,Mohamed Amoura,36.82,False
+m_16hqNy,2025-11-02,Hoffenheim,home,against,t_3xyER9,s_2c2rO9,FirstHalf,45,1,83.95,46.03,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Wouter Burger,24.63,False
+m_16hqNy,2025-11-02,Hoffenheim,home,for,t_2lPgUL,s_0HiyIb,SecondHalf,49,,95.54,40.22,0.02,0,Miss,False,SetPiece,Header,True,False,Jenson Seelt,58.75,False
+m_16hqNy,2025-11-02,Hoffenheim,home,against,t_3xyER9,s_48HPvf,SecondHalf,50,,100.26,32.32,0.24,0.74,Goal,True,RegularPlay,Header,True,True,Grischa Prömel,31.79,False
+m_16hqNy,2025-11-02,Hoffenheim,home,against,t_3xyER9,s_3Zekbw,SecondHalf,53,,81.81,34.76,0.05,0.03,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Andrej Kramarić,34,False
+m_16hqNy,2025-11-02,Hoffenheim,home,for,t_2lPgUL,s_0j0Qfn,SecondHalf,55,,80.68,42.47,0.03,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Vini Souza,34,False
+m_16hqNy,2025-11-02,Hoffenheim,home,for,t_2lPgUL,s_3Q3dL4,SecondHalf,56,,93.3,26.17,0.45,0.24,Goal,True,RegularPlay,RightFoot,True,True,Mohamed Amoura,34.38,False
+m_16hqNy,2025-11-02,Hoffenheim,home,for,t_2lPgUL,s_4PtfLH,SecondHalf,61,,85.39,26.34,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,39.88,False
+m_16hqNy,2025-11-02,Hoffenheim,home,against,t_3xyER9,s_1FdwvE,SecondHalf,62,,98.34,28.79,0.1,0.86,Goal,True,RegularPlay,LeftFoot,True,True,Wouter Burger,36.59,False
+m_16hqNy,2025-11-02,Hoffenheim,home,for,t_2lPgUL,s_3JzQQV,SecondHalf,65,,78.54,37.71,0.02,0.01,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Konstantinos Koulierakis,33.85,False
+m_16hqNy,2025-11-02,Hoffenheim,home,against,t_3xyER9,s_1FUM3W,SecondHalf,76,,87.64,30.87,0.06,0,Miss,False,RegularPlay,RightFoot,False,False,Grischa Prömel,33.77,False
+m_16hqNy,2025-11-02,Hoffenheim,home,against,t_3xyER9,s_0qeUrv,SecondHalf,76,,95.35,36.44,0.17,0,Miss,False,RegularPlay,RightFoot,True,False,Ihlas Bebou,25.82,False
+m_16hqNy,2025-11-02,Hoffenheim,home,against,t_3xyER9,s_1oXM1e,SecondHalf,84,,98.05,30.49,0.09,0,AttemptSaved,False,SetPiece,Header,True,False,Ozan Kabak,34.15,False
+m_16hqNy,2025-11-02,Hoffenheim,home,against,t_3xyER9,s_2KbqqX,SecondHalf,90,1,99.21,18.67,0.02,0,Miss,False,FastBreak,RightFoot,True,False,Ihlas Bebou,31.41,False
+m_16hqNy,2025-11-02,Hoffenheim,home,for,t_2lPgUL,s_3OOFKH,SecondHalf,90,1,95.93,21.69,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jonas Wind,34.92,False
+m_16hqNy,2025-11-02,Hoffenheim,home,for,t_2lPgUL,s_1uZzdL,SecondHalf,90,2,84.4,51.22,0.01,0.02,AttemptSaved,False,FromCorner,LeftFoot,False,True,Aaron Zehnter,34.84,False
+m_16hqNy,2025-11-02,Hoffenheim,home,for,t_2lPgUL,s_3Vy8UU,SecondHalf,90,6,93.4,36.97,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Maximilian Arnold,34.08,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_11C78A,FirstHalf,5,,98.25,27.28,0.03,0.36,AttemptSaved,False,FromCorner,Header,True,True,Amos Pieper,31.25,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_26ERJK,FirstHalf,10,,101.11,24.14,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Romano Schmid,31.64,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,for,t_2lPgUL,s_3YIiFh,FirstHalf,13,,98.92,45.82,0.07,0.11,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Adam Daghim,36.14,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_2MpxMX,FirstHalf,17,,97.18,51.15,0.02,0,Miss,False,RegularPlay,RightFoot,True,False,Marco Grüll,34.61,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,for,t_2lPgUL,s_3coHvo,FirstHalf,22,,94.96,49.33,0.05,0,Miss,False,RegularPlay,LeftFoot,True,False,Mattias Svanberg,19.16,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,for,t_2lPgUL,s_4ex5R1,FirstHalf,28,,97.67,28.12,0.39,0.67,Goal,True,RegularPlay,RightFoot,True,True,Mattias Svanberg,35.22,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_20O6Mm,FirstHalf,33,,89.2,26.77,0.04,0,Miss,False,FromCorner,RightFoot,True,False,Yukinari Sugawara,35.22,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,for,t_2lPgUL,s_0HTYg0,FirstHalf,37,,80.8,34.38,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Christian Eriksen,32.86,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,for,t_2lPgUL,s_17aNYq,FirstHalf,38,,93.9,8.72,0.01,0.29,AttemptSaved,False,FromCorner,LeftFoot,False,True,Maximilian Arnold,36.44,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,for,t_2lPgUL,s_3xa7tW,FirstHalf,40,,84.74,27.28,0.05,0.17,AttemptSaved,False,RegularPlay,RightFoot,False,True,Christian Eriksen,31.18,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,for,t_2lPgUL,s_00k97Q,FirstHalf,42,,97.38,30.34,0.08,0,AttemptSaved,False,RegularPlay,Header,True,False,Mattias Svanberg,36.75,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_2yjSPU,FirstHalf,45,1,82.03,50.59,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Romano Schmid,32.02,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_0lOvj3,SecondHalf,50,,81.36,18.95,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Amos Pieper,36.9,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_4T8nTi,SecondHalf,51,,96.61,29.55,0.07,0,Miss,False,FromCorner,Header,True,False,Amos Pieper,31.03,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_2RUldZ,SecondHalf,58,,88.18,18.04,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Justin Njinmah,37.58,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_0PqiDh,SecondHalf,64,,80.35,31.87,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Jens Stage,37.28,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_4BLNQ7,SecondHalf,69,,93.9,32.7,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Victor Okoh Boniface,36.06,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_0KbnSH,SecondHalf,69,,91.3,30.29,0.13,0,Miss,False,RegularPlay,LeftFoot,True,False,Jens Stage,46.1,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_31RICL,SecondHalf,71,,86.46,24.28,0.06,0.17,AttemptSaved,False,FastBreak,LeftFoot,False,True,Marco Grüll,35.53,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_14FWmy,SecondHalf,73,,98.44,35.3,0.13,0,Miss,False,RegularPlay,Header,True,False,Victor Okoh Boniface,46.8,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_0OLtLv,SecondHalf,79,,95.06,34.69,0.03,0.01,AttemptSaved,False,FromCorner,Header,True,True,Victor Okoh Boniface,33.54,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_3nAiC4,SecondHalf,83,,98.05,36.14,0.23,0.89,Goal,True,RegularPlay,Header,True,True,Jens Stage,30.8,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_1b9oD0,SecondHalf,85,,81.13,17.13,0.01,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Yukinari Sugawara,33.39,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_1k7nup,SecondHalf,90,0,95.35,43.16,0.08,0.16,AttemptSaved,False,FromCorner,LeftFoot,True,True,Victor Okoh Boniface,36.21,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_0sAh5m,SecondHalf,90,1,101.87,26.4,0.17,0.12,AttemptSaved,False,RegularPlay,RightFoot,True,True,Yukinari Sugawara,34.08,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_4FiIkO,SecondHalf,90,4,92.8,33.62,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Victor Okoh Boniface,21.76,False
+m_0VLLjL,2025-11-07,Werder Bremen,away,against,t_2vkbPM,s_1hsYg6,SecondHalf,90,4,98.44,25.94,0.13,0.83,Goal,True,RegularPlay,RightFoot,True,True,Samuel Mbangula,36.97,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,against,t_2lHR8t,s_02mM86,FirstHalf,9,,96.7,29.97,0.23,0.84,Goal,True,RegularPlay,RightFoot,True,True,Jonas Hofmann,36.97,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_332rVJ,FirstHalf,11,,97.38,30.22,0.06,0.02,AttemptSaved,False,ThrowInSetPiece,Header,True,True,Dženan Pejčinović,33.54,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_3Zyjhg,FirstHalf,14,,77.98,34.23,0.03,0.21,AttemptSaved,False,IndividualPlay,LeftFoot,False,True,Lovro Majer,30.95,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_1RhDnu,FirstHalf,19,,98.92,38.79,0.08,0,Miss,False,SetPiece,Header,True,False,Dženan Pejčinović,32.4,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_0grz2z,FirstHalf,21,,92.5,35.91,0.08,0,Miss,False,RegularPlay,LeftFoot,True,False,Yannick Gerhardt,29.21,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,against,t_2lHR8t,s_0NhZVC,FirstHalf,24,,97.09,37.95,0.06,0.27,Goal,True,FromCorner,Header,True,True,Edmond Tapsoba,32.55,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_099M1I,FirstHalf,32,,100.64,32.02,0.18,0,Miss,False,FromCorner,Header,True,False,Jenson Seelt,33.7,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,against,t_2lHR8t,s_2XItfd,FirstHalf,33,,88.29,31.71,0.37,0.31,Goal,True,RegularPlay,RightFoot,False,True,Malik Tillman,32.78,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_0juFdm,FirstHalf,41,,91,28.96,0.46,0.46,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Lovro Majer,35.6,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_0EFvPG,FirstHalf,44,,97.47,22.11,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Lovro Majer,31.41,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_47SrG5,FirstHalf,45,1,96.32,32.47,0.05,0,Miss,False,FromCorner,Header,True,False,Yannick Gerhardt,35.07,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_2xfaoh,SecondHalf,47,,75.39,41.06,0.02,0.04,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Konstantinos Koulierakis,35.68,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_43g0bx,SecondHalf,47,,102.16,41.83,0.21,0.69,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Dženan Pejčinović,36.67,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_1XMido,SecondHalf,53,,83.5,43.86,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,9.58,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_40QEde,SecondHalf,55,,86.25,45.19,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,26.69,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,against,t_2lHR8t,s_2RGQzo,SecondHalf,56,,77.19,43.04,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Alejandro Grimaldo,26.11,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_1ol1J0,SecondHalf,57,,102.16,32.93,0.33,0.61,Goal,True,FromCorner,Header,True,True,Denis Vavro,33.16,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,against,t_2lHR8t,s_4NPrCg,SecondHalf,59,,95.74,37.2,0.27,0,Post,False,RegularPlay,RightFoot,True,False,Ernest Poku,35.14,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,against,t_2lHR8t,s_1weAXB,SecondHalf,66,,79.56,48.55,0.03,0,Miss,False,FreeKick,LeftFoot,False,False,Alejandro Grimaldo,33.77,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_0XVWQf,SecondHalf,68,,98.34,29.88,0.12,0,Miss,False,RegularPlay,Header,True,False,Mattias Svanberg,42.18,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_12RtSI,SecondHalf,73,,74.83,25.24,0.02,0.44,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Maximilian Arnold,37.2,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_0878uw,SecondHalf,73,,73.81,26.52,0.02,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Denis Vavro,33.7,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_1vSWEh,SecondHalf,81,,99.31,23.02,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Lovro Majer,31.56,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_1CoKTf,SecondHalf,82,,89.6,33.39,0.05,0.17,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jonas Wind,34.92,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_2B0g2W,SecondHalf,82,,83.27,26.63,0.03,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Saël Kumbedi,33.24,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_2zrCjj,SecondHalf,83,,93.6,34.53,0.14,0,Miss,False,IndividualPlay,RightFoot,True,False,Mattias Svanberg,27.53,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,against,t_2lHR8t,s_1NqGub,SecondHalf,90,4,81.36,35.3,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Jarell Quansah,40.22,False
+m_1unP6U,2025-11-22,Bayer Leverkusen,home,for,t_2lPgUL,s_2zLxyW,SecondHalf,90,5,91.2,41.89,0.06,0.41,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Mattias Svanberg,33.01,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_2mZ1iO,FirstHalf,2,,97.18,19.16,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Farès Chaïbi,32.25,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_1ZeC4M,FirstHalf,7,,87,19.59,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Ritsu Doan,46.66,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_2FbX13,FirstHalf,12,,93.8,40.55,0.14,0,Miss,False,RegularPlay,RightFoot,True,False,Mario Götze,28.96,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,for,t_2lPgUL,s_18aOtL,FirstHalf,15,,91.4,37.95,0.11,0,Miss,False,RegularPlay,LeftFoot,True,False,Christian Eriksen,35.37,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_45Cu8M,FirstHalf,19,,80.46,34.53,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Ellyes Skhiri,43.3,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,for,t_2lPgUL,s_30zOn8,FirstHalf,20,,96.8,46.17,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Aaron Zehnter,33.31,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,for,t_2lPgUL,s_3R6aNB,FirstHalf,22,,95.93,37.51,0.58,0,Miss,False,RegularPlay,RightFoot,True,False,Mohamed Amoura,36.59,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_0naeUP,FirstHalf,32,,100.92,16.29,0.02,0.09,AttemptSaved,False,RegularPlay,RightFoot,True,True,Rasmus Kristensen,30.95,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,for,t_2lPgUL,s_0I3HIp,FirstHalf,35,,82.15,32.25,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Patrick Wimmer,34.69,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_39Xdq9,FirstHalf,38,,86.14,36.29,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Nathaniel Brown,33.85,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_0X5EkR,FirstHalf,42,,98.34,29.88,0.2,0,AttemptSaved,False,FromCorner,LeftFoot,True,True,Arthur Theate,32.63,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_0FoPNy,FirstHalf,45,2,79.89,49.33,0.03,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Farès Chaïbi,33.39,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_15aw0r,SecondHalf,47,,83.27,25.42,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Rasmus Kristensen,41.43,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,for,t_2lPgUL,s_28Pw4t,SecondHalf,51,,88.29,30.29,0.17,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Patrick Wimmer,33.24,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,for,t_2lPgUL,s_1JXINh,SecondHalf,59,,81.13,26.94,0.03,0.02,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Christian Eriksen,33.31,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,for,t_2lPgUL,s_0WVHoR,SecondHalf,59,,97.38,33.47,0.5,0.69,AttemptSaved,False,RegularPlay,RightFoot,True,True,Mohamed Amoura,35.53,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,for,t_2lPgUL,s_0h3ci3,SecondHalf,60,,100.16,34.69,0.19,0,AttemptSaved,False,FromCorner,Header,True,False,Konstantinos Koulierakis,34.69,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_0hhplf,SecondHalf,64,,81.92,20.92,0.05,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Ritsu Doan,33.24,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,for,t_2lPgUL,s_2xsPac,SecondHalf,67,,100.26,42.99,0.13,0.16,Goal,True,RegularPlay,LeftFoot,True,True,Aaron Zehnter,33.77,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_2Zy94H,SecondHalf,75,,100.64,41.48,0.05,0,AttemptSaved,False,FromCorner,Header,True,False,Rasmus Kristensen,31.41,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,for,t_2lPgUL,s_1YFHQI,SecondHalf,78,,96.32,33.47,0.1,0,Miss,False,RegularPlay,Header,True,False,Dženan Pejčinović,38.45,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_3rgeVf,SecondHalf,79,,85.17,41.48,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Michy Batshuayi,36.52,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_0PAXqX,SecondHalf,86,,79.33,29.21,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Mahmoud Dahoud,35.3,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_37Y1Z3,SecondHalf,90,6,94,34,0.79,0.98,Goal,True,Penalty,RightFoot,True,True,Michy Batshuayi,35.45,False
+m_4I0nKA,2025-11-30,Eintracht Frankfurt,away,against,t_0acTGj,s_2dIRjK,SecondHalf,90,8,96.51,31.1,0.09,0,Miss,False,RegularPlay,LeftFoot,True,False,Ritsu Doan,31.64,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_2NpdqU,FirstHalf,1,,77.3,39.04,0.01,0,Miss,False,SetPiece,RightFoot,False,False,Jeong Woo-Yeong,21.76,False
+m_0dOdqe,2025-12-06,Union Berlin,home,for,t_2lPgUL,s_2WMCbw,FirstHalf,10,,91.7,40.39,0.1,0.37,Goal,True,RegularPlay,RightFoot,True,True,Patrick Wimmer,36.14,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_3Lp266,FirstHalf,23,,87.32,35.6,0.05,0,Miss,False,SetPiece,RightFoot,False,False,András Schäfer,34.23,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_0vfswi,FirstHalf,28,,83.27,42.06,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Ilyas Ansah,26.52,False
+m_0dOdqe,2025-12-06,Union Berlin,home,for,t_2lPgUL,s_3lHnCw,FirstHalf,30,,94.68,31.25,0.27,0.66,Goal,True,RegularPlay,RightFoot,True,True,Mohamed Amoura,31.25,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_3x7qj5,FirstHalf,32,,97.76,36.29,0.34,0,Miss,False,RegularPlay,RightFoot,True,False,Jeong Woo-Yeong,33.39,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_1IBFtP,FirstHalf,39,,94.1,30.22,0.02,0.29,AttemptSaved,False,FromCorner,Header,True,True,Leopold Querfeld,37.05,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_16pVBe,FirstHalf,39,,97.18,32.7,0.07,0,Post,False,FromCorner,Header,True,False,Leopold Querfeld,31.87,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_2fcon1,FirstHalf,45,0,99.21,40.89,0.07,0,Miss,False,RegularPlay,Header,True,False,András Schäfer,33.01,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_1SSwfs,FirstHalf,45,3,98.05,36.59,0.1,0.74,AttemptSaved,False,SetPiece,Header,True,True,Janik Haberer,37.43,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_2YAoy9,SecondHalf,59,,88.6,42.29,0.02,0,Miss,False,FromCorner,LeftFoot,True,False,Derrick Köhn,25.01,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_1t5rI1,SecondHalf,59,,83.95,14.96,0.01,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Christopher Trimmel,36.14,False
+m_0dOdqe,2025-12-06,Union Berlin,home,for,t_2lPgUL,s_3BGTg7,SecondHalf,59,,96.32,30.05,0.24,0.75,Goal,True,FastBreak,RightFoot,True,True,Lovro Majer,31.64,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_3T2lGR,SecondHalf,68,,92.7,42.58,0.04,0.32,Goal,True,FromCorner,LeftFoot,True,True,Stanley N'Soki,31.87,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_3vuorW,SecondHalf,74,,95.93,41.95,0.03,0.02,AttemptSaved,False,SetPiece,Header,True,True,Tom Rothe,32.93,False
+m_0dOdqe,2025-12-06,Union Berlin,home,for,t_2lPgUL,s_0KCWXx,SecondHalf,76,,87.32,37.51,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Aaron Zehnter,34,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_2X8ePt,SecondHalf,78,,92,30.8,0.05,0,Miss,False,RegularPlay,Header,True,False,Andrej Ilić,51.29,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_29TpOo,SecondHalf,81,,95.35,44,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Oliver Burke,35.14,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_1ShDGu,SecondHalf,85,,93.2,34.23,0.04,0,Miss,False,RegularPlay,Header,True,False,Danilho Doekhi,51.78,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_4NWV5k,SecondHalf,90,1,94,34,0.79,0.66,AttemptSaved,False,Penalty,RightFoot,True,True,Leopold Querfeld,36.21,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_4U9FlL,SecondHalf,90,2,94.1,26.63,0.06,0,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,False,Leopold Querfeld,32.17,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_04wwIg,SecondHalf,90,4,93.8,40.22,0.02,0,Miss,False,RegularPlay,Header,True,False,Danilho Doekhi,47.15,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_0bLm7p,SecondHalf,90,10,90.1,26.4,0.04,0,Miss,False,FromCorner,LeftFoot,True,False,Oliver Burke,42.06,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_1YCVmE,SecondHalf,90,12,97.57,32.09,0.05,0.37,AttemptSaved,False,FromCorner,OtherBodyParts,True,True,Leopold Querfeld,32.55,False
+m_0dOdqe,2025-12-06,Union Berlin,home,against,t_1VWvPZ,s_0yY7Jg,SecondHalf,90,15,97.76,23.44,0.02,0,Miss,False,FromCorner,Header,True,False,Ilyas Ansah,68,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,for,t_2lPgUL,s_2OzTSk,FirstHalf,4,,98.05,26.29,0.36,0.7,Goal,True,RegularPlay,RightFoot,True,True,Patrick Wimmer,34.84,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_4f9xVm,FirstHalf,11,,98.34,40.55,0.05,0.21,AttemptSaved,False,ThrowInSetPiece,Header,True,True,Haris Tabaković,36.36,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,for,t_2lPgUL,s_2obYZU,FirstHalf,16,,93,40.05,0.06,0.54,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,True,Konstantinos Koulierakis,36.75,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2lPgUL,s_0Q7BH8,FirstHalf,22,,97.28,36.75,0,,OwnGoal,True,RegularPlay,Header,True,True,Konstantinos Koulierakis,30.8,True
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,for,t_2lPgUL,s_1FT5Nb,FirstHalf,27,,101.3,46.66,0.02,0,Miss,False,FromCorner,RightFoot,True,False,Mohamed Amoura,2.23,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,for,t_2lPgUL,s_38Z1vF,FirstHalf,28,,96.03,35.75,0.04,0,Miss,False,FromCorner,Header,True,False,Konstantinos Koulierakis,26.86,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,for,t_2lPgUL,s_2lR6r6,FirstHalf,28,,101.21,29.21,0.2,0.19,AttemptSaved,False,FromCorner,LeftFoot,True,True,Patrick Wimmer,33.77,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,for,t_2lPgUL,s_15HwVH,FirstHalf,30,,96.22,30.95,0.29,0.68,Goal,True,RegularPlay,LeftFoot,True,True,Mohamed Amoura,31.87,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,for,t_2lPgUL,s_1Auxw4,FirstHalf,34,,98.63,29.3,0.32,0.92,Goal,True,RegularPlay,RightFoot,True,True,Patrick Wimmer,36.59,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_4OcQa9,FirstHalf,38,,78.54,30.05,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Haris Tabaković,32.63,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,for,t_2lPgUL,s_1naEJn,FirstHalf,43,,88.8,38.79,0.1,0.14,AttemptSaved,False,FastBreak,RightFoot,True,True,Lovro Majer,32.78,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,for,t_2lPgUL,s_2JTnLL,SecondHalf,51,,85.82,45.75,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,33.39,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_3QYR3m,SecondHalf,55,,80.57,49.19,0.01,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Rocco Reitz,33.31,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,for,t_2lPgUL,s_12XH7r,SecondHalf,56,,82.94,23.09,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Maximilian Arnold,26.57,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,for,t_2lPgUL,s_3cZtOS,SecondHalf,61,,94.19,40.13,0.27,0,Post,False,FastBreak,LeftFoot,True,False,Lovro Majer,37.71,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_045BXw,SecondHalf,71,,96.03,35.07,0.06,0.16,AttemptSaved,False,RegularPlay,Header,True,True,Grant-Leon Ranos,35.22,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_3xgcna,SecondHalf,76,,101.3,28.62,0.12,0,AttemptSaved,False,RegularPlay,Header,True,False,Haris Tabaković,34.08,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_44TpdJ,SecondHalf,79,,93.3,37.66,0.08,0,Post,False,RegularPlay,RightFoot,True,False,Yannik Engelhardt,30.28,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_20Md3b,SecondHalf,82,,85.92,22.74,0.01,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Philipp Sander,33.08,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_1mihA9,SecondHalf,84,,92.6,27.7,0.16,0,Miss,False,RegularPlay,RightFoot,True,False,Grant-Leon Ranos,33.01,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_4IqKlH,SecondHalf,86,,92.7,34.53,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Wael Mohya,33.39,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_036LmY,SecondHalf,90,0,96.8,34.76,0.09,0,AttemptSaved,False,RegularPlay,Header,True,False,Haris Tabaković,33.85,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_0XyMib,SecondHalf,90,3,88.9,25.82,0.02,0,Miss,False,FromCorner,RightFoot,True,False,Grant-Leon Ranos,41.71,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_12ufFs,SecondHalf,90,3,99.02,47.22,0.05,0.06,AttemptSaved,False,SetPiece,LeftFoot,True,True,Rocco Reitz,33.24,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_2MQ5OC,SecondHalf,90,4,90.4,45.26,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Rocco Reitz,23.79,False
+m_1hHodg,2025-12-13,Borussia Mönchengladbach,away,against,t_2g37DO,s_2BalC8,SecondHalf,90,5,82.71,23.02,0.01,0,Miss,False,FromCorner,RightFoot,False,False,Philipp Sander,41.48,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_2ipFod,FirstHalf,5,,90.2,35.45,0.09,0.71,Goal,True,RegularPlay,RightFoot,True,True,Philipp Treu,31.03,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_2baBWV,FirstHalf,6,,85.49,28.12,0.03,0.11,AttemptSaved,False,RegularPlay,RightFoot,False,True,Patrick Wimmer,33.31,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_2bMqcR,FirstHalf,13,,101.02,46.52,0.1,0.23,Goal,True,FastBreak,LeftFoot,True,True,Dženan Pejčinović,34.46,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_441v3H,FirstHalf,15,,97.96,30.32,0.08,0,Miss,False,RegularPlay,Header,True,False,Yannick Gerhardt,28.37,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_13W3HO,FirstHalf,17,,77.87,21.55,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Saël Kumbedi,22.39,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_3CWAne,FirstHalf,20,,77.87,25.94,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Christian Eriksen,25.82,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_2kiWoC,FirstHalf,27,,82.94,40.39,0.04,0,Post,False,RegularPlay,RightFoot,False,False,Yuito Suzuki,37.71,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_3swV2V,FirstHalf,33,,88.29,44,0.06,0,Miss,False,RegularPlay,LeftFoot,False,False,Johan Manzambi,30.87,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_0Kflxw,SecondHalf,49,,96.22,30.33,0.65,0.91,Goal,True,RegularPlay,LeftFoot,True,True,Dženan Pejčinović,34.69,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_490rHO,SecondHalf,50,,98.15,31.41,0.19,0.16,AttemptSaved,False,RegularPlay,RightFoot,True,True,Philipp Treu,33.92,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_1m9Umu,SecondHalf,50,,102.63,34,0.83,0,AttemptSaved,False,RegularPlay,RightFoot,True,True,Yuito Suzuki,34,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_2cbXns,SecondHalf,53,,101.97,12.79,0.03,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Christian Günter,33.31,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_0RjuCi,SecondHalf,53,,101.02,27.45,0.08,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Maximilian Eggestein,31.94,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_31QydM,SecondHalf,53,,102.16,44.14,0.11,0,Miss,False,SetPiece,RightFoot,True,False,Johan Manzambi,40.64,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_2JulLu,SecondHalf,56,,94,34,0.79,0.96,Goal,True,Penalty,RightFoot,True,True,Vincenzo Grifo,30.8,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_0lFbco,SecondHalf,61,,91.9,47.99,0.03,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Patrick Wimmer,34.76,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_0XEjsm,SecondHalf,69,,91.1,33.08,0.43,0.63,Goal,True,RegularPlay,LeftFoot,True,True,Dženan Pejčinović,31.94,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_20LRPd,SecondHalf,71,,102.53,35.75,0.44,0.9,AttemptSaved,False,ThrowInSetPiece,Header,True,True,Matthias Ginter,36.67,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_2lPgUL,s_1YqE21,SecondHalf,71,,103.48,35.83,0,,OwnGoal,True,ThrowInSetPiece,OtherBodyParts,True,True,Jenson Seelt,35.53,True
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_0HHXLG,SecondHalf,78,,89.6,25.42,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Derry Scherhant,34.61,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_3NunRK,SecondHalf,78,,98.82,18.32,0.04,0.16,Goal,True,RegularPlay,RightFoot,True,True,Derry Scherhant,31.25,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_272khC,SecondHalf,81,,100.92,43.72,0.02,0.1,AttemptSaved,False,FromCorner,Header,True,True,Nicolas Höfler,32.47,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_3UEE7R,SecondHalf,81,,102.63,33.31,0.84,0.69,AttemptSaved,False,FromCorner,RightFoot,True,True,Maximilian Eggestein,36.21,False
+m_4fYpFF,2025-12-20,Freiburg,home,against,t_40kQKX,s_0bsaLA,SecondHalf,90,0,96.8,21.62,0.08,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Derry Scherhant,37.58,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_0hSXrJ,SecondHalf,90,3,82.48,25.19,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Jan Bürger,43.65,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_1lr41o,SecondHalf,90,3,94.77,47.29,0.07,0.06,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jesper Lindstrøm,34.53,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_2Le3yo,SecondHalf,90,4,89.9,37.73,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Dženan Pejčinović,24.7,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_0CT2hA,SecondHalf,90,4,90.5,34.08,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Mattias Svanberg,34.31,False
+m_4fYpFF,2025-12-20,Freiburg,home,for,t_2lPgUL,s_0kcBi0,SecondHalf,90,7,95.74,32.25,0.06,0.07,AttemptSaved,False,SetPiece,Header,True,True,Dženan Pejčinović,35.22,False
+m_2jYifg,2026-01-11,Bayern München,away,for,t_2lPgUL,s_0FPPEJ,FirstHalf,3,,80.8,37.77,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Maximilian Arnold,35.14,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_2lPgUL,s_2nGDjy,FirstHalf,5,,102.16,36.129999999999995,0,,OwnGoal,True,RegularPlay,RightFoot,True,True,Kilian Fischer,34.15,True
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_0sucmc,FirstHalf,9,,78.66,49.61,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Tom Bischof,35.53,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_10cnVS,FirstHalf,10,,93.8,37.68,0.32,0,Miss,False,RegularPlay,LeftFoot,True,False,Luis Díaz,28.96,False
+m_2jYifg,2026-01-11,Bayern München,away,for,t_2lPgUL,s_3T3oJ2,FirstHalf,13,,94.29,38.7,0.48,0.52,Goal,True,RegularPlay,LeftFoot,True,True,Dženan Pejčinović,32.78,False
+m_2jYifg,2026-01-11,Bayern München,away,for,t_2lPgUL,s_1gXtsR,FirstHalf,17,,86.03,31.1,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Lovro Majer,35.45,False
+m_2jYifg,2026-01-11,Bayern München,away,for,t_2lPgUL,s_3EwxIm,FirstHalf,23,,87.21,32.25,0.1,0,Miss,False,RegularPlay,RightFoot,False,False,Christian Eriksen,29.55,False
+m_2jYifg,2026-01-11,Bayern München,away,for,t_2lPgUL,s_0RPLZf,FirstHalf,23,,78.99,26.94,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Lovro Majer,32.25,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_1hTaf2,FirstHalf,30,,100.64,34.99,0.56,0.98,Goal,True,RegularPlay,Header,True,True,Luis Díaz,36.82,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_18CawA,FirstHalf,39,,92.9,25.94,0.24,0.16,AttemptSaved,False,FastBreak,LeftFoot,True,True,Lennart Karl,34,False
+m_2jYifg,2026-01-11,Bayern München,away,for,t_2lPgUL,s_1qoBIy,FirstHalf,45,0,83.27,31.56,0.06,0,Miss,False,RegularPlay,RightFoot,False,False,Saël Kumbedi,29.13,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_2G8Wtv,SecondHalf,47,,87.96,41.83,0.04,0,Miss,False,FromCorner,LeftFoot,False,False,Tom Bischof,26.4,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_1T4uzA,SecondHalf,48,,93.9,23.72,0.13,0.17,AttemptSaved,False,FastBreak,RightFoot,True,True,Michael Olise,34.84,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_3dUJUV,SecondHalf,50,,89.1,24.96,0.09,0.49,Goal,True,RegularPlay,LeftFoot,True,True,Michael Olise,36.44,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_2lPgUL,s_2746et,SecondHalf,53,,99.78,35.45,0,0,OwnGoal,True,FastBreak,LeftFoot,True,True,Moritz Jenz,32.17,True
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_3LvK7x,SecondHalf,60,,98.63,30.49,0.56,0.49,AttemptSaved,False,FastBreak,RightFoot,True,True,Harry Kane,34.46,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_0scLmJ,SecondHalf,64,,96.51,22.88,0.1,0,Post,False,RegularPlay,LeftFoot,True,False,Michael Olise,37.74,False
+m_2jYifg,2026-01-11,Bayern München,away,for,t_2lPgUL,s_2iBECS,SecondHalf,66,,99.02,37.51,0.63,0.43,AttemptSaved,False,SetPiece,LeftFoot,True,True,Dženan Pejčinović,34.08,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_05ZAV8,SecondHalf,68,,96.89,31.56,0.51,0.93,Goal,True,SetPiece,LeftFoot,True,True,Raphaël Guerreiro,31.79,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_0vi5UL,SecondHalf,69,,89.8,45.75,0.04,0.78,Goal,True,RegularPlay,RightFoot,True,True,Harry Kane,30.95,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_3fM1AD,SecondHalf,72,,101.68,17.69,0.01,0.09,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Michael Olise,30.65,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_0ruo90,SecondHalf,76,,97.76,24,0.41,0.33,Goal,True,RegularPlay,RightFoot,True,True,Michael Olise,36.44,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_05pENl,SecondHalf,79,,81.81,43.58,0.03,0,Miss,False,FromCorner,RightFoot,False,False,Konrad Laimer,31.03,False
+m_2jYifg,2026-01-11,Bayern München,away,for,t_2lPgUL,s_0DX7Wm,SecondHalf,80,,94.68,51.85,0.01,0.09,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Kevin Paredes,37.28,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_1ydSzu,SecondHalf,88,,102.25,23.3,0.17,0.21,Goal,True,RegularPlay,RightFoot,True,True,Leon Goretzka,35.98,False
+m_2jYifg,2026-01-11,Bayern München,away,against,t_1cpjqO,s_33pibY,SecondHalf,90,3,96.8,33.16,0.07,0,Miss,False,FromCorner,Header,True,False,Hiroki Ito,20.29,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_0r7EnW,FirstHalf,2,,97.28,34.23,0.07,0,AttemptSaved,False,FromCorner,Header,True,False,Moritz Jenz,34.38,False
+m_3P4dSa,2026-01-14,St. Pauli,home,against,t_0U19Vd,s_4FZsQe,FirstHalf,3,,101.21,28.29,0.13,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Mathias Pereira-Lage,31.33,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_1HsFYQ,FirstHalf,4,,85.17,42.7,0.06,0.1,AttemptSaved,False,FastBreak,LeftFoot,False,True,Dženan Pejčinović,36.44,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_0gPwSs,FirstHalf,16,,96.89,31.41,0.07,0,Miss,False,RegularPlay,Header,True,False,Yannick Gerhardt,9.58,False
+m_3P4dSa,2026-01-14,St. Pauli,home,against,t_0U19Vd,s_3rrR1Z,FirstHalf,18,,86.25,30.34,0.06,0,Miss,False,FromCorner,RightFoot,False,False,Mathias Pereira-Lage,28.96,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_3tcu9x,FirstHalf,22,,86.35,33.62,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Yannick Gerhardt,34.15,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_1Blq6g,FirstHalf,25,,94,34,0.79,0.96,Goal,True,Penalty,RightFoot,True,True,Christian Eriksen,34.84,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_2Ci0Au,FirstHalf,29,,97.96,36.59,0.14,0,Miss,False,RegularPlay,Header,True,False,Lovro Majer,41.14,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_154IJv,FirstHalf,29,,92,39.04,0.22,0,Miss,False,RegularPlay,RightFoot,True,False,Christian Eriksen,3.21,False
+m_3P4dSa,2026-01-14,St. Pauli,home,against,t_0U19Vd,s_3qKQce,FirstHalf,35,,100.07,31.56,0.35,0.4,AttemptSaved,False,FastBreak,RightFoot,True,True,Ricky-Jade Jones,34.23,False
+m_3P4dSa,2026-01-14,St. Pauli,home,against,t_0U19Vd,s_2b5wfS,FirstHalf,35,,101.4,32.55,0.57,0,Miss,False,FastBreak,LeftFoot,True,False,Ricky-Jade Jones,26.69,False
+m_3P4dSa,2026-01-14,St. Pauli,home,against,t_0U19Vd,s_1P178v,FirstHalf,40,,92.7,26.4,0.07,0.64,Goal,True,RegularPlay,RightFoot,True,True,Eric Smith,36.44,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_3spaoC,FirstHalf,45,2,91.7,33.92,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Dženan Pejčinović,23.65,False
+m_3P4dSa,2026-01-14,St. Pauli,home,against,t_0U19Vd,s_2xMwuI,SecondHalf,50,,81.81,22.25,0.03,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Joel Chima Fujita,34.76,False
+m_3P4dSa,2026-01-14,St. Pauli,home,against,t_0U19Vd,s_08Mvsn,SecondHalf,56,,84.51,26.05,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Joel Chima Fujita,33.01,False
+m_3P4dSa,2026-01-14,St. Pauli,home,against,t_0U19Vd,s_2RlpbE,SecondHalf,57,,81.92,41.6,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Joel Chima Fujita,40.47,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_4JBAtv,SecondHalf,59,,83.27,18.6,0.02,0.05,AttemptSaved,False,FromCorner,LeftFoot,False,True,Christian Eriksen,31.79,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_2oBz94,SecondHalf,65,,99.59,40.05,0.07,0,AttemptSaved,False,FromCorner,Header,True,False,Konstantinos Koulierakis,35.07,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_0LOpMT,SecondHalf,75,,90.3,25.19,0.06,0.2,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Adam Daghim,36.44,False
+m_3P4dSa,2026-01-14,St. Pauli,home,against,t_0U19Vd,s_35uYnU,SecondHalf,79,,82.26,44.28,0.02,0.06,AttemptSaved,False,RegularPlay,RightFoot,False,True,Mathias Pereira-Lage,31.56,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_4LwF49,SecondHalf,88,,98.05,32.17,0.23,0.56,Goal,True,RegularPlay,Header,True,True,Dženan Pejčinović,34.61,False
+m_3P4dSa,2026-01-14,St. Pauli,home,for,t_2lPgUL,s_4V57xj,SecondHalf,90,3,84.96,44.98,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Dženan Pejčinović,34.61,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_1J6M9R,FirstHalf,19,,90.2,44.98,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Lovro Majer,41.43,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_4DyLyt,FirstHalf,20,,83.61,23.16,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Marnon-Thomas Busch,37.76,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_1TmQ14,FirstHalf,21,,102.25,26.23,0.21,0,Miss,False,RegularPlay,RightFoot,True,False,Lovro Majer,29.38,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_21vHov,FirstHalf,24,,86.35,36.52,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Yannick Gerhardt,31.48,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_2otZxH,FirstHalf,25,,83.05,25.82,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Jan Schöppner,35.45,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_1bhaF6,FirstHalf,31,,93.8,39.21,0.03,0,Miss,False,RegularPlay,Header,True,False,Mathias Honsak,43.72,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_13WTOV,FirstHalf,42,,101.3,20.15,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Mohamed Amoura,66.1,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_2ODLVp,FirstHalf,45,1,92.2,23.44,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jan Schöppner,36.59,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_3ykBAd,FirstHalf,45,1,94.96,35.68,0.09,0.34,Goal,True,RegularPlay,LeftFoot,True,True,Adrian Beck,32.02,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_00dWbi,SecondHalf,46,,84.51,50.45,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Marvin Pieringer,9.58,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_1dKuw9,SecondHalf,49,,92.5,31.87,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Mohamed Amoura,36.67,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_03sRlA,SecondHalf,60,,97.96,35.68,0.32,0.61,AttemptSaved,False,SetPiece,Header,True,True,Adrian Beck,35.22,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_0kjtne,SecondHalf,61,,96.22,39.88,0.02,0,Miss,False,FromCorner,Header,True,False,Patrick Mainka,42,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_11YU9C,SecondHalf,73,,73.36,44.98,0.03,0.02,AttemptSaved,False,FreeKick,LeftFoot,False,True,Maximilian Arnold,32.93,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_1L5z0B,SecondHalf,74,,96.89,35.3,0.07,0,Miss,False,FromCorner,Header,True,False,Moritz Jenz,33.54,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_1AaxoS,SecondHalf,80,,100.73,33.39,0.2,0.94,Goal,True,FromCorner,Header,True,True,Moritz Jenz,30.8,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_2tb9Y8,SecondHalf,81,,84.17,45.26,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Kevin Paredes,31.87,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_2UC8D7,SecondHalf,83,,87,30.28,0.11,0,AttemptSaved,False,FastBreak,LeftFoot,False,False,Stefan Schimmer,35.45,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_2tDSEj,SecondHalf,83,,90.5,48.7,0.04,0.13,AttemptSaved,False,FastBreak,RightFoot,True,True,Mohamed Amoura,32.25,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_3ujY25,SecondHalf,84,,86.89,21.27,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Adam Daghim,36.9,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_2Bs70G,SecondHalf,84,,93.5,30.49,0.14,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jesper Lindstrøm,34.38,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_157Mux,SecondHalf,88,,95.64,17.55,0.01,0,Miss,False,RegularPlay,LeftFoot,True,False,Benedikt Gimber,52.55,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_10bqNk,SecondHalf,88,,90.5,23.3,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Mikkel Kaufmann,33.92,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,for,t_2lPgUL,s_1SbX74,SecondHalf,90,2,90.7,43.44,0.06,0.13,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Jesper Lindstrøm,35.14,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_0QQ7Ob,SecondHalf,90,4,82.37,36.44,0.04,0.09,AttemptSaved,False,RegularPlay,RightFoot,False,True,Jan Schöppner,34.76,False
+m_4HDnyM,2026-01-17,FC Heidenheim,home,against,t_2m5aqN,s_2izMON,SecondHalf,90,4,101.11,36.44,0.2,0,Miss,False,FromCorner,Header,True,False,Luca Kerber,32.25,False
+m_2WPlsq,2026-01-24,Mainz 05,away,for,t_2lPgUL,s_4JOZ3G,FirstHalf,3,,101.02,33.85,0.41,0.74,Goal,True,RegularPlay,RightFoot,True,True,Mohamed Amoura,34.08,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_3xan6z,FirstHalf,4,,90,49.54,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Silvan Widmer,34.08,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_47iYOr,FirstHalf,5,,96.61,20.57,0.19,0.21,AttemptSaved,False,RegularPlay,RightFoot,True,True,Phillip Tietz,33.31,False
+m_2WPlsq,2026-01-24,Mainz 05,away,for,t_2lPgUL,s_33uoX4,FirstHalf,10,,87.86,51.15,0.03,0,Miss,False,FastBreak,RightFoot,False,False,Mohamed Amoura,28.71,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_0FiAeb,FirstHalf,17,,85.71,34.84,0.05,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Benedict Hollerbach,34,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_1p129b,FirstHalf,22,,94,34,0.79,0.88,AttemptSaved,False,Penalty,RightFoot,True,True,Phillip Tietz,30.8,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_1arz8i,FirstHalf,23,,95.35,35.75,0.03,0,Miss,False,FromCorner,Header,True,False,Stefan Bell,37.66,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_1uSH5L,FirstHalf,30,,97.76,25.82,0.16,0.18,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,True,Benedict Hollerbach,33.01,False
+m_2WPlsq,2026-01-24,Mainz 05,away,for,t_2lPgUL,s_3KEzDO,FirstHalf,35,,84.4,41.89,0.11,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Christian Eriksen,32.4,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_02JNfp,FirstHalf,35,,83.84,33.31,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Phillip Tietz,33.31,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_1iL8ts,FirstHalf,38,,95.74,38.03,0.22,0.4,AttemptSaved,False,SetPiece,RightFoot,True,True,Phillip Tietz,35.91,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_289tIp,FirstHalf,40,,98.34,28.62,0.07,0,Miss,False,RegularPlay,Header,True,False,Benedict Hollerbach,25.71,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_4e4pJb,FirstHalf,42,,96.32,32.4,0.08,0.58,AttemptSaved,False,ThrowInSetPiece,Header,True,True,Stefan Bell,36.06,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_0rLJgl,FirstHalf,45,1,97.09,25.07,0.01,0,AttemptSaved,False,FromCorner,Header,True,False,Lee Jae-Sung,32.09,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_1u962o,FirstHalf,45,5,98.25,29.38,0.17,0,AttemptSaved,False,RegularPlay,RightFoot,True,True,Benedict Hollerbach,35.6,False
+m_2WPlsq,2026-01-24,Mainz 05,away,for,t_2lPgUL,s_4K7OdH,SecondHalf,51,,91.9,20.57,0.05,0,Miss,False,FastBreak,RightFoot,True,False,Christian Eriksen,30.3,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_2i9LfE,SecondHalf,52,,80.46,23.58,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Stefan Bell,52.9,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_155f6i,SecondHalf,55,,87.21,48.34,0.02,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Kaishu Sano,36.59,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_4P9H2q,SecondHalf,68,,98.05,32.78,0.1,0.8,Goal,True,FromCorner,Header,True,True,Phillip Tietz,37.05,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_22SQQ1,SecondHalf,73,,99.5,30.29,0.12,0,Miss,False,FromCorner,Header,True,False,Benedict Hollerbach,45.96,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_14x5Nc,SecondHalf,73,,102.91,36.59,0.75,0.99,Goal,True,FromCorner,LeftFoot,True,True,Stefan Bell,37.13,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_4a2dKu,SecondHalf,77,,98.25,30.33,0.09,0,Miss,False,RegularPlay,Header,True,False,Stefan Bell,23.09,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_0DWlW6,SecondHalf,80,,96.22,34.15,0.06,0,AttemptSaved,False,FromCorner,Header,True,False,Stefan Bell,34.08,False
+m_2WPlsq,2026-01-24,Mainz 05,away,against,t_3pp390,s_2k4QMU,SecondHalf,83,,94,34,0.79,0.89,Goal,True,Penalty,RightFoot,True,True,Nadiem Amiri,30.95,False
+m_2WPlsq,2026-01-24,Mainz 05,away,for,t_2lPgUL,s_4MFaKo,SecondHalf,89,,93.3,15.1,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Adam Daghim,33.16,False
+m_2WPlsq,2026-01-24,Mainz 05,away,for,t_2lPgUL,s_12NMWi,SecondHalf,89,,96.51,35.98,0.1,0,Miss,False,RegularPlay,LeftFoot,True,False,Dženan Pejčinović,40.3,False
+m_2WPlsq,2026-01-24,Mainz 05,away,for,t_2lPgUL,s_39XmgL,SecondHalf,90,3,86.25,37.28,0.02,0.01,AttemptSaved,False,SetPiece,RightFoot,False,True,Jesper Lindstrøm,34.15,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_3aM78e,FirstHalf,3,,97.47,50.45,0.01,0,Miss,False,RegularPlay,LeftFoot,True,False,Patrick Wimmer,34.99,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_30PQIA,FirstHalf,18,,98.25,34.46,0.25,0.29,AttemptSaved,False,RegularPlay,Header,True,True,Ragnar Ache,34,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_4XWZxh,FirstHalf,18,,87.32,36.75,0.06,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Kristoffer Lund Hansen,36.44,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_29i1Pc,FirstHalf,19,,74.38,47.71,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Maximilian Arnold,37.43,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_0qAPPI,FirstHalf,22,,83.39,34.84,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Eric Martel,42.47,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_1daUC1,FirstHalf,24,,60.33,13.71,0.06,0,Miss,False,RegularPlay,RightFoot,False,False,Christian Eriksen,46.66,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_06HDZz,FirstHalf,25,,95.54,42.7,0.04,0,Miss,False,RegularPlay,Header,True,False,Kristoffer Lund Hansen,39.46,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_48tKRM,FirstHalf,26,,92.7,43.16,0.01,0,Miss,False,SetPiece,Header,True,False,Ragnar Ache,48.13,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_4I03zL,FirstHalf,27,,82.48,37.95,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Christian Eriksen,40.72,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_1xWnTC,FirstHalf,29,,84.85,29.55,0.03,0.22,Goal,True,RegularPlay,LeftFoot,False,True,Linton Maina,31.41,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_32hZw8,FirstHalf,33,,92.5,22.11,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Linton Maina,36.29,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_3BeM5L,FirstHalf,36,,92.6,46.31,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jakub Kamiński,33.92,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_2TPnf3,FirstHalf,37,,100.92,43.86,0.05,0,Miss,False,RegularPlay,LeftFoot,True,False,Patrick Wimmer,39.29,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_2cceum,FirstHalf,39,,95.35,49.33,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Marius Bülter,36.21,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_4Cf7ix,FirstHalf,39,,85.82,45.26,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Kristoffer Lund Hansen,26.11,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_2C4MEj,FirstHalf,43,,92.2,24.42,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Tom Krauß,33.7,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_2AaplW,SecondHalf,53,,100.16,28.62,0.08,0,AttemptSaved,False,FromCorner,Header,True,False,Adam Daghim,36.82,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_02oIfy,SecondHalf,61,,101.97,46.87,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Marius Bülter,35.37,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_2T7nxa,SecondHalf,68,,92.5,21.69,0.09,0,Miss,False,FastBreak,RightFoot,True,False,Linton Maina,28.96,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_14cXrl,SecondHalf,73,,94.48,30.32,0.21,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Adam Daghim,36.59,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_1DU0ck,SecondHalf,76,,94.96,35.6,0.06,0,AttemptSaved,False,ThrowInSetPiece,Header,True,False,Yannick Gerhardt,36.67,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_4GGK31,SecondHalf,76,,98.05,30.3,0.09,0,Miss,False,RegularPlay,Header,True,False,Adam Daghim,27.53,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_0ND3GY,SecondHalf,80,,91.2,45.82,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Saïd El Mala,25.42,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_4X2QMh,SecondHalf,82,,92.3,36.59,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Yannick Gerhardt,40.64,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_06svRK,SecondHalf,87,,86.57,24.84,0.08,0.05,AttemptSaved,False,FastBreak,LeftFoot,False,True,Dženan Pejčinović,34.76,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_3a9z6L,SecondHalf,88,,85.28,22.88,0.06,0,Miss,False,FastBreak,RightFoot,False,False,Kento Shiogai,32.4,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_1hTCj4,SecondHalf,90,2,101.02,24.96,0.18,0.59,AttemptSaved,False,RegularPlay,RightFoot,True,True,Kento Shiogai,31.48,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,for,t_2lPgUL,s_0beEyL,SecondHalf,90,5,95.54,25.94,0.16,0.19,AttemptSaved,False,RegularPlay,RightFoot,True,True,Adam Daghim,34.23,False
+m_3x6u1l,2026-01-30,1. FC Köln,away,against,t_0x6Gji,s_1tePEy,SecondHalf,90,6,96.22,39.12,0.5,0.43,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Saïd El Mala,33.01,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,t_2lPgUL,s_0sPV9L,FirstHalf,3,,85.28,49.61,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,23.79,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_1M0dRh,FirstHalf,7,,92.5,21.2,0.06,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Serhou Guirassy,33.31,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,t_2lPgUL,s_0y8ISO,FirstHalf,12,,74.83,47.71,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Jeanuël Belocian,34.76,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_1LsH2U,FirstHalf,14,,78.21,19.3,0.01,0.19,AttemptSaved,False,RegularPlay,RightFoot,False,True,Niklas Süle,30.87,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_0hINkW,FirstHalf,15,,89.1,33.16,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Felix Nmecha,34.15,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_1oX1Vw,FirstHalf,23,,91.5,37.58,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Maximilian Beier,36.06,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_0ytFyF,FirstHalf,23,,87.21,30.22,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Felix Nmecha,47.71,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,t_2lPgUL,s_0GJwui,FirstHalf,24,,77.08,37.51,0.04,0,Miss,False,FastBreak,RightFoot,False,False,Mohamed Amoura,42.35,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,t_2lPgUL,s_28vvcu,FirstHalf,25,,89.2,35.83,0.18,0,Miss,False,RegularPlay,RightFoot,True,False,Mohamed Amoura,26.94,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_0si2gy,FirstHalf,27,,81.81,35.75,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Jobe Bellingham,34.08,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_4dJmsg,FirstHalf,30,,93.8,19.59,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Julian Ryerson,32.17,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_2KuYmW,FirstHalf,32,,91.9,35.22,0.17,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Maximilian Beier,33.77,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_0PEg47,FirstHalf,38,,101.11,40.72,0.07,0.28,Goal,True,FromCorner,Header,True,True,Julian Brandt,36.75,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_3cTBvP,FirstHalf,42,,102.44,41.48,0.05,0,AttemptSaved,False,FromCorner,Header,True,False,Serhou Guirassy,35.45,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_3PRu9A,FirstHalf,43,,97.09,33.92,0.15,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Waldemar Anton,34.46,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_1PLsNJ,FirstHalf,43,,84.4,46.45,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Felix Nmecha,34,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_1QR34A,FirstHalf,43,,93.8,28.2,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Nico Schlotterbeck,34.53,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_43OQah,FirstHalf,43,,95.64,28.45,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Nico Schlotterbeck,33.16,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_00oW6F,FirstHalf,43,,87.86,29.72,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Julian Ryerson,35.37,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_1WoYVC,FirstHalf,45,1,94.48,36.9,0.11,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Felix Nmecha,34.08,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_0Yynyk,FirstHalf,45,1,77.19,39.88,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Nico Schlotterbeck,39.29,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_1vuWsl,FirstHalf,45,2,82.15,17.97,0.01,0.08,AttemptSaved,False,RegularPlay,RightFoot,False,True,Jobe Bellingham,31.79,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,t_2lPgUL,s_1MXj6q,SecondHalf,52,,99.5,31.56,0.39,0.16,Goal,True,SetPiece,Header,True,True,Konstantinos Koulierakis,33.85,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,t_2lPgUL,s_3pv56V,SecondHalf,54,,96.22,37.05,0.2,0,Miss,False,RegularPlay,RightFoot,True,False,Mohamed Amoura,40.47,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_3hOlu2,SecondHalf,60,,94.48,34.08,0.05,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Nico Schlotterbeck,33.92,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_1685LQ,SecondHalf,60,,92.8,25.77,0.02,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Maximilian Beier,32.78,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,t_2lPgUL,s_0Yoql3,SecondHalf,62,,91.4,46.38,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Mohamed Amoura,39.88,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,t_2lPgUL,s_4E0Is7,SecondHalf,65,,86.46,20.15,0.09,0,Miss,False,FastBreak,RightFoot,False,False,Mohamed Amoura,25.53,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,t_2lPgUL,s_4eYWuX,SecondHalf,67,,87.32,33.92,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,26,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,t_2lPgUL,s_2iVPl6,SecondHalf,70,,95.35,22.04,0.34,0.17,AttemptSaved,False,FastBreak,RightFoot,True,True,Mohamed Amoura,33.47,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,t_2lPgUL,s_2B9LMn,SecondHalf,80,,99.31,26.69,0.05,0,Post,False,RegularPlay,Header,True,False,Lovro Majer,35.75,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,against,t_386iz1,s_1IkB6V,SecondHalf,87,,95.06,39.38,0.08,0.23,Goal,True,RegularPlay,RightFoot,True,True,Serhou Guirassy,36.82,False
+m_0RC8Ca,2026-02-07,Borussia Dortmund,home,for,t_2lPgUL,s_1j2K4W,SecondHalf,90,1,81.81,46.87,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Maximilian Arnold,34.61,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_4OI1bG,FirstHalf,5,,97.09,31.87,0.41,0,Miss,False,SetPiece,RightFoot,True,False,Conrad Harder,32.55,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_0sThm8,FirstHalf,7,,100.45,40.39,0.08,0,Miss,False,FromCorner,Header,True,False,Christoph Baumgartner,27.53,False
+m_33x49Y,2026-02-15,RB Leipzig,away,for,t_2lPgUL,s_0rXsVN,FirstHalf,8,,82.37,19.3,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Christian Eriksen,33.7,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_2oHeAu,FirstHalf,10,,97.67,17.13,0.05,0.17,AttemptSaved,False,RegularPlay,RightFoot,True,True,Yan Diomande,35.22,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_3lhDHh,FirstHalf,19,,100.83,33.47,0.35,0.25,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,True,Conrad Harder,34.15,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_2rGpvO,FirstHalf,27,,84.17,19.45,0.02,0.25,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Brajan Gruda,30.72,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_0zqo7Q,FirstHalf,32,,96.61,33.92,0.07,0,Miss,False,RegularPlay,Header,True,False,Willi Orbán,41.71,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_1XdFzy,FirstHalf,34,,83.72,23.51,0.06,0.06,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Benjamin Henrichs,34.69,False
+m_33x49Y,2026-02-15,RB Leipzig,away,for,t_2lPgUL,s_0P7iMi,FirstHalf,36,,76.52,35.75,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,30.57,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_1M0j37,FirstHalf,41,,95.93,37.36,0.69,0.63,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Brajan Gruda,32.78,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_4J4pIR,FirstHalf,41,,93.3,31.41,0.11,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Christoph Baumgartner,32.7,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_1NJ6Rz,FirstHalf,45,1,89.8,47.85,0.02,0.13,AttemptSaved,False,RegularPlay,RightFoot,True,True,Antonio Nusa,32.17,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_3HnxYI,SecondHalf,49,,101.21,22.11,0.04,0.13,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Yan Diomande,34.46,False
+m_33x49Y,2026-02-15,RB Leipzig,away,for,t_2lPgUL,s_0IAvF4,SecondHalf,52,,94.1,24.56,0.13,0.16,Goal,True,FastBreak,RightFoot,True,True,Mohamed Amoura,36.29,False
+m_33x49Y,2026-02-15,RB Leipzig,away,for,t_2lPgUL,s_1SNeA9,SecondHalf,56,,90.4,22.74,0.05,0,Miss,False,RegularPlay,LeftFoot,True,False,Lovro Majer,39.04,False
+m_33x49Y,2026-02-15,RB Leipzig,away,for,t_2lPgUL,s_4Jv6iv,SecondHalf,65,,87.43,50.38,0.01,0,Miss,False,SetPiece,RightFoot,False,False,Mohamed Amoura,0.98,False
+m_33x49Y,2026-02-15,RB Leipzig,away,for,t_2lPgUL,s_0cqcKX,SecondHalf,66,,87.96,19.59,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,39.63,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_3l4rML,SecondHalf,67,,97.18,33.01,0.09,0.09,AttemptSaved,False,RegularPlay,Header,True,True,Rômulo,33.39,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_2xmQPh,SecondHalf,70,,94.96,24.96,0.24,0.84,Goal,True,RegularPlay,RightFoot,True,True,Yan Diomande,30.72,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_1X2r4v,SecondHalf,73,,96.89,36.36,0.08,0,Miss,False,RegularPlay,Header,True,False,Rômulo,27.95,False
+m_33x49Y,2026-02-15,RB Leipzig,away,for,t_2lPgUL,s_4LyZSw,SecondHalf,78,,95.64,41.23,0.36,0.88,Goal,True,RegularPlay,LeftFoot,True,True,Mattias Svanberg,31.79,False
+m_33x49Y,2026-02-15,RB Leipzig,away,for,t_2lPgUL,s_2c7CLR,SecondHalf,79,,85.28,33.77,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Adam Daghim,34.46,False
+m_33x49Y,2026-02-15,RB Leipzig,away,for,t_2lPgUL,s_3zrxTp,SecondHalf,79,,63.23,28.12,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Denis Vavro,47.15,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_05PndZ,SecondHalf,87,,96.32,21.34,0.06,0,Miss,False,RegularPlay,LeftFoot,True,False,Ridle Baku,37.72,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_0bMk7m,SecondHalf,88,,80.12,43.04,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Brajan Gruda,33.16,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_25fZBk,SecondHalf,88,,90.5,26.05,0.03,0.85,Goal,True,RegularPlay,LeftFoot,True,True,Brajan Gruda,37.28,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_3T5GLG,SecondHalf,90,3,96.03,36.44,0.08,0,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,False,Christoph Baumgartner,36.14,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_06lWUw,SecondHalf,90,4,103.29,26.63,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Brajan Gruda,31.71,False
+m_33x49Y,2026-02-15,RB Leipzig,away,against,t_0oqUbb,s_3RfEto,SecondHalf,90,6,101.97,37.76,0.33,0,Miss,False,RegularPlay,RightFoot,True,False,Rômulo,33.7,False
+m_33x49Y,2026-02-15,RB Leipzig,away,for,t_2lPgUL,s_4F1njU,SecondHalf,90,8,80.12,27.45,0.05,0.17,AttemptSaved,False,RegularPlay,RightFoot,False,True,Christian Eriksen,31.18,False
+m_19orQy,2026-02-21,Augsburg,home,for,t_2lPgUL,s_3ahgIU,FirstHalf,4,,46.2,19.73,0,0,Miss,False,RegularPlay,RightFoot,False,False,Denis Vavro,27.11,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_2IWGBl,FirstHalf,5,,97.18,31.56,0.09,0.07,AttemptSaved,False,RegularPlay,Header,True,True,Rodrigo Ribeiro,33.31,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_45efqE,FirstHalf,10,,92.6,41.95,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Kristijan Jakić,34.76,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_08Rsg7,FirstHalf,10,,101.68,18.95,0.01,0.18,AttemptSaved,False,RegularPlay,RightFoot,True,True,Han-Noah Massengo,31.03,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_4Frk30,FirstHalf,24,,100.92,30.32,0.16,0,AttemptSaved,False,FromCorner,Header,True,False,Noahkai Banks,32.02,False
+m_19orQy,2026-02-21,Augsburg,home,for,t_2lPgUL,s_04jFW3,FirstHalf,28,,95.74,30.34,0.25,0,Miss,False,RegularPlay,RightFoot,True,False,Lovro Majer,35.45,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_4Aebk9,FirstHalf,30,,82.37,41.83,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Alexis Claude-Maurice,36.75,False
+m_19orQy,2026-02-21,Augsburg,home,for,t_2lPgUL,s_2P33Ap,FirstHalf,35,,80.68,26.4,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Christian Eriksen,36.21,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_2x1JdH,FirstHalf,36,,78.99,30.65,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Mert Kömür,29.13,False
+m_19orQy,2026-02-21,Augsburg,home,for,t_2lPgUL,s_3KbmVt,FirstHalf,39,,76.63,28.79,0.03,0.05,AttemptSaved,False,RegularPlay,RightFoot,False,True,Denis Vavro,35.14,False
+m_19orQy,2026-02-21,Augsburg,home,for,t_2lPgUL,s_3ed3Q6,FirstHalf,41,,102.25,37.71,0.17,0.77,Goal,True,FromCorner,Header,True,True,Yannick Gerhardt,36.52,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_0H6iIx,FirstHalf,44,,79.89,37.13,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Kristijan Jakić,48.84,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_1PM214,FirstHalf,45,1,93.5,43.04,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Alexis Claude-Maurice,36.59,False
+m_19orQy,2026-02-21,Augsburg,home,for,t_2lPgUL,s_2d8sLm,SecondHalf,56,,101.87,33.01,0.39,0,Miss,False,SetPiece,Header,True,False,Denis Vavro,39.63,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_3zzgCh,SecondHalf,57,,85.82,22.39,0.01,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Mert Kömür,36.82,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_3v4fTN,SecondHalf,59,,95.35,23.72,0.17,0.14,Goal,True,RegularPlay,RightFoot,True,True,Rodrigo Ribeiro,32.25,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_10Uu90,SecondHalf,68,,88.5,44.84,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Alexis Claude-Maurice,36.52,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_4J3uNr,SecondHalf,69,,94.87,27.36,0.05,0,Miss,False,FromCorner,RightFoot,True,False,Marius Wolf,40.72,False
+m_19orQy,2026-02-21,Augsburg,home,for,t_2lPgUL,s_10LViz,SecondHalf,70,,96.03,37.66,0.54,0.37,Goal,True,FastBreak,RightFoot,True,True,Kento Shiogai,32.4,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_158cqP,SecondHalf,80,,95.74,34.23,0.07,0.16,AttemptSaved,False,RegularPlay,Header,True,True,Rodrigo Ribeiro,35.45,False
+m_19orQy,2026-02-21,Augsburg,home,for,t_2lPgUL,s_4MfURd,SecondHalf,83,,96.51,44.56,0.16,0.21,AttemptSaved,False,FastBreak,LeftFoot,True,True,Kento Shiogai,35.22,False
+m_19orQy,2026-02-21,Augsburg,home,for,t_2lPgUL,s_3zVbyj,SecondHalf,83,,85.92,34.84,0.14,0,Miss,False,FastBreak,LeftFoot,False,False,Jeanuël Belocian,35.45,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_0Hj39Z,SecondHalf,87,,94,34,0.79,0.8,Goal,True,Penalty,LeftFoot,True,True,Michael Gregoritsch,36.67,False
+m_19orQy,2026-02-21,Augsburg,home,against,t_14USF9,s_1xgLt9,SecondHalf,90,3,90.7,41.48,0.12,0.76,Goal,True,RegularPlay,LeftFoot,True,True,Elvis Rexhbeçaj,31.41,False
+m_19orQy,2026-02-21,Augsburg,home,for,t_2lPgUL,s_04S8CP,SecondHalf,90,6,91.3,42.7,0.02,0,Miss,False,RegularPlay,Header,True,False,Jonas Adjetey,0.33,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_47dXXE,FirstHalf,2,,91.8,32.32,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Atakan Karazor,32.4,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_2l9RcB,FirstHalf,6,,94.87,28.2,0.11,0.48,AttemptSaved,False,FastBreak,RightFoot,True,True,Ermedin Demirović,31.48,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_13Vp72,FirstHalf,11,,96.61,30.34,0.13,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Deniz Undav,33.54,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_1MoOce,FirstHalf,15,,97.38,42.18,0.16,0.28,AttemptSaved,False,RegularPlay,RightFoot,True,True,Chris Führich,32.7,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_0mUkRV,FirstHalf,15,,90.3,38.03,0.06,0,Miss,False,RegularPlay,LeftFoot,True,False,Atakan Karazor,44.07,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,for,t_2lPgUL,s_3hT3Hs,FirstHalf,15,,78.88,40.72,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Pharrell Hensel,42,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,for,t_2lPgUL,s_3Fxyor,FirstHalf,17,,101.87,30.57,0.17,0,Miss,False,FromCorner,Header,True,False,Mohamed Amoura,40.05,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_1IhoKw,FirstHalf,20,,100.35,35.45,0.24,0,Miss,False,RegularPlay,Header,True,False,Ermedin Demirović,25.65,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_2wO4PA,FirstHalf,21,,98.54,36.44,0.25,0.79,Goal,True,RegularPlay,RightFoot,True,True,Deniz Undav,35.98,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_2O6C0u,FirstHalf,26,,84.74,45.75,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Angelo Stiller,41.77,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_3u60Bp,FirstHalf,30,,100.07,32.86,0.93,0.98,Goal,True,RegularPlay,LeftFoot,True,True,Jamie Leweling,33.24,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_35L52z,FirstHalf,33,,96.41,30.42,0.14,0,Miss,False,SetPiece,Header,True,False,Ermedin Demirović,25.82,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,for,t_2lPgUL,s_3NPMMx,FirstHalf,36,,94.39,34.99,0.05,0,Miss,False,RegularPlay,Header,True,False,Yannick Gerhardt,43.37,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_4YJ6zm,FirstHalf,41,,81.81,22.39,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Deniz Undav,36.59,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_3ZXO1v,FirstHalf,42,,89.9,24.96,0.05,0.19,Goal,True,ThrowInSetPiece,LeftFoot,True,True,Jamie Leweling,34.76,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_21NP3L,FirstHalf,44,,100.07,43.86,0.08,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Bilal El Khannouss,36.97,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_4GKcR4,FirstHalf,45,1,82.15,22.18,0.01,0.03,AttemptSaved,False,FromCorner,RightFoot,False,True,Bilal El Khannouss,34.99,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,for,t_2lPgUL,s_4OgY5Y,FirstHalf,45,2,93.9,39.88,0.09,0,Miss,False,RegularPlay,LeftFoot,True,False,Lovro Majer,29.21,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,for,t_2lPgUL,s_3RLwkv,SecondHalf,50,,94.58,33.08,0.02,0,Miss,False,FromCorner,Header,True,False,Jonas Adjetey,55.01,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,for,t_2lPgUL,s_0xyGIM,SecondHalf,57,,79.22,22.88,0.04,0.09,AttemptSaved,False,FastBreak,RightFoot,False,True,Kento Shiogai,36.59,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_2VwRGD,SecondHalf,57,,100.64,27.03,0.4,0.41,AttemptSaved,False,RegularPlay,RightFoot,True,True,Chris Führich,34.31,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_0AMvgw,SecondHalf,57,,95.74,33.47,0.2,0,AttemptSaved,False,RegularPlay,RightFoot,True,True,Deniz Undav,33.39,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_3S7nHg,SecondHalf,58,,96.61,47.71,0.04,0.24,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Bilal El Khannouss,37.43,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_1ioYZY,SecondHalf,58,,83.61,47.01,0.03,0,Miss,False,FromCorner,RightFoot,False,False,Chris Führich,41.71,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_3FQvBA,SecondHalf,61,,96.89,28.62,0.11,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Ermedin Demirović,33.31,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,for,t_2lPgUL,s_47Hgbv,SecondHalf,70,,86.89,36.59,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Kento Shiogai,34.92,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,for,t_2lPgUL,s_1SV9je,SecondHalf,71,,86.67,44.28,0.07,0.06,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Jesper Lindstrøm,35.45,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_37XHsH,SecondHalf,79,,91.5,21.62,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Lorenz Assignon,45.96,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_1KrW4r,SecondHalf,83,,95.93,43.16,0.07,0.24,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Ermedin Demirović,36.97,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_1FKR2M,SecondHalf,86,,89.5,30.26,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Nikolas Nartey,33.39,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,for,t_2lPgUL,s_0K6ayN,SecondHalf,90,0,87.96,36.9,0.1,0,Miss,False,RegularPlay,LeftFoot,False,False,Dženan Pejčinović,37.7,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,for,t_2lPgUL,s_23YsiK,SecondHalf,90,1,92,30.22,0.14,0.05,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Kento Shiogai,33.7,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_3WId3k,SecondHalf,90,2,85.28,23.72,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Jeremy Arévalo,43.65,False
+m_3NPXpI,2026-03-01,VfB Stuttgart,away,against,t_0iJNOA,s_3jnH5o,SecondHalf,90,5,99.59,42.81,0.07,0.63,Goal,True,RegularPlay,LeftFoot,True,True,Nikolas Nartey,30.72,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_2SFPyi,FirstHalf,13,,86.46,42.18,0.1,0.23,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Dženan Pejčinović,31.03,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_4fVHyr,FirstHalf,14,,98.54,30.3,0.43,0,Miss,False,RegularPlay,RightFoot,True,False,Jesper Lindstrøm,29.21,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_2Z6LYP,FirstHalf,20,,83.84,20.71,0.03,0.13,AttemptSaved,False,RegularPlay,RightFoot,False,True,Jan Bürger,36.06,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_3hAQEw,FirstHalf,22,,94,34,0.79,0.9,Goal,True,Penalty,RightFoot,True,True,Christian Eriksen,34.15,False
+m_2LKR81,2026-03-07,Hamburger SV,home,against,t_1pQZDX,s_4YFvKa,FirstHalf,33,,94,34,0.79,0.82,Goal,True,Penalty,RightFoot,True,True,Luka Vušković,32.25,False
+m_2LKR81,2026-03-07,Hamburger SV,home,against,t_1pQZDX,s_2CeDsH,FirstHalf,35,,86.89,59.93,0.04,0.22,AttemptSaved,False,FreeKick,RightFoot,False,True,Jean-Luc Dompé,37.28,False
+m_2LKR81,2026-03-07,Hamburger SV,home,against,t_1pQZDX,s_0qBL2z,FirstHalf,43,,92.5,52.9,0.02,0.13,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jean-Luc Dompé,37.05,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_2g7Imf,FirstHalf,45,0,97.18,30.65,0.08,0,Miss,False,SetPiece,Header,True,False,Konstantinos Koulierakis,43.37,False
+m_2LKR81,2026-03-07,Hamburger SV,home,against,t_1pQZDX,s_4BypVL,FirstHalf,45,4,84.51,49.19,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Jean-Luc Dompé,32.02,False
+m_2LKR81,2026-03-07,Hamburger SV,home,against,t_1pQZDX,s_2qYJWD,FirstHalf,45,4,82.48,47.22,0.03,0.01,AttemptSaved,False,FastBreak,LeftFoot,False,True,Philip Otele,33.54,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_00q0BC,FirstHalf,45,6,95.54,30.34,0.05,0,Miss,False,SetPiece,Header,True,False,Dženan Pejčinović,28.96,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_3AzuPH,SecondHalf,47,,101.97,41.23,0.05,0.05,AttemptSaved,False,FromCorner,Header,True,True,Konstantinos Koulierakis,33.47,False
+m_2LKR81,2026-03-07,Hamburger SV,home,against,t_1pQZDX,s_14dHaC,SecondHalf,56,,92.2,46.31,0.05,0.3,AttemptSaved,False,FastBreak,RightFoot,True,True,Ransford Königsdörffer,37.05,False
+m_2LKR81,2026-03-07,Hamburger SV,home,against,t_1pQZDX,s_1o1jTf,SecondHalf,58,,94,34,0.79,0.82,Goal,True,Penalty,RightFoot,True,True,Jean-Luc Dompé,36.9,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_02ukDJ,SecondHalf,63,,87.86,46.17,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Christian Eriksen,33.39,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_1IvbTS,SecondHalf,64,,102.16,30.34,0.3,0,Post,False,FromCorner,Header,True,False,Dženan Pejčinović,30.29,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_2KYSfH,SecondHalf,85,,96.8,44,0.2,0,Miss,False,RegularPlay,LeftFoot,True,False,Kento Shiogai,40.3,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_3WA7k6,SecondHalf,87,,90.5,28.62,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Adam Daghim,41.06,False
+m_2LKR81,2026-03-07,Hamburger SV,home,against,t_1pQZDX,s_4IMY9S,SecondHalf,89,,77.87,28.96,0.04,0.1,AttemptSaved,False,FastBreak,LeftFoot,False,True,Fábio Vieira,31.94,False
+m_2LKR81,2026-03-07,Hamburger SV,home,against,t_1pQZDX,s_1tgKJl,SecondHalf,89,,83.61,43.44,0.04,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Jordan Torunarigha,34.69,False
+m_2LKR81,2026-03-07,Hamburger SV,home,against,t_1pQZDX,s_42beKk,SecondHalf,90,0,88.6,26.05,0.04,0,Miss,False,FromCorner,LeftFoot,True,False,Jordan Torunarigha,37.66,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_26Jz0r,SecondHalf,90,4,86.89,34.38,0.08,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Mohamed Amoura,34.53,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_3j8Tal,SecondHalf,90,5,89.9,20.71,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jonas Adjetey,31.48,False
+m_2LKR81,2026-03-07,Hamburger SV,home,for,t_2lPgUL,s_30g7gn,SecondHalf,90,7,97.38,37.76,0.06,0,Miss,False,FromCorner,Header,True,False,Konstantinos Koulierakis,28.37,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_1HAD74,FirstHalf,2,,92.3,26.17,0.06,0,Miss,False,FromCorner,RightFoot,True,False,Andrej Kramarić,41.71,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_2m31DA,FirstHalf,9,,102.16,27.61,0.09,0,AttemptSaved,False,FromCorner,Header,True,False,Ozan Kabak,33.24,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_1GzG0Z,FirstHalf,9,,100.16,33.16,0.19,0,AttemptSaved,False,FromCorner,Header,True,False,Robin Hranác,34.76,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_3UNWAU,FirstHalf,17,,95.25,37.05,0.06,0,Miss,False,ThrowInSetPiece,Header,True,False,Ozan Kabak,46.66,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,for,t_2lPgUL,s_0Xmnf1,FirstHalf,18,,87.86,43.72,0.04,0,Miss,False,IndividualPlay,LeftFoot,False,False,Christian Eriksen,32.4,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_39P3mb,FirstHalf,26,,100.73,37.76,0.29,0.37,AttemptSaved,False,RegularPlay,Header,True,True,Wouter Burger,36.36,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_2mpf9s,FirstHalf,26,,101.87,40.39,0.16,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Bazoumana Touré,35.75,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_3jiGjo,FirstHalf,30,,88.29,44.56,0.05,0.08,AttemptSaved,False,RegularPlay,RightFoot,False,True,Fisnik Asllani,36.44,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_2JZQqo,FirstHalf,40,,83.16,26.05,0.04,0.23,AttemptSaved,False,RegularPlay,RightFoot,False,True,Fisnik Asllani,34.99,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_0s9DB8,FirstHalf,40,,82.48,35.3,0.03,0,Miss,False,FromCorner,LeftFoot,False,False,Vladimír Coufal,45.4,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_4XXehQ,FirstHalf,45,1,93.2,34.99,0.06,0,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,False,Ozan Kabak,35.75,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_0QpFb3,SecondHalf,55,,83.5,44.7,0.01,0,Miss,False,RegularPlay,LeftFoot,False,False,Andrej Kramarić,43.16,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_0eFM9B,SecondHalf,56,,87.53,29.38,0.05,0,Miss,False,FromCorner,LeftFoot,False,False,Bazoumana Touré,24.49,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_1V4fM4,SecondHalf,59,,96.12,35.68,0.06,0,Miss,False,RegularPlay,Header,True,False,Fisnik Asllani,43.16,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,for,t_2lPgUL,s_01J32v,SecondHalf,64,,102.25,39.71,0.1,0.65,Goal,True,FromCorner,Header,True,True,Konstantinos Koulierakis,31.87,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_3O8ctU,SecondHalf,66,,91.4,37.36,0.15,0,Miss,False,RegularPlay,LeftFoot,True,False,Ozan Kabak,36.52,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,for,t_2lPgUL,s_1ydawX,SecondHalf,67,,89.7,31.94,0.01,0,Miss,False,SetPiece,Header,True,False,Vini Souza,35.98,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_1f4Tsg,SecondHalf,73,,77.98,37.95,0.01,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Wouter Burger,32.93,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_3GMEPQ,SecondHalf,76,,101.02,29.38,0.17,0.57,AttemptSaved,False,RegularPlay,RightFoot,True,True,Andrej Kramarić,34.23,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,for,t_2lPgUL,s_3QoOix,SecondHalf,79,,93.3,38.45,0.08,0.08,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jonas Wind,34.84,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_3AvoCo,SecondHalf,82,,98.15,37.77,0.09,0,AttemptSaved,False,ThrowInSetPiece,Header,True,False,Ozan Kabak,32.93,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_2jeddD,SecondHalf,83,,96.61,31.1,0.13,0.84,Goal,True,RegularPlay,Header,True,True,Grischa Prömel,37.43,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_3dvmcY,SecondHalf,87,,81.02,20.57,0.01,0.01,AttemptSaved,False,SetPiece,LeftFoot,False,True,Wouter Burger,33.77,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_1lCqB2,SecondHalf,90,3,86.57,26.69,0.09,0,Miss,False,RegularPlay,RightFoot,False,False,Grischa Prömel,24.35,False
+m_2kSNBB,2026-03-14,Hoffenheim,away,against,t_3xyER9,s_4GAJwy,SecondHalf,90,8,94.77,38.62,0.03,0,Miss,False,RegularPlay,Header,True,False,Ozan Kabak,38.2,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,against,t_2vkbPM,s_02DkA3,FirstHalf,12,,85.49,34.38,0.11,0.16,AttemptSaved,False,FreeKick,RightFoot,False,True,Cameron Puertas,31.79,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,against,t_2vkbPM,s_1QHeGR,FirstHalf,12,,94.77,18.11,0.03,0.08,AttemptSaved,False,SetPiece,RightFoot,True,True,Yukinari Sugawara,31.41,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,for,t_2lPgUL,s_1HgIZB,FirstHalf,16,,97.96,32.55,0.12,0.32,AttemptSaved,False,FromCorner,Header,True,True,Jonas Wind,32.7,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,for,t_2lPgUL,s_3OL0eK,FirstHalf,21,,79.56,33.16,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,34.76,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,against,t_2vkbPM,s_47ecKE,FirstHalf,22,,93.6,49.61,0.05,0,Miss,False,RegularPlay,LeftFoot,True,False,Justin Njinmah,42.58,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,against,t_2vkbPM,s_1QzhFH,FirstHalf,33,,84.51,30.27,0.04,0,Miss,False,FastBreak,RightFoot,False,False,Leonardo Bittencourt,26.57,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,for,t_2lPgUL,s_0CLghs,FirstHalf,44,,76.97,30.05,0.04,0.05,AttemptSaved,False,FreeKick,RightFoot,False,True,Christian Eriksen,34.46,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,against,t_2vkbPM,s_0h0unC,FirstHalf,45,0,94.19,18.39,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Marco Grüll,33.16,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,for,t_2lPgUL,s_4RxPnq,FirstHalf,45,2,91.3,34.84,0.11,0.27,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Jesper Lindstrøm,33.39,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,for,t_2lPgUL,s_08ABKq,SecondHalf,49,,95.83,20.29,0.04,0.12,AttemptSaved,False,RegularPlay,RightFoot,True,True,Joakim Mæhle,31.64,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,for,t_2lPgUL,s_474yCp,SecondHalf,49,,94.87,29.04,0.05,0,Miss,False,RegularPlay,Header,True,False,Jesper Lindstrøm,42.99,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,for,t_2lPgUL,s_25kHzn,SecondHalf,56,,88.18,34.46,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Christian Eriksen,34.31,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,for,t_2lPgUL,s_3kxiO2,SecondHalf,60,,103.58,41.48,0.23,0,Miss,False,RegularPlay,RightFoot,True,False,Mohamed Amoura,27.36,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,against,t_2vkbPM,s_1ql8ff,SecondHalf,68,,91.6,23.72,0.05,0.52,Goal,True,RegularPlay,LeftFoot,True,True,Justin Njinmah,37.28,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,for,t_2lPgUL,s_487Use,SecondHalf,77,,94.29,36.36,0.23,0,Miss,False,RegularPlay,LeftFoot,True,False,Lovro Majer,40.89,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,against,t_2vkbPM,s_356wy3,SecondHalf,78,,91.1,46.03,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Olivier Deman,34.84,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,against,t_2vkbPM,s_2EChdS,SecondHalf,79,,83.5,33.01,0.03,0,Miss,False,FromCorner,RightFoot,False,False,Romano Schmid,39.46,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,for,t_2lPgUL,s_3wxv5F,SecondHalf,81,,90.9,42.12,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Maximilian Arnold,36.52,False
+m_0MJfqI,2026-03-21,Werder Bremen,home,for,t_2lPgUL,s_0QgKsH,SecondHalf,87,,79.89,45.4,0.04,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Christian Eriksen,31.87,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_4NdzzK,FirstHalf,2,,92.5,42.29,0.15,0,Miss,False,FastBreak,LeftFoot,True,False,Nathan Tella,24.14,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,for,t_2lPgUL,s_4OkfYr,FirstHalf,3,,94.48,37.66,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Mohamed Amoura,39.04,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_1ieK3t,FirstHalf,7,,100.64,29.72,0.13,0,Miss,False,SetPiece,Header,True,False,Loïc Badé,42,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_1a3wbQ,FirstHalf,8,,91.3,23.44,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Robert Andrich,25.82,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_4Tg0zh,FirstHalf,8,,86.89,33.92,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Alejandro Grimaldo,36.14,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,for,t_2lPgUL,s_2nVqSr,FirstHalf,13,,73.48,35.3,0.03,0,Miss,False,FreeKick,RightFoot,False,False,Denis Vavro,42.58,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,for,t_2lPgUL,s_1rYYwG,FirstHalf,16,,94.48,40.72,0.14,0.52,Goal,True,RegularPlay,LeftFoot,True,True,Jonas Wind,32.55,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_1KJzJp,FirstHalf,22,,87.96,26.52,0.05,0,Miss,False,FromCorner,RightFoot,False,False,Equi Fernández,45.89,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,for,t_2lPgUL,s_2CyaBX,FirstHalf,23,,93.4,29.3,0.27,0,Miss,False,RegularPlay,RightFoot,True,False,Mohamed Amoura,27.78,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_19Tmxa,FirstHalf,27,,81.02,37.78,0.03,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Alejandro Grimaldo,32.17,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_0qRXIk,FirstHalf,30,,94,34,0.79,0.82,Goal,True,Penalty,LeftFoot,True,True,Alejandro Grimaldo,35.22,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,for,t_2lPgUL,s_2Wu8IM,FirstHalf,31,,83.5,40.05,0.05,0.44,Goal,True,RegularPlay,RightFoot,False,True,Joakim Mæhle,31.03,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,for,t_2lPgUL,s_1Hrxkw,FirstHalf,38,,94,34,0.79,0.76,Goal,True,Penalty,RightFoot,True,True,Christian Eriksen,31.79,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_24OhUX,FirstHalf,42,,100.16,34.84,0.39,0,Miss,False,RegularPlay,Header,True,False,Ibrahim Maza,28.37,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_0ZSW90,FirstHalf,44,,90.1,29.55,0.05,0.36,Goal,True,RegularPlay,LeftFoot,True,True,Alejandro Grimaldo,31.25,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_2BDj5e,SecondHalf,49,,90,24.21,0.08,0.06,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ibrahim Maza,32.7,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_26OaTe,SecondHalf,53,,94,34,0.79,0.83,Goal,True,Penalty,LeftFoot,True,True,Patrik Schick,36.67,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,for,t_2lPgUL,s_2JUrVW,SecondHalf,55,,72.35,39.55,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Denis Vavro,34.08,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_19rTpD,SecondHalf,59,,97.47,35.07,0.1,0,AttemptSaved,False,RegularPlay,Header,True,False,Christian Kofane,33.77,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_2ecHC4,SecondHalf,60,,99.02,39.12,0.06,0,Miss,False,FromCorner,Header,True,False,Nathan Tella,39.88,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,for,t_2lPgUL,s_4OhaPw,SecondHalf,61,,85.92,34.84,0.13,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Mohamed Amoura,33.54,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_29EOzp,SecondHalf,62,,84.85,43.44,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Alejandro Grimaldo,35.37,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,for,t_2lPgUL,s_3UcyMd,SecondHalf,65,,95.16,19.73,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Patrick Wimmer,33.92,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_2F3TJY,SecondHalf,68,,85.82,37.78,0.05,0,Miss,False,IndividualPlay,LeftFoot,False,False,Nathan Tella,21.69,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_3CGQ6w,SecondHalf,68,,93.2,30.42,0.09,0,Miss,False,ThrowInSetPiece,LeftFoot,True,False,Loïc Badé,53.74,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_2p25wq,SecondHalf,68,,96.61,36.29,0.12,0.79,Goal,True,ThrowInSetPiece,RightFoot,True,True,Edmond Tapsoba,31.1,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_48Bg3M,SecondHalf,73,,78.88,46.94,0.02,0.08,AttemptSaved,False,SetPiece,LeftFoot,False,True,Alejandro Grimaldo,35.83,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_2oiFm8,SecondHalf,73,,98.63,46.73,0.07,0.14,Goal,True,FromCorner,RightFoot,True,True,Ibrahim Maza,33.54,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,for,t_2lPgUL,s_16nPrD,SecondHalf,76,,99.78,30.27,0.38,0.27,AttemptSaved,False,FromCorner,LeftFoot,True,True,Konstantinos Koulierakis,33.01,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_29DiVh,SecondHalf,80,,92.9,44.28,0.13,0.23,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Patrik Schick,32.55,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_3wwUcK,SecondHalf,80,,101.21,30.42,0.67,0,Post,False,RegularPlay,RightFoot,True,False,Montrell Culbreath,30.27,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_0mFMOQ,SecondHalf,83,,89.4,34.69,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Christian Kofane,34.08,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,for,t_2lPgUL,s_3q2XXL,SecondHalf,86,,94.77,25.88,0.03,0,Miss,False,RegularPlay,Header,True,False,Dženan Pejčinović,26.23,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_3LrMPa,SecondHalf,90,1,82.82,20.99,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Robert Andrich,53.18,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_3DcYtH,SecondHalf,90,1,85.17,39.88,0.06,0.24,AttemptSaved,False,RegularPlay,RightFoot,False,True,Exequiel Palacios,31.64,False
+m_1wpLYG,2026-04-04,Bayer Leverkusen,away,against,t_2lHR8t,s_0xHE6C,SecondHalf,90,6,97.96,36.44,0.6,0.94,Goal,True,RegularPlay,RightFoot,True,True,Malik Tillman,35.6,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_4LJzbk,FirstHalf,3,,101.59,44.42,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Patrick Wimmer,36.14,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_3iGlEe,FirstHalf,12,,97.18,36.59,0.13,0.2,AttemptSaved,False,RegularPlay,RightFoot,True,True,Mohamed Amoura,35.07,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,against,t_0acTGj,s_05z59x,FirstHalf,12,,97.76,43.51,0.35,0.25,AttemptSaved,False,RegularPlay,RightFoot,True,True,Arnaud Kalimuendo-Muinga,34.53,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,against,t_0acTGj,s_0HTMlg,FirstHalf,21,,83.61,30.28,0.05,0.14,Goal,True,RegularPlay,RightFoot,False,True,Oscar Højlund,35.91,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_1uk8QO,FirstHalf,29,,79.89,26.29,0.03,0.11,AttemptSaved,False,RegularPlay,RightFoot,False,True,Denis Vavro,37.2,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,against,t_0acTGj,s_4cusvW,FirstHalf,32,,97.67,25.3,0.23,0.33,AttemptSaved,False,SetPiece,RightFoot,True,True,Jonathan Burkardt,32.55,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,against,t_0acTGj,s_1rLVvY,FirstHalf,32,,97.67,30.8,0.4,0.98,Goal,True,SetPiece,RightFoot,True,True,Arnaud Kalimuendo-Muinga,32.09,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,against,t_0acTGj,s_1RgwRv,FirstHalf,40,,84.85,25.19,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Farès Chaïbi,32.25,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_3YHk7F,SecondHalf,47,,97.67,33.92,0.11,0,Miss,False,RegularPlay,Header,True,False,Lovro Majer,36.36,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_2z0L0c,SecondHalf,49,,94.29,7.54,0.04,0.13,AttemptSaved,False,FreeKick,LeftFoot,False,True,Lovro Majer,35.22,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_0ycDqt,SecondHalf,49,,96.51,47.99,0.01,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Mohamed Amoura,36.14,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_2rfJez,SecondHalf,52,,82.15,21.97,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Joakim Mæhle,31.03,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_2mDxgr,SecondHalf,55,,96.22,33.47,0.52,0,Miss,False,RegularPlay,LeftFoot,True,False,Aaron Zehnter,28.54,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_3TTzAF,SecondHalf,56,,102.72,30.05,0.19,0,Miss,False,FromCorner,Header,True,False,Patrick Wimmer,34.46,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_0FmxUe,SecondHalf,60,,91.3,37.51,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Mohamed Amoura,40.47,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_3Gz4YT,SecondHalf,61,,97.67,48.13,0.02,0,Miss,False,RegularPlay,LeftFoot,True,False,Patrick Wimmer,38.87,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_2HVWfI,SecondHalf,63,,99.78,30.95,0.21,0.51,AttemptSaved,False,RegularPlay,Header,True,True,Patrick Wimmer,35.37,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_0v5tUf,SecondHalf,66,,78.88,22.11,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Denis Vavro,34.61,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_1t5gpu,SecondHalf,68,,96.8,25.19,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Christian Eriksen,41.14,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,against,t_0acTGj,s_21dw2O,SecondHalf,73,,76.63,43.04,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Arthur Theate,37.7,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_0noPsD,SecondHalf,75,,94.1,28.45,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Joakim Mæhle,33.08,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,against,t_0acTGj,s_0arEkJ,SecondHalf,76,,95.16,52.34,0.02,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Farès Chaïbi,30.72,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,against,t_0acTGj,s_2Ach5a,SecondHalf,77,,86.25,34.23,0.05,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Ansgar Knauff,34.38,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_4FWjK8,SecondHalf,81,,87.21,18.39,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,34.92,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_0zJSOf,SecondHalf,81,,79.89,34.15,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Maximilian Arnold,32.93,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_1tGOJM,SecondHalf,82,,79.67,31.71,0.02,0,Miss,False,FromCorner,RightFoot,False,False,Joakim Mæhle,39.04,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_3qHku6,SecondHalf,84,,89.7,25.42,0.11,0.13,AttemptSaved,False,RegularPlay,RightFoot,True,True,Lovro Majer,33.24,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_4BjxoU,SecondHalf,89,,83.16,43.04,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Dženan Pejčinović,31.41,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,against,t_0acTGj,s_2wAzlp,SecondHalf,90,0,90.2,35.3,0.14,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Ellyes Skhiri,34.31,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,against,t_0acTGj,s_3GkeAM,SecondHalf,90,0,90.3,37.74,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Ellyes Skhiri,43.3,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_3ovVY9,SecondHalf,90,5,87.32,31.48,0.07,0.12,AttemptSaved,False,RegularPlay,RightFoot,False,True,Kento Shiogai,34.69,False
+m_030rfx,2026-04-11,Eintracht Frankfurt,home,for,t_2lPgUL,s_2BTiMr,SecondHalf,90,7,98.25,34.46,0.35,0.17,Goal,True,RegularPlay,Header,True,True,Dženan Pejčinović,34.53,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_26BD6n,FirstHalf,9,,95.35,33.92,0.03,0.04,AttemptSaved,False,FromCorner,Header,True,True,Danilho Doekhi,33.08,False
+m_0dWrBI,2026-04-18,Union Berlin,away,for,t_2lPgUL,s_28UzBP,FirstHalf,11,,81.47,31.71,0.06,0.16,Goal,True,RegularPlay,RightFoot,False,True,Patrick Wimmer,35.98,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_0hAC9q,FirstHalf,15,,91.4,34.99,0.08,0.16,AttemptSaved,False,SetPiece,RightFoot,True,True,Ilyas Ansah,33.54,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_0Nj74K,FirstHalf,16,,96.03,31.71,0.06,0,Miss,False,RegularPlay,Header,True,False,Danilho Doekhi,31.25,False
+m_0dWrBI,2026-04-18,Union Berlin,away,for,t_2lPgUL,s_27iiaE,FirstHalf,19,,93.1,44.98,0.04,0.24,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,True,Christian Eriksen,36.75,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_0qoM2T,FirstHalf,20,,97.47,37.2,0.16,0,Miss,False,RegularPlay,Header,True,False,Ilyas Ansah,22.25,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_1j6ByE,FirstHalf,33,,81.36,42.58,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Rani Khedira,33.16,False
+m_0dWrBI,2026-04-18,Union Berlin,away,for,t_2lPgUL,s_4cX3Xv,FirstHalf,38,,96.8,14.4,0.02,0.17,AttemptSaved,False,FromCorner,LeftFoot,True,True,Aaron Zehnter,31.03,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_0C5VdB,FirstHalf,40,,100.45,21.69,0.01,0,Miss,False,SetPiece,LeftFoot,True,False,Tom Rothe,32.93,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_3RoP8w,FirstHalf,42,,96.61,33.16,0.07,0,Miss,False,FromCorner,Header,True,False,Andrej Ilić,52.55,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_10CcLo,FirstHalf,45,1,84.62,45.26,0.02,0,Miss,False,FromCorner,RightFoot,False,False,Ilyas Ansah,39.21,False
+m_0dWrBI,2026-04-18,Union Berlin,away,for,t_2lPgUL,s_4HrzJd,SecondHalf,46,,82.94,47.22,0.02,0.38,Goal,True,RegularPlay,RightFoot,False,True,Dženan Pejčinović,30.8,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_3YTqIS,SecondHalf,50,,80.46,18.95,0.02,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Ilyas Ansah,31.25,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_1ekPCQ,SecondHalf,57,,95.25,36.14,0.05,0,AttemptSaved,False,RegularPlay,Header,True,False,Andrej Ilić,35.22,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_1Qyn5L,SecondHalf,59,,95.93,31.1,0.09,0.02,AttemptSaved,False,SetPiece,Header,True,True,Danilho Doekhi,34.23,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_3j3K2F,SecondHalf,61,,89.9,32.55,0.1,0,Miss,False,SetPiece,RightFoot,True,False,Rani Khedira,53.18,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_0GHOhj,SecondHalf,69,,92,30.27,0.14,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Oliver Burke,34.61,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_1QtKmN,SecondHalf,72,,91.4,42,0.05,0,Miss,False,FromCorner,RightFoot,True,False,Tim Skarke,23.58,False
+m_0dWrBI,2026-04-18,Union Berlin,away,for,t_2lPgUL,s_4JQUZd,SecondHalf,80,,92.9,48.13,0.04,0,Miss,False,FastBreak,LeftFoot,True,False,Adam Daghim,22.95,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_0nlbYV,SecondHalf,82,,85.71,42.41,0.03,0,Miss,False,FromCorner,LeftFoot,False,False,Derrick Köhn,22.81,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_1hqmCI,SecondHalf,82,,92,34.08,0.09,0,Miss,False,FromCorner,LeftFoot,True,False,Diogo Leite,48.13,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_1xHl6m,SecondHalf,84,,76.63,22.6,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Christopher Trimmel,35.53,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_2r2T5R,SecondHalf,84,,76.4,21.83,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,András Schäfer,28.2,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_13mpzp,SecondHalf,85,,87.32,34.46,0.35,0.26,Goal,True,FastBreak,RightFoot,False,True,Oliver Burke,33.01,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_2j6H21,SecondHalf,88,,95.45,32.09,0.11,0.13,AttemptSaved,False,RegularPlay,RightFoot,True,True,Andrej Ilić,33.7,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_3dzs5c,SecondHalf,90,1,74.38,35.98,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,András Schäfer,26.86,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_0BuuJ2,SecondHalf,90,3,94.68,30.22,0.02,0,Miss,False,FromCorner,Header,True,False,Danilho Doekhi,43.86,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_2uH4IT,SecondHalf,90,3,94.58,37.43,0.1,0.29,AttemptSaved,False,RegularPlay,RightFoot,True,True,Danilho Doekhi,34.69,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_4RqdEI,SecondHalf,90,4,91.5,37.67,0.07,0,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,False,Derrick Köhn,33.08,False
+m_0dWrBI,2026-04-18,Union Berlin,away,against,t_1VWvPZ,s_1HLldS,SecondHalf,90,5,91.5,35.91,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Andrej Ilić,34.31,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,against,t_2g37DO,s_47Dd80,FirstHalf,1,,86.89,37.13,0.08,0,Miss,False,RegularPlay,LeftFoot,False,False,Kevin Stöger,26.86,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,against,t_2g37DO,s_3JKsEW,FirstHalf,7,,100.16,45.54,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Haris Tabaković,32.93,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,t_2lPgUL,s_0NBqDg,FirstHalf,15,,93.9,45.19,0.04,0.19,AttemptSaved,False,RegularPlay,RightFoot,True,True,Mohamed Amoura,37.05,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,against,t_2g37DO,s_41jKkT,FirstHalf,19,,93.3,24.42,0.04,0.5,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Joseph Scally,36.97,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,against,t_2g37DO,s_2iXvOV,FirstHalf,19,,92.5,42.93,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Jens Castrop,29.8,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,against,t_2g37DO,s_4C7z9n,FirstHalf,29,,74.83,36.9,0.02,0.12,AttemptSaved,False,RegularPlay,RightFoot,False,True,Haris Tabaković,37.2,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,against,t_2g37DO,s_0nmGuu,FirstHalf,35,,97.47,21.69,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Joseph Scally,44.21,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,against,t_2g37DO,s_0gir5v,FirstHalf,36,,92.9,37.76,0.09,0,Miss,False,RegularPlay,RightFoot,True,False,Haris Tabaković,30.26,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,t_2lPgUL,s_2elBQo,FirstHalf,39,,100.92,40.22,0.34,0.91,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Dženan Pejčinović,37.28,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,against,t_2g37DO,s_3oArAe,FirstHalf,41,,86.57,41.71,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Haris Tabaković,16.85,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,t_2lPgUL,s_0zCl0p,FirstHalf,43,,101.3,25.65,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Joakim Mæhle,31.03,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,t_2lPgUL,s_0iEGds,FirstHalf,44,,84.51,39.38,0.09,0,Miss,False,RegularPlay,RightFoot,False,False,Mohamed Amoura,26.69,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,t_2lPgUL,s_49XhdC,SecondHalf,47,,94.87,37.43,0.22,0.18,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Aaron Zehnter,33.77,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,against,t_2g37DO,s_3hnVJ5,SecondHalf,56,,84.85,14.89,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Rocco Reitz,32.63,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,t_2lPgUL,s_2dQ65Y,SecondHalf,60,,87.53,22.67,0.02,0,Miss,False,FromCorner,RightFoot,False,False,Joakim Mæhle,31.1,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,t_2lPgUL,s_0PYQXJ,SecondHalf,68,,79.89,45.4,0.02,0.04,AttemptSaved,False,FastBreak,RightFoot,False,True,Mohamed Amoura,35.83,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,t_2lPgUL,s_4BXKTI,SecondHalf,76,,101.59,41.71,0.04,0,Miss,False,FromCorner,Header,True,False,Konstantinos Koulierakis,27.78,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,t_2lPgUL,s_3kZv4M,SecondHalf,79,,97.18,27.45,0.22,0,Miss,False,RegularPlay,RightFoot,True,False,Saël Kumbedi,20.64,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,against,t_2g37DO,s_32kF8H,SecondHalf,85,,92.4,32.7,0.04,0,Post,False,RegularPlay,Header,True,False,Giovanni Reyna,30.28,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,t_2lPgUL,s_00u78z,SecondHalf,87,,96.41,30.95,0.17,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Dženan Pejčinović,35.07,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,t_2lPgUL,s_3f86C6,SecondHalf,88,,87.53,33.01,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Vini Souza,35.14,False
+m_2PVV9c,2026-04-25,Borussia Mönchengladbach,home,for,t_2lPgUL,s_32lOJL,SecondHalf,90,4,98.34,32.17,0.12,0,Miss,False,SetPiece,Header,True,False,Vini Souza,42.29,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_49Ptlc,FirstHalf,9,,86.67,22.25,0.03,0,Post,False,RegularPlay,RightFoot,False,False,Christian Eriksen,37.71,False
+m_4PC9Ej,2026-05-03,Freiburg,away,against,t_40kQKX,s_3cZAsG,FirstHalf,12,,82.15,21.55,0.05,0,Miss,False,FreeKick,RightFoot,False,False,Vincenzo Grifo,28.71,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_21lSr0,FirstHalf,16,,84.85,40.89,0.09,0.2,AttemptSaved,False,FastBreak,LeftFoot,False,True,Dženan Pejčinović,34.99,False
+m_4PC9Ej,2026-05-03,Freiburg,away,against,t_40kQKX,s_0PBiU0,FirstHalf,21,,83.27,36.75,0.05,0.08,AttemptSaved,False,RegularPlay,RightFoot,False,True,Vincenzo Grifo,32.32,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_2pBZ0X,FirstHalf,23,,88.07,42.7,0.05,0,Miss,False,FastBreak,LeftFoot,False,False,Patrick Wimmer,39.46,False
+m_4PC9Ej,2026-05-03,Freiburg,away,against,t_40kQKX,s_22YytS,FirstHalf,23,,97.38,20.71,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Yuito Suzuki,32.02,False
+m_4PC9Ej,2026-05-03,Freiburg,away,against,t_40kQKX,s_0hiakH,FirstHalf,26,,97.96,32.02,0.12,0,AttemptSaved,False,SetPiece,Header,True,False,Maximilian Eggestein,33.54,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_2n7pnZ,FirstHalf,33,,91.4,21.76,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Adam Daghim,33.62,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_2YDO9x,FirstHalf,42,,93,33.47,0.03,0,Miss,False,RegularPlay,Header,True,False,Adam Daghim,38.45,False
+m_4PC9Ej,2026-05-03,Freiburg,away,against,t_40kQKX,s_0bLQAK,FirstHalf,43,,82.37,42.93,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Christian Günter,35.14,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_2uU7rQ,SecondHalf,46,,82.48,37.36,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Jeanuël Belocian,40.64,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_393NCW,SecondHalf,47,,87.32,36.36,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Dženan Pejčinović,41.77,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_26Syht,SecondHalf,51,,84.96,37.73,0.06,0.17,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Adam Daghim,36.14,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_0qwLpK,SecondHalf,55,,90.8,25.13,0.05,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Dženan Pejčinović,34.15,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_0gosDy,SecondHalf,55,,100.07,37.76,0.12,0.88,Goal,True,FromCorner,Header,True,True,Konstantinos Koulierakis,30.72,False
+m_4PC9Ej,2026-05-03,Freiburg,away,against,t_40kQKX,s_0dR2RP,SecondHalf,60,,92.2,44.14,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Johan Manzambi,27.11,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_2aQPZ5,SecondHalf,61,,92.1,34.15,0.18,0.06,AttemptSaved,False,RegularPlay,RightFoot,True,True,Dženan Pejčinović,34,False
+m_4PC9Ej,2026-05-03,Freiburg,away,against,t_40kQKX,s_3T9Bfx,SecondHalf,75,,94.96,36.59,0.05,0.54,Goal,True,ThrowInSetPiece,Header,True,True,Philipp Lienhart,31.03,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_2KkQBV,SecondHalf,76,,86.89,41.71,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Lovro Majer,26.86,False
+m_4PC9Ej,2026-05-03,Freiburg,away,for,t_2lPgUL,s_3aBvo9,SecondHalf,77,,91,18.39,0.04,0,Miss,False,FastBreak,LeftFoot,True,False,Adam Daghim,41.6,False
+m_4PC9Ej,2026-05-03,Freiburg,away,against,t_40kQKX,s_0FkFjA,SecondHalf,86,,99.78,30.27,0.12,0,Miss,False,FromCorner,Header,True,False,Philipp Lienhart,30.34,False
+m_4PC9Ej,2026-05-03,Freiburg,away,against,t_40kQKX,s_22Z24I,SecondHalf,90,0,94.87,26,0.07,0.36,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Johan Manzambi,31.64,False
+m_4PC9Ej,2026-05-03,Freiburg,away,against,t_40kQKX,s_0YxeOd,SecondHalf,90,0,101.11,28.2,0.23,0,Miss,False,RegularPlay,RightFoot,True,False,Johan Manzambi,27.7,False
+m_4PC9Ej,2026-05-03,Freiburg,away,against,t_40kQKX,s_2N30ZC,SecondHalf,90,1,89.3,38.37,0.15,0,Miss,False,FastBreak,RightFoot,True,False,Maximilian Eggestein,30.24,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_4MJZmM,FirstHalf,7,,97.18,37.68,0.07,0,Miss,False,RegularPlay,OtherBodyParts,True,False,Dženan Pejčinović,26.23,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_3sd9L0,FirstHalf,7,,100.64,28.96,0.35,0.78,AttemptSaved,False,RegularPlay,Header,True,True,Vini Souza,32.4,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_0bXN3n,FirstHalf,11,,101.02,44.91,0.12,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Adam Daghim,35.22,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_3AwEbw,FirstHalf,12,,101.4,40.39,0.09,0,Miss,False,FromCorner,Header,True,False,Denis Vavro,36.52,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_3IyJA9,FirstHalf,15,,98.25,44.7,0.1,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Dženan Pejčinović,35.45,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_0jrRjB,FirstHalf,18,,102.16,21.97,0.04,0.09,AttemptSaved,False,FromCorner,RightFoot,True,True,Jamal Musiala,33.54,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_32lmje,FirstHalf,19,,82.15,35.45,0.04,0,Post,False,FromCorner,LeftFoot,False,False,Tom Bischof,30.57,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_2POufW,FirstHalf,19,,91.6,26.17,0.04,0,Miss,False,FromCorner,RightFoot,True,False,Leon Goretzka,38.45,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_2NIvlN,FirstHalf,21,,87.96,34.38,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Nicolas Jackson,27.95,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_4Q2yfq,FirstHalf,24,,95.93,30.3,0.26,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Christian Eriksen,33.62,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_0TLe0G,FirstHalf,24,,93,37.72,0.13,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Dženan Pejčinović,37.43,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_1UB3Jl,FirstHalf,24,,98.92,30.49,0.26,0,AttemptSaved,False,RegularPlay,RightFoot,True,True,Dženan Pejčinović,34.76,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_2BKtDQ,FirstHalf,26,,98.54,12.13,0.04,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Konstantinos Koulierakis,31.18,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_1aNx9c,FirstHalf,28,,97.76,22.6,0.04,0,Miss,False,RegularPlay,Header,True,False,Patrick Wimmer,46.94,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_0jLObl,FirstHalf,28,,102.16,34.23,0.43,0,Miss,False,RegularPlay,RightFoot,True,False,Patrick Wimmer,36.36,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_2GG9RX,FirstHalf,36,,94,34,0.79,0,Miss,False,Penalty,RightFoot,True,False,Harry Kane,30.57,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_34MKRw,FirstHalf,37,,79.67,28.79,0.04,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Denis Vavro,34.23,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_0K4hIU,FirstHalf,38,,95.93,46.31,0.05,0.11,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Christian Eriksen,33.47,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_25EpGR,FirstHalf,38,,100.73,34.08,0.39,0.71,AttemptSaved,False,FromCorner,LeftFoot,True,True,Dženan Pejčinović,33.08,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_2gZC3i,FirstHalf,43,,97.96,45.61,0.11,0,Miss,False,RegularPlay,LeftFoot,True,False,Dženan Pejčinović,26.94,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_3dSxw8,SecondHalf,48,,96.12,41.66,0.16,0.4,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jamal Musiala,37.43,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_15IfhE,SecondHalf,50,,81.13,48.41,0.02,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Nicolas Jackson,35.6,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_4dlZ60,SecondHalf,54,,97.76,39.55,0.14,0.15,AttemptSaved,False,RegularPlay,Header,True,True,Jamal Musiala,34.38,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_0f8DNo,SecondHalf,56,,87.86,17.13,0.02,0.12,Goal,True,RegularPlay,LeftFoot,False,True,Michael Olise,36.06,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_0PNuWC,SecondHalf,61,,90.5,42.87,0.06,0.43,AttemptSaved,False,RegularPlay,RightFoot,True,True,Harry Kane,36.75,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_4YUlsd,SecondHalf,63,,98.44,37.36,0.15,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Luis Díaz,35.22,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_1KFlLa,SecondHalf,64,,91.4,35.3,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Harry Kane,34,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_2yq1wz,SecondHalf,70,,86.25,34.92,0.05,0.02,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Tom Bischof,34.23,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_0NOAVy,SecondHalf,72,,95.45,25.13,0.19,0,Miss,False,RegularPlay,LeftFoot,True,False,Michael Olise,26.52,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_3sta1I,SecondHalf,80,,85.82,16.92,0.02,0.01,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Lennart Karl,34,False
+m_0ksxnB,2026-05-09,Bayern München,home,against,t_1cpjqO,s_1Vbutc,SecondHalf,83,,80.35,30.65,0.03,0.05,AttemptSaved,False,RegularPlay,RightFoot,False,True,Michael Olise,32.32,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_4Nthzo,SecondHalf,89,,93.1,37.95,0.61,0,Post,False,FastBreak,RightFoot,True,False,Mattias Svanberg,30.27,False
+m_0ksxnB,2026-05-09,Bayern München,home,for,t_2lPgUL,s_2w3uF0,SecondHalf,90,5,83.61,24.84,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Jesper Lindstrøm,25.3,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_11huaU,FirstHalf,7,,91.8,31.48,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Mattias Svanberg,36.67,False
+m_2uWCNe,2026-05-16,St. Pauli,away,against,t_0U19Vd,s_0XZA1q,FirstHalf,22,,78.54,42.18,0.03,0,Post,False,RegularPlay,RightFoot,False,False,Joel Chima Fujita,31.33,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_34UTSN,FirstHalf,23,,91.7,39.38,0.34,0.22,AttemptSaved,False,FastBreak,LeftFoot,True,True,Adam Daghim,33.77,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_3aLIOO,FirstHalf,23,,100.64,30.87,0.16,0,Miss,False,FromCorner,Header,True,False,Vini Souza,42.06,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_4evHBA,FirstHalf,23,,101.11,37.43,0.19,0.53,AttemptSaved,False,FromCorner,LeftFoot,True,True,Adam Daghim,34.69,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_1Zxvir,FirstHalf,28,,92.5,37.2,0.16,0.7,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Mattias Svanberg,31.25,False
+m_2uWCNe,2026-05-16,St. Pauli,away,against,t_0U19Vd,s_30anPu,FirstHalf,30,,85.06,34.15,0.04,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Martijn Kaars,34.08,False
+m_2uWCNe,2026-05-16,St. Pauli,away,against,t_0U19Vd,s_3coHtz,FirstHalf,31,,95.35,30.65,0.05,0,Miss,False,SetPiece,Header,True,False,Tomoya Andō,25.94,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_4I1RFN,FirstHalf,32,,70.21,47.43,0.04,0.01,AttemptSaved,False,FreeKick,RightFoot,False,True,Christian Eriksen,34.08,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_0wKFFN,FirstHalf,33,,101.59,39.71,0.11,0,Post,False,FromCorner,Header,True,False,Vini Souza,37.71,False
+m_2uWCNe,2026-05-16,St. Pauli,away,against,t_0U19Vd,s_0cq4m6,FirstHalf,34,,85.92,42.99,0.03,0.04,AttemptSaved,False,SetPiece,LeftFoot,False,True,Connor Metcalfe,35.3,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_0VSiFd,FirstHalf,37,,97.67,44.84,0.27,0.37,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Adam Daghim,36.06,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_1n6qPi,FirstHalf,37,,102.16,30.42,0.2,0.89,Goal,True,FromCorner,Header,True,True,Konstantinos Koulierakis,36.44,False
+m_2uWCNe,2026-05-16,St. Pauli,away,against,t_0U19Vd,s_42Cbj8,FirstHalf,42,,101.49,35.83,0.71,0,Miss,False,RegularPlay,LeftFoot,True,False,Andréas Hountondji,25.94,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_1pufFG,SecondHalf,46,,96.41,23.44,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Mattias Svanberg,25.13,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_2Neoaz,SecondHalf,54,,89.9,47.99,0.02,0.02,AttemptSaved,False,RegularPlay,RightFoot,True,True,Dženan Pejčinović,33.7,False
+m_2uWCNe,2026-05-16,St. Pauli,away,against,t_0U19Vd,s_0KfKki,SecondHalf,57,,100.92,31.64,0.19,0.52,Goal,True,FromCorner,Header,True,True,Abdoulie Ceesay,34.15,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_23Ohwf,SecondHalf,59,,88.8,42.7,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Dženan Pejčinović,35.98,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_1o73Tj,SecondHalf,63,,93.9,44.28,0.07,0.04,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Dženan Pejčinović,33.08,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_0U19Vd,s_10pm8I,SecondHalf,64,,103.86,32.7,0,,OwnGoal,True,FromCorner,OtherBodyParts,True,True,Nikola Vasilj,32.78,True
+m_2uWCNe,2026-05-16,St. Pauli,away,against,t_0U19Vd,s_1rGQsM,SecondHalf,69,,90.5,24.14,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Connor Metcalfe,33.92,False
+m_2uWCNe,2026-05-16,St. Pauli,away,against,t_0U19Vd,s_0X2STF,SecondHalf,72,,95.25,29.55,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Abdoulie Ceesay,34.46,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_4D0W7j,SecondHalf,73,,93.2,37.36,0.2,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Yannick Gerhardt,33.01,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_19tBfC,SecondHalf,77,,94,34,0.79,0,Post,False,Penalty,RightFoot,True,False,Christian Eriksen,34.08,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_3veQEO,SecondHalf,80,,98.73,38.79,0.36,0.31,AttemptSaved,False,RegularPlay,RightFoot,True,True,Christian Eriksen,35.3,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_115o75,SecondHalf,80,,96.03,34.08,0.41,0.57,Goal,True,RegularPlay,RightFoot,True,True,Dženan Pejčinović,33.31,False
+m_2uWCNe,2026-05-16,St. Pauli,away,against,t_0U19Vd,s_13tbom,SecondHalf,87,,101.78,37.43,0.24,0,Miss,False,ThrowInSetPiece,Header,True,False,Jackson Irvine,37.51,False
+m_2uWCNe,2026-05-16,St. Pauli,away,against,t_0U19Vd,s_2wbCu6,SecondHalf,90,0,78.66,41.06,0.01,0,AttemptSaved,False,IndividualPlay,RightFoot,False,False,Joel Chima Fujita,33.01,False
+m_2uWCNe,2026-05-16,St. Pauli,away,against,t_0U19Vd,s_1YGVCS,SecondHalf,90,0,98.73,29.72,0.06,0,Miss,False,FromCorner,Header,True,False,Abdoulie Ceesay,45.75,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_2tJ2Uq,SecondHalf,90,3,85.92,37.95,0.1,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Joakim Mæhle,32.7,False
+m_2uWCNe,2026-05-16,St. Pauli,away,for,t_2lPgUL,s_1DLar5,SecondHalf,90,5,91.9,25.19,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Saël Kumbedi,32.47,False

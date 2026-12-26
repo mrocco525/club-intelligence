@@ -1,0 +1,987 @@
+match_id,date,opponent,venue,side,team_id,shot_id,period,minute,minute_added,x,y,xg,xgot,outcome,is_goal,situation,shot_type,is_inside_box,is_on_target,player,goal_crossed_y,own_goal
+m_4GABmo,2025-08-17,Brentford,home,for,t_0msSwp,s_4asAX1,FirstHalf,5,,96.03,27.95,0.07,0.55,Goal,True,FromCorner,RightFoot,True,True,Chris Wood,35.98,False
+m_4GABmo,2025-08-17,Brentford,home,for,t_0msSwp,s_4Z4EDb,FirstHalf,11,,89.9,23.16,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Elliot Anderson,37.51,False
+m_4GABmo,2025-08-17,Brentford,home,for,t_0msSwp,s_2ldRfZ,FirstHalf,11,,96.61,30.34,0.31,0,Miss,False,RegularPlay,LeftFoot,True,False,Elliot Anderson,47.01,False
+m_4GABmo,2025-08-17,Brentford,home,for,t_0msSwp,s_4IZrK2,FirstHalf,18,,87.1,24.14,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Morgan Gibbs-White,34.38,False
+m_4GABmo,2025-08-17,Brentford,home,for,t_0msSwp,s_217JYn,FirstHalf,18,,82.94,22.81,0.02,0.15,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Elliot Anderson,32.25,False
+m_4GABmo,2025-08-17,Brentford,home,against,t_2ihyjC,s_0B3HZS,FirstHalf,24,,86.89,36.44,0.08,0.16,AttemptSaved,False,RegularPlay,RightFoot,False,True,Yehor Yarmoliuk,35.6,False
+m_4GABmo,2025-08-17,Brentford,home,against,t_2ihyjC,s_47J1Fi,FirstHalf,26,,98.34,25.94,0.02,0,AttemptSaved,False,FromCorner,Header,True,False,Nathan Collins,34.53,False
+m_4GABmo,2025-08-17,Brentford,home,against,t_2ihyjC,s_3Z5COF,FirstHalf,40,,93.3,41.66,0.13,0,Miss,False,RegularPlay,RightFoot,True,False,Mathias Jensen,21.55,False
+m_4GABmo,2025-08-17,Brentford,home,against,t_2ihyjC,s_2NuDSw,FirstHalf,40,,97.38,30.49,0.11,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Igor Thiago,33.92,False
+m_4GABmo,2025-08-17,Brentford,home,for,t_0msSwp,s_2V2jYu,FirstHalf,42,,96.22,30.95,0.1,0.69,Goal,True,RegularPlay,Header,True,True,Dan Ndoye,36.9,False
+m_4GABmo,2025-08-17,Brentford,home,for,t_0msSwp,s_0XQQWW,FirstHalf,45,2,101.3,41.6,0.86,0.99,Goal,True,FastBreak,LeftFoot,True,True,Chris Wood,36.44,False
+m_4GABmo,2025-08-17,Brentford,home,against,t_2ihyjC,s_0gSAbA,SecondHalf,51,,85.92,33.16,0.1,0,Miss,False,RegularPlay,LeftFoot,False,False,Keane Lewis-Potter,42.35,False
+m_4GABmo,2025-08-17,Brentford,home,against,t_2ihyjC,s_1EEjFt,SecondHalf,54,,90.8,42.7,0.02,0,Miss,False,ThrowInSetPiece,Header,True,False,Keane Lewis-Potter,36.75,False
+m_4GABmo,2025-08-17,Brentford,home,for,t_0msSwp,s_3310vV,SecondHalf,55,,72.91,41.6,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Ibrahim Sangaré,37.13,False
+m_4GABmo,2025-08-17,Brentford,home,against,t_2ihyjC,s_1IFVdV,SecondHalf,59,,85.6,25.3,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Fábio Carvalho,27.78,False
+m_4GABmo,2025-08-17,Brentford,home,for,t_0msSwp,s_2guKhY,SecondHalf,61,,77.19,45.4,0.02,0.04,AttemptSaved,False,RegularPlay,RightFoot,False,True,Callum Hudson-Odoi,33.01,False
+m_4GABmo,2025-08-17,Brentford,home,for,t_0msSwp,s_1mD56n,SecondHalf,63,,97.09,35.6,0.3,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,31.79,False
+m_4GABmo,2025-08-17,Brentford,home,for,t_0msSwp,s_32HPnM,SecondHalf,65,,80.8,41.6,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Morgan Gibbs-White,22.11,False
+m_4GABmo,2025-08-17,Brentford,home,against,t_2ihyjC,s_3mPT8R,SecondHalf,73,,98.05,34,0.13,0.53,AttemptSaved,False,ThrowInSetPiece,Header,True,True,Sepp van den Berg,36.06,False
+m_4GABmo,2025-08-17,Brentford,home,against,t_2ihyjC,s_2IwKPI,SecondHalf,75,,96.51,31.71,0.08,0,AttemptSaved,False,ThrowInSetPiece,Header,True,False,Sepp van den Berg,34.84,False
+m_4GABmo,2025-08-17,Brentford,home,against,t_2ihyjC,s_2oVmvb,SecondHalf,78,,94,34,0.79,0.78,Goal,True,Penalty,RightFoot,True,True,Igor Thiago,34.08,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,for,t_0msSwp,s_0THsfg,FirstHalf,5,,97.18,30.27,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Chris Wood,28.37,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,for,t_0msSwp,s_4CUnag,FirstHalf,10,,81.7,25.94,0.01,0,Miss,False,FromCorner,RightFoot,False,False,Ibrahim Sangaré,33.01,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,against,t_4bz4EP,s_1thWj8,FirstHalf,11,,96.61,32.09,0.08,0,Miss,False,RegularPlay,Header,True,False,Jean-Philippe Mateta,66.56,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,for,t_0msSwp,s_3b8nvM,FirstHalf,21,,91.7,49.05,0.05,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Callum Hudson-Odoi,33.54,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,against,t_4bz4EP,s_2b55Cp,FirstHalf,29,,82.48,36.75,0.09,0.16,AttemptSaved,False,RegularPlay,RightFoot,False,True,Jean-Philippe Mateta,35.45,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,against,t_4bz4EP,s_2OByQU,FirstHalf,31,,98.34,36.21,0.1,0.07,AttemptSaved,False,FromCorner,Header,True,True,Maxence Lacroix,34.46,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,for,t_0msSwp,s_1ZUqWB,FirstHalf,34,,91.1,31.41,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,32.93,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,against,t_4bz4EP,s_4F31is,FirstHalf,37,,97.09,34.38,0.55,0.57,Goal,True,RegularPlay,RightFoot,True,True,Ismaïla Sarr,31.56,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,against,t_4bz4EP,s_2wFTei,FirstHalf,42,,89.5,45.75,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Will Hughes,28.12,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,against,t_4bz4EP,s_4IiHnz,FirstHalf,45,2,99.02,26.52,0.11,0,Post,False,SetPiece,Header,True,False,Marc Guéhi,30.26,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,for,t_0msSwp,s_1ToMX3,SecondHalf,52,,102.25,26.34,0.12,0,Miss,False,RegularPlay,RightFoot,True,False,Chris Wood,26,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,against,t_4bz4EP,s_08y1ex,SecondHalf,55,,92.9,42,0.08,0,Miss,False,ThrowInSetPiece,LeftFoot,True,False,Will Hughes,37.28,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,for,t_0msSwp,s_0ig1OE,SecondHalf,57,,96.12,24.96,0.26,0.26,Goal,True,RegularPlay,RightFoot,True,True,Callum Hudson-Odoi,31.25,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,against,t_4bz4EP,s_2kZyFB,SecondHalf,59,,93.7,35.14,0.05,0.02,AttemptSaved,False,RegularPlay,Header,True,True,Justin Devenny,34.23,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,for,t_0msSwp,s_40VX0M,SecondHalf,90,3,96.8,44.84,0.07,0,Post,False,FastBreak,LeftFoot,True,False,Igor Jesus,30.3,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,for,t_0msSwp,s_4dazkB,SecondHalf,90,3,97.86,20.5,0.09,0,Miss,False,FastBreak,RightFoot,True,False,Omari Hutchinson,30.3,False
+m_1NZrwP,2025-08-24,Crystal Palace,away,for,t_0msSwp,s_41I2Ts,SecondHalf,90,5,98.73,38.28,0.12,0,Miss,False,RegularPlay,LeftFoot,True,False,Omari Hutchinson,33.01,False
+m_3GsXgS,2025-08-31,West Ham United,home,against,t_4LT5Yy,s_32k5Br,FirstHalf,3,,100.16,26.11,0.04,0,Miss,False,FromCorner,Header,True,False,Niclas Füllkrug,31.79,False
+m_3GsXgS,2025-08-31,West Ham United,home,against,t_4LT5Yy,s_2Z15xc,FirstHalf,15,,101.4,27.45,0.07,0,Miss,False,FromCorner,Header,True,False,Niclas Füllkrug,31.25,False
+m_3GsXgS,2025-08-31,West Ham United,home,for,t_0msSwp,s_4PQcI0,FirstHalf,18,,101.4,41.06,0.07,0,AttemptSaved,False,FromCorner,Header,True,False,Morgan Gibbs-White,35.22,False
+m_3GsXgS,2025-08-31,West Ham United,home,against,t_4LT5Yy,s_2BGIgM,FirstHalf,39,,91.4,39.71,0.13,0.26,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Lucas Paquetá,35.3,False
+m_3GsXgS,2025-08-31,West Ham United,home,for,t_0msSwp,s_1KTpBq,SecondHalf,47,,96.03,31.41,0.12,0.12,AttemptSaved,False,RegularPlay,Header,True,True,Chris Wood,34.92,False
+m_3GsXgS,2025-08-31,West Ham United,home,against,t_4LT5Yy,s_3qaDfz,SecondHalf,47,,97.67,28.79,0.2,0,Miss,False,RegularPlay,RightFoot,True,False,Lucas Paquetá,29.38,False
+m_3GsXgS,2025-08-31,West Ham United,home,against,t_4LT5Yy,s_0yVkCl,SecondHalf,56,,93.6,47.43,0.04,0.06,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Niclas Füllkrug,33.39,False
+m_3GsXgS,2025-08-31,West Ham United,home,for,t_0msSwp,s_2rmOQE,SecondHalf,60,,98.63,46.31,0.08,0.13,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Morgan Gibbs-White,34.61,False
+m_3GsXgS,2025-08-31,West Ham United,home,for,t_0msSwp,s_05L5Ur,SecondHalf,61,,92.1,30.33,0.18,0,Miss,False,FastBreak,RightFoot,True,False,Chris Wood,45.54,False
+m_3GsXgS,2025-08-31,West Ham United,home,for,t_0msSwp,s_3gtcDf,SecondHalf,62,,90.2,41.95,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Neco Williams,35.37,False
+m_3GsXgS,2025-08-31,West Ham United,home,for,t_0msSwp,s_43rTRZ,SecondHalf,62,,80.46,47.01,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Elliot Anderson,34.69,False
+m_3GsXgS,2025-08-31,West Ham United,home,for,t_0msSwp,s_3ErSI7,SecondHalf,63,,94.48,50.73,0.04,0.04,AttemptSaved,False,RegularPlay,RightFoot,True,True,Callum Hudson-Odoi,35.53,False
+m_3GsXgS,2025-08-31,West Ham United,home,for,t_0msSwp,s_22d14I,SecondHalf,67,,96.89,36.59,0.11,0,Miss,False,RegularPlay,Header,True,False,Chris Wood,41.71,False
+m_3GsXgS,2025-08-31,West Ham United,home,against,t_4LT5Yy,s_2oD3cP,SecondHalf,68,,86.57,25.71,0.06,0.18,AttemptSaved,False,RegularPlay,RightFoot,False,True,Callum Wilson,32.63,False
+m_3GsXgS,2025-08-31,West Ham United,home,against,t_4LT5Yy,s_3Qee8K,SecondHalf,69,,97.09,36.9,0.06,0,Miss,False,FromCorner,Header,True,False,Konstantinos Mavropanos,30.87,False
+m_3GsXgS,2025-08-31,West Ham United,home,for,t_0msSwp,s_0W8fZN,SecondHalf,72,,97.09,36.97,0.05,0,Miss,False,FromCorner,Header,True,False,Nikola Milenković,32.4,False
+m_3GsXgS,2025-08-31,West Ham United,home,against,t_4LT5Yy,s_0chd1l,SecondHalf,81,,101.97,21.76,0.02,0.25,AttemptSaved,False,SetPiece,RightFoot,True,True,Callum Wilson,31.64,False
+m_3GsXgS,2025-08-31,West Ham United,home,against,t_4LT5Yy,s_0KXvt2,SecondHalf,84,,86.89,35.98,0.07,0.37,Goal,True,RegularPlay,LeftFoot,False,True,Jarrod Bowen,36.75,False
+m_3GsXgS,2025-08-31,West Ham United,home,against,t_4LT5Yy,s_1HcgRV,SecondHalf,88,,94,34,0.79,0.79,Goal,True,Penalty,LeftFoot,True,True,Lucas Paquetá,36.21,False
+m_3GsXgS,2025-08-31,West Ham United,home,for,t_0msSwp,s_4GJz48,SecondHalf,90,0,91,15.31,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Ola Aina,32.55,False
+m_3GsXgS,2025-08-31,West Ham United,home,against,t_4LT5Yy,s_1NFxUI,SecondHalf,90,1,97.28,32.47,0.36,0.87,Goal,True,FastBreak,Header,True,True,Callum Wilson,30.95,False
+m_3GsXgS,2025-08-31,West Ham United,home,against,t_4LT5Yy,s_1ooxAN,SecondHalf,90,8,97.18,30.24,0.6,0.52,AttemptSaved,False,FastBreak,RightFoot,True,True,Callum Wilson,32.17,False
+m_3GsXgS,2025-08-31,West Ham United,home,for,t_0msSwp,s_36ozcZ,SecondHalf,90,10,81.25,17.48,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Ola Aina,37.51,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_20Ygdl,FirstHalf,7,,101.21,29.72,0.13,0.13,AttemptSaved,False,SetPiece,RightFoot,True,True,Mikel Merino,33.24,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_4ScsWI,FirstHalf,10,,101.3,30.8,0.18,0,Miss,False,FromCorner,Header,True,False,Gabriel,26.86,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_3V78iL,FirstHalf,14,,85.92,42.47,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Eberechi Eze,34.76,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_3VSV5k,FirstHalf,21,,99.78,37.73,0.14,0,Miss,False,RegularPlay,Header,True,False,Viktor Gyökeres,45.19,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_3znpXh,FirstHalf,23,,89.6,29.72,0.05,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Ethan Nwaneri,35.91,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_0mhs0v,FirstHalf,27,,89.8,42.81,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Eberechi Eze,37.51,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_2IFI9C,FirstHalf,29,,102.25,32.55,0.3,0.79,AttemptSaved,False,FromCorner,Header,True,True,Jurriën Timber,32.78,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_4KrsHf,FirstHalf,32,,85.28,32.55,0.04,0.25,Goal,True,FromCorner,RightFoot,False,True,Martín Zubimendi,32.86,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_4VTXaY,FirstHalf,36,,85.6,51.29,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Gabriel,34.46,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_1JazUM,FirstHalf,36,,83.16,33.7,0.04,0,Miss,False,IndividualPlay,RightFoot,False,False,Martín Zubimendi,33.54,False
+m_361ZRb,2025-09-13,Arsenal,away,for,t_0msSwp,s_46DYq8,FirstHalf,45,1,91.9,41.83,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,26.69,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_1xgo3j,FirstHalf,45,4,100.35,37.73,0.17,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Viktor Gyökeres,36.9,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_47Q7kY,SecondHalf,46,,99.02,34,0.46,0.67,Goal,True,RegularPlay,RightFoot,True,True,Viktor Gyökeres,33.92,False
+m_361ZRb,2025-09-13,Arsenal,away,for,t_0msSwp,s_0qV6uy,SecondHalf,52,,91.8,25.3,0.03,0.06,AttemptSaved,False,FastBreak,OtherBodyParts,True,True,Chris Wood,32.32,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_0o5Co4,SecondHalf,52,,92.1,19.45,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Ethan Nwaneri,43.04,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_23uGTk,SecondHalf,57,,90.8,34.53,0.06,0,Miss,False,RegularPlay,LeftFoot,True,False,Ethan Nwaneri,34.31,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_3BXpeO,SecondHalf,59,,99.78,22.25,0.07,0,Post,False,RegularPlay,RightFoot,True,False,Viktor Gyökeres,30.26,False
+m_361ZRb,2025-09-13,Arsenal,away,for,t_0msSwp,s_25qMtJ,SecondHalf,67,,87.32,21.13,0.02,0,AttemptSaved,False,IndividualPlay,RightFoot,False,False,Arnaud Kalimuendo-Muinga,35.37,False
+m_361ZRb,2025-09-13,Arsenal,away,against,t_1gkhxH,s_3vgQHi,SecondHalf,79,,97.47,30.8,0.08,0.51,Goal,True,SetPiece,Header,True,True,Martín Zubimendi,31.71,False
+m_361ZRb,2025-09-13,Arsenal,away,for,t_0msSwp,s_1ZpkHt,SecondHalf,90,3,81.47,47.29,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Neco Williams,36.21,False
+m_361ZRb,2025-09-13,Arsenal,away,for,t_0msSwp,s_3s4TDV,SecondHalf,90,5,92.7,24.21,0.09,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Arnaud Kalimuendo-Muinga,32.93,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_2kRq3p,FirstHalf,2,,91.9,26.17,0.02,0.31,Goal,True,FromCorner,RightFoot,True,True,Neco Williams,34.23,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_1cgB4Y,FirstHalf,13,,78.66,50.03,0.01,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Oleksandr Zinchenko,30.42,False
+m_2VouKV,2025-09-20,Burnley,away,against,t_0VMURm,s_1OrolQ,FirstHalf,14,,81.02,52.69,0.02,0.09,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Quilindschy Hartman,35.98,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_0MLov1,FirstHalf,17,,74.49,46.03,0.01,0.03,AttemptSaved,False,SetPiece,LeftFoot,False,True,Oleksandr Zinchenko,35.83,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_1KpUC7,FirstHalf,18,,78.66,31.41,0.02,0.02,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Dilane Bakwa,33.31,False
+m_2VouKV,2025-09-20,Burnley,away,against,t_0VMURm,s_2Ln3Hx,FirstHalf,20,,98.34,41.06,0.09,0.36,Goal,True,RegularPlay,LeftFoot,True,True,Jaidon Anthony,36.06,False
+m_2VouKV,2025-09-20,Burnley,away,against,t_0VMURm,s_3TcEH8,FirstHalf,20,,95.54,30.95,0.05,0,AttemptSaved,False,RegularPlay,Header,True,False,Loum Tchaouna,34.76,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_4WYdcv,FirstHalf,29,,92,18.95,0.04,0.08,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Dilane Bakwa,35.45,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_18kjw5,FirstHalf,33,,94.68,34.61,0.29,0.27,AttemptSaved,False,RegularPlay,RightFoot,True,True,Chris Wood,33.01,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_11WiYx,FirstHalf,36,,80.35,20.43,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Neco Williams,28.12,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_01Lp4G,FirstHalf,40,,87.53,48.27,0.02,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Oleksandr Zinchenko,32.25,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_1lNtvN,FirstHalf,40,,85.92,40.39,0.04,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Morgan Gibbs-White,33.77,False
+m_2VouKV,2025-09-20,Burnley,away,against,t_0VMURm,s_11M4P5,FirstHalf,45,0,85.28,14.82,0.04,0,Post,False,FreeKick,LeftFoot,False,False,Loum Tchaouna,31.03,False
+m_2VouKV,2025-09-20,Burnley,away,against,t_0VMURm,s_2npOyK,FirstHalf,45,0,96.32,30.65,0.06,0,Miss,False,SetPiece,Header,True,False,Maxime Estève,14.47,False
+m_2VouKV,2025-09-20,Burnley,away,against,t_0VMURm,s_4CIrwj,FirstHalf,45,0,96.8,21.13,0.04,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Lyle Foster,36.06,False
+m_2VouKV,2025-09-20,Burnley,away,against,t_0VMURm,s_0xvCJx,SecondHalf,46,,91.7,29.72,0.14,0.19,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jaidon Anthony,33.31,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_1Pwbcb,SecondHalf,54,,100.26,39.12,0.12,0,Miss,False,RegularPlay,RightFoot,True,False,Chris Wood,41.43,False
+m_2VouKV,2025-09-20,Burnley,away,against,t_0VMURm,s_3l4kb8,SecondHalf,58,,83.39,50.17,0.03,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Jaidon Anthony,33.92,False
+m_2VouKV,2025-09-20,Burnley,away,against,t_0VMURm,s_02w0SD,SecondHalf,64,,97.67,32.32,0.09,0,Miss,False,FromCorner,Header,True,False,Maxime Estève,60.39,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_4ZdLSt,SecondHalf,67,,86.25,48.55,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Douglas Luiz,35.53,False
+m_2VouKV,2025-09-20,Burnley,away,against,t_0VMURm,s_2cBS33,SecondHalf,75,,97.57,33.01,0.09,0,Miss,False,FromCorner,Header,True,False,Hjalmar Ekdal,24.63,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_3hQ6Yy,SecondHalf,78,,94.77,31.03,0.04,0.06,AttemptSaved,False,RegularPlay,Header,True,True,Igor Jesus,35.22,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_0v9VWH,SecondHalf,81,,91.2,27.03,0.11,0.54,AttemptSaved,False,RegularPlay,RightFoot,True,True,Neco Williams,36.75,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_4bXY0q,SecondHalf,83,,90.9,46.24,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Elliot Anderson,33.7,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_2SszKH,SecondHalf,83,,96.89,28.96,0.24,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Arnaud Kalimuendo-Muinga,31.94,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_3oaUAy,SecondHalf,90,2,85.28,51.01,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Callum Hudson-Odoi,35.37,False
+m_2VouKV,2025-09-20,Burnley,away,against,t_0VMURm,s_3DHylf,SecondHalf,90,3,102.16,27.28,0.1,0.39,AttemptSaved,False,SetPiece,RightFoot,True,True,Hjalmar Ekdal,32.7,False
+m_2VouKV,2025-09-20,Burnley,away,against,t_0VMURm,s_2oUIuP,SecondHalf,90,3,96.7,30.28,0.17,0,AttemptSaved,False,SetPiece,LeftFoot,True,False,Zian Flemming,34.38,False
+m_2VouKV,2025-09-20,Burnley,away,for,t_0msSwp,s_3qPrF2,SecondHalf,90,6,95.74,40.72,0.05,0.15,AttemptSaved,False,SetPiece,LeftFoot,True,True,Morgan Gibbs-White,35.14,False
+m_3h0EGv,2025-09-27,Sunderland,home,against,t_2xPV6y,s_1JxaA5,FirstHalf,9,,90.7,31.71,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Wilson Isidor,39.46,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_1uRWjz,FirstHalf,22,,96.41,34,0.05,0,Miss,False,FromCorner,Header,True,False,Chris Wood,31.41,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_0Nf5Bv,FirstHalf,26,,90.3,37.76,0.11,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Elliot Anderson,34.38,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_3cSBR6,FirstHalf,27,,94.29,31.56,0.04,0,Miss,False,RegularPlay,Header,True,False,Chris Wood,49.05,False
+m_3h0EGv,2025-09-27,Sunderland,home,against,t_2xPV6y,s_0UstYd,FirstHalf,36,,85.49,42.29,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Noah Sadiki,36.14,False
+m_3h0EGv,2025-09-27,Sunderland,home,against,t_2xPV6y,s_3eC3yM,FirstHalf,38,,100.07,37.67,0.37,0.58,Goal,True,SetPiece,Header,True,True,Omar Alderete,34.15,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_1BynZ4,FirstHalf,45,2,92.5,44.14,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Dan Ndoye,35.6,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_0arriL,FirstHalf,45,3,102.44,37.36,0.19,0,Miss,False,FromCorner,Header,True,False,Chris Wood,41.14,False
+m_3h0EGv,2025-09-27,Sunderland,home,against,t_2xPV6y,s_3Id0wY,SecondHalf,48,,94.68,41.95,0.12,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Wilson Isidor,34.31,False
+m_3h0EGv,2025-09-27,Sunderland,home,against,t_2xPV6y,s_2cSnpX,SecondHalf,48,,80.91,21.55,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Trai Hume,44.21,False
+m_3h0EGv,2025-09-27,Sunderland,home,against,t_2xPV6y,s_3cdF64,SecondHalf,50,,94.29,30.26,0.07,0,AttemptSaved,False,SetPiece,LeftFoot,True,False,Arthur Masuaku,34.84,False
+m_3h0EGv,2025-09-27,Sunderland,home,against,t_2xPV6y,s_2sFsvI,SecondHalf,50,,91,23.3,0.04,0,Miss,False,SetPiece,LeftFoot,True,False,Chemsdine Talbi,46.8,False
+m_3h0EGv,2025-09-27,Sunderland,home,against,t_2xPV6y,s_2Dd8tb,SecondHalf,51,,87.32,33.08,0.06,0,Miss,False,FromCorner,LeftFoot,False,False,Chris Rigg,21.9,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_1JkISd,SecondHalf,58,,75.05,29.55,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,James McAtee,34.76,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_0yOyFk,SecondHalf,63,,81.13,39.04,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Morgan Gibbs-White,35.22,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_3cZOpN,SecondHalf,64,,96.03,43.72,0.04,0,Miss,False,FromCorner,RightFoot,True,False,Morgan Gibbs-White,40.64,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_2tm61b,SecondHalf,65,,87.86,47.99,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Elliot Anderson,38.87,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_4Tj7If,SecondHalf,66,,94.39,35.22,0.02,0,Miss,False,FromCorner,Header,True,False,Nikola Milenković,42.29,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_3xg09F,SecondHalf,67,,83.5,48.13,0.02,0,Miss,False,FromCorner,RightFoot,False,False,Elliot Anderson,32.78,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_3KS6kw,SecondHalf,68,,89.1,32.32,0.07,0.07,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Dilane Bakwa,32.86,False
+m_3h0EGv,2025-09-27,Sunderland,home,against,t_2xPV6y,s_1Co9XZ,SecondHalf,69,,91.4,24.21,0.05,0.51,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Bertrand Traoré,36.59,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_2CJFdI,SecondHalf,73,,95.74,26.11,0.14,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Igor Jesus,34.15,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_3biXNk,SecondHalf,73,,94.39,30.29,0.2,0.65,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Omari Hutchinson,31.41,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_14bArx,SecondHalf,74,,93.7,33.01,0.05,0.62,AttemptSaved,False,RegularPlay,Header,True,True,Igor Jesus,37.05,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_3m3G5b,SecondHalf,74,,80.8,43.51,0.02,0.06,AttemptSaved,False,RegularPlay,RightFoot,False,True,Elliot Anderson,35.45,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_1CZVW9,SecondHalf,80,,98.34,31.79,0.16,0.21,AttemptSaved,False,RegularPlay,RightFoot,True,True,Chris Wood,32.09,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_2x2Lah,SecondHalf,80,,101.21,22.25,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Chris Wood,28.96,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_4JH67A,SecondHalf,81,,98.34,37.51,0.3,0,Miss,False,RegularPlay,Header,True,False,Chris Wood,41.77,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_2HU0i9,SecondHalf,84,,87.53,20.29,0.02,0.08,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Omari Hutchinson,33.77,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_41N9Lc,SecondHalf,88,,91.5,20.29,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,35.75,False
+m_3h0EGv,2025-09-27,Sunderland,home,against,t_2xPV6y,s_4dquzl,SecondHalf,90,0,101.3,38.62,0.13,0,Miss,False,FromCorner,RightFoot,True,False,Daniel Ballard,33.31,False
+m_3h0EGv,2025-09-27,Sunderland,home,for,t_0msSwp,s_4fZaBa,SecondHalf,90,3,87.1,46.17,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Morato,27.28,False
+m_3h0EGv,2025-09-27,Sunderland,home,against,t_2xPV6y,s_1KgQiO,SecondHalf,90,4,96.89,30.22,0.64,0.29,AttemptSaved,False,RegularPlay,RightFoot,True,True,Lutsharel Geertruida,33.47,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_0K9jBD,FirstHalf,11,,92,34.53,0.18,0.2,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Joelinton,33.01,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_1MKBO7,FirstHalf,15,,101.59,37.77,0.15,0.74,AttemptSaved,False,FromCorner,Header,True,True,Joelinton,36.75,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_1getc1,FirstHalf,17,,59.01,42.18,0.02,0,Miss,False,FastBreak,RightFoot,False,False,Joelinton,48.13,False
+m_36vzAY,2025-10-05,Newcastle United,away,for,t_0msSwp,s_40OIpT,FirstHalf,20,,84.29,44.42,0.07,0.12,AttemptSaved,False,FreeKick,RightFoot,False,True,Morgan Gibbs-White,32.55,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_0oCIlP,FirstHalf,43,,80.68,24.84,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Bruno Guimarães,35.6,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_3gOIzo,FirstHalf,45,0,89.6,32.86,0.14,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Joelinton,35.98,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_2H0pxC,FirstHalf,45,0,82.71,24.28,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Sandro Tonali,42.76,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_3NKgEX,SecondHalf,49,,89.5,39.29,0.13,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Anthony Gordon,33.77,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_2ifIMS,SecondHalf,52,,99.31,37.05,0.3,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Nick Woltemade,34.99,False
+m_36vzAY,2025-10-05,Newcastle United,away,for,t_0msSwp,s_1QJ6k0,SecondHalf,56,,92.8,48.77,0.03,0.05,AttemptSaved,False,FastBreak,LeftFoot,True,True,Neco Williams,33.24,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_2SWCGt,SecondHalf,58,,83.05,37.7,0.05,0.61,Goal,True,RegularPlay,RightFoot,False,True,Bruno Guimarães,31.25,False
+m_36vzAY,2025-10-05,Newcastle United,away,for,t_0msSwp,s_1nJ0X0,SecondHalf,62,,90.5,33.01,0.03,0.01,AttemptSaved,False,RegularPlay,Header,True,True,Ryan Yates,33.85,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_16cZ9H,SecondHalf,73,,96.22,50.03,0.02,0.06,AttemptSaved,False,FromCorner,LeftFoot,True,True,Sandro Tonali,33.39,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_1Mcxem,SecondHalf,74,,96.03,40.89,0.02,0,Miss,False,FromCorner,Header,True,False,Malick Thiaw,27.95,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_1eOnjJ,SecondHalf,74,,100.92,35.6,0.28,0,Post,False,FromCorner,RightFoot,True,False,Nick Woltemade,36.14,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_4e6CyK,SecondHalf,74,,97.18,37.13,0.08,0.09,AttemptSaved,False,FromCorner,LeftFoot,True,True,Sven Botman,34.23,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_2W9hbe,SecondHalf,78,,89.5,32.93,0.11,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jacob Murphy,34.23,False
+m_36vzAY,2025-10-05,Newcastle United,away,for,t_0msSwp,s_3gAPcz,SecondHalf,78,,98.92,48.06,0.05,0.05,AttemptSaved,False,FastBreak,LeftFoot,True,True,Callum Hudson-Odoi,35.83,False
+m_36vzAY,2025-10-05,Newcastle United,away,for,t_0msSwp,s_36EEXy,SecondHalf,79,,89.6,24.21,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,33.01,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_2OgJhp,SecondHalf,80,,98.44,36.21,0.47,0.75,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,True,Malick Thiaw,32.47,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_49gWLl,SecondHalf,81,,96.22,25.94,0.52,0.37,AttemptSaved,False,RegularPlay,RightFoot,True,True,Harvey Barnes,32.47,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_3rFDKx,SecondHalf,84,,94,34,0.79,0.99,Goal,True,Penalty,RightFoot,True,True,Nick Woltemade,36.97,False
+m_36vzAY,2025-10-05,Newcastle United,away,against,t_2eQl9k,s_1q35YB,SecondHalf,90,7,83.95,31.25,0.13,0.04,AttemptSaved,False,FastBreak,LeftFoot,False,True,Jacob Murphy,34,False
+m_1pDDYz,2025-10-18,Chelsea,home,for,t_0msSwp,s_1xyGtF,FirstHalf,1,,87,40.55,0.08,0,Miss,False,RegularPlay,LeftFoot,False,False,Taiwo Awoniyi,28.12,False
+m_1pDDYz,2025-10-18,Chelsea,home,for,t_0msSwp,s_0HnivP,FirstHalf,19,,86.89,34.99,0.1,0,Miss,False,RegularPlay,RightFoot,False,False,Morgan Gibbs-White,38.37,False
+m_1pDDYz,2025-10-18,Chelsea,home,for,t_0msSwp,s_1UTOP3,FirstHalf,20,,101.4,30.22,0.41,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,28.12,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_1w9UDd,FirstHalf,29,,72.8,32.47,0.03,0.06,AttemptSaved,False,FreeKick,RightFoot,False,True,Reece James,31.56,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_1QVJjh,FirstHalf,32,,95.06,15.1,0.02,0.03,AttemptSaved,False,RegularPlay,RightFoot,True,True,Pedro Neto,32.25,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_13IsDg,FirstHalf,39,,90.2,32.02,0.07,0,Miss,False,RegularPlay,RightFoot,True,False,Andrey Santos,34.84,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_3BaA8G,FirstHalf,42,,90.4,41.71,0.22,0,Miss,False,RegularPlay,LeftFoot,True,False,Andrey Santos,29.38,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_2mgpjI,FirstHalf,45,1,82.37,19.73,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Pedro Neto,37.78,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_4cvp1s,SecondHalf,46,,96.22,47.64,0.01,0.06,AttemptSaved,False,FromCorner,Header,True,True,Josh Acheampong,37.13,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_3d1FIK,SecondHalf,49,,100.16,33.31,0.51,0.93,Goal,True,SetPiece,Header,True,True,Josh Acheampong,36.44,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_1Nb4Jo,SecondHalf,52,,85.49,29.55,0.12,0.24,Goal,True,FreeKick,LeftFoot,False,True,Pedro Neto,31.03,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_4YHsne,SecondHalf,58,,93.2,48.91,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,João Pedro,41.89,False
+m_1pDDYz,2025-10-18,Chelsea,home,for,t_0msSwp,s_1LtL4z,SecondHalf,61,,97.76,31.56,0.42,0,Miss,False,ThrowInSetPiece,RightFoot,True,False,Neco Williams,35.22,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_2Q32Eu,SecondHalf,62,,96.8,27.45,0.15,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Marc Guiu,33.62,False
+m_1pDDYz,2025-10-18,Chelsea,home,for,t_0msSwp,s_0cgjAM,SecondHalf,65,,94.87,35.6,0.03,0.07,AttemptSaved,False,FromCorner,Header,True,True,Nikola Milenković,36.21,False
+m_1pDDYz,2025-10-18,Chelsea,home,for,t_0msSwp,s_35R7BR,SecondHalf,65,,101.59,41.48,0.17,0.46,AttemptSaved,False,FromCorner,RightFoot,True,True,Ibrahim Sangaré,33.47,False
+m_1pDDYz,2025-10-18,Chelsea,home,for,t_0msSwp,s_4H8qc1,SecondHalf,66,,79.44,34.15,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Morgan Gibbs-White,34,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_0AgSR6,SecondHalf,69,,82.15,25.71,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Malo Gusto,32.93,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_0zqnw9,SecondHalf,69,,97.86,34.46,0.11,0,Miss,False,RegularPlay,Header,True,False,Marc Guiu,42,False
+m_1pDDYz,2025-10-18,Chelsea,home,for,t_0msSwp,s_1tTkyA,SecondHalf,70,,100.73,32.7,0.62,0,Post,False,RegularPlay,RightFoot,True,False,Igor Jesus,36.14,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_3ydt7J,SecondHalf,71,,86.46,41.77,0.08,0,Miss,False,FastBreak,RightFoot,False,False,Marc Guiu,26.29,False
+m_1pDDYz,2025-10-18,Chelsea,home,for,t_0msSwp,s_13Djrw,SecondHalf,74,,95.64,16.01,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,33.7,False
+m_1pDDYz,2025-10-18,Chelsea,home,for,t_0msSwp,s_2oQKrw,SecondHalf,76,,82.48,33.47,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Ibrahim Sangaré,23.3,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_0jYsXM,SecondHalf,82,,94.68,50.45,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Estêvão,37.43,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_0dYUey,SecondHalf,83,,95.64,23.58,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Estêvão,32.25,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_09damF,SecondHalf,83,,81.13,35.3,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Reece James,36.44,False
+m_1pDDYz,2025-10-18,Chelsea,home,against,t_4R934X,s_2FY7DN,SecondHalf,84,,96.12,34.15,0.16,0.83,Goal,True,FromCorner,RightFoot,True,True,Reece James,34.84,False
+m_1pDDYz,2025-10-18,Chelsea,home,for,t_0msSwp,s_3S5U7N,SecondHalf,90,1,98.05,38.79,0.05,0,Miss,False,FromCorner,Header,True,False,Nikola Milenković,0.52,False
+m_1pDDYz,2025-10-18,Chelsea,home,for,t_0msSwp,s_4Zy5ZF,SecondHalf,90,4,97.96,35.75,0.23,0,Miss,False,SetPiece,Header,True,False,Nikola Milenković,28.12,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_0hQ8nt,FirstHalf,1,,92.4,40.81,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Junior Kroupi,25.82,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_1zBqNx,FirstHalf,2,,82.03,21.55,0.02,0.16,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Marcus Tavernier,30.57,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_2VqH73,FirstHalf,8,,91.7,42.47,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Justin Kluivert,36.06,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_36XwKA,FirstHalf,8,,97.96,48.91,0.03,0.14,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Antoine Semenyo,37.2,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_0kqr7s,FirstHalf,10,,92.5,30.49,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Alex Scott,32.47,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_1hXhPG,FirstHalf,10,,87,33.47,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Marcus Tavernier,43.3,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,for,t_0msSwp,s_0rM70s,FirstHalf,20,,85.17,29.8,0.03,0,Miss,False,FromCorner,LeftFoot,False,False,Neco Williams,43.86,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_1tLMiJ,FirstHalf,25,,104.34,0.33,0,0.03,Goal,True,FromCorner,LeftFoot,False,True,Marcus Tavernier,34.61,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,for,t_0msSwp,s_32lcWQ,FirstHalf,28,,87.1,48.13,0.03,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Neco Williams,33.47,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_2gsY7Q,FirstHalf,34,,84.29,29.21,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Junior Kroupi,33.77,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_47WvCj,FirstHalf,36,,81.02,33.77,0.03,0.08,AttemptSaved,False,FastBreak,RightFoot,False,True,Alex Scott,31.87,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_1RwPcN,FirstHalf,37,,91.3,45.96,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Marcus Tavernier,33.77,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_3yeScu,FirstHalf,40,,76.4,32.63,0.03,0.16,Goal,True,FastBreak,RightFoot,False,True,Junior Kroupi,36.97,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,for,t_0msSwp,s_3nGGce,FirstHalf,41,,84.85,35.45,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Dan Ndoye,40.05,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,for,t_0msSwp,s_1k2nET,SecondHalf,48,,80.57,33.92,0.02,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Neco Williams,34.38,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_1KljRl,SecondHalf,60,,83.27,48.91,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Adrien Truffert,36.75,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,for,t_0msSwp,s_3wqCBr,SecondHalf,77,,98.15,27.45,0.09,0.14,AttemptSaved,False,RegularPlay,RightFoot,True,True,Taiwo Awoniyi,34.08,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,for,t_0msSwp,s_2WZFLv,SecondHalf,77,,86.46,25.65,0.06,0.63,AttemptSaved,False,RegularPlay,RightFoot,False,True,Morgan Gibbs-White,36.97,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,for,t_0msSwp,s_1hHbxw,SecondHalf,78,,98.25,37.66,0.07,0,AttemptSaved,False,FromCorner,Header,True,False,Morgan Gibbs-White,34.69,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,against,t_1iaglr,s_4bQN7s,SecondHalf,83,,86.89,34.38,0.08,0,Miss,False,RegularPlay,LeftFoot,False,False,David Brooks,26.69,False
+m_2n3gCK,2025-10-26,AFC Bournemouth,away,for,t_0msSwp,s_1Taxjy,SecondHalf,85,,94.39,47.99,0.02,0.03,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Taiwo Awoniyi,34.69,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_3CNvHb,FirstHalf,3,,94.96,32.17,0.16,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Benjamin Šeško,33.47,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_0Xe8AH,FirstHalf,6,,91.9,36.21,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Igor Jesus,35.45,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_0AY3RK,FirstHalf,7,,101.78,39.04,0.12,0,Miss,False,FromCorner,Header,True,False,Nikola Milenković,37.51,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_2zjzPH,FirstHalf,8,,79.89,21.2,0.02,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Dan Ndoye,34.99,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_3vIt6V,FirstHalf,8,,83.16,33.31,0.06,0,Miss,False,FromCorner,RightFoot,False,False,Elliot Anderson,25.13,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_1Au7gx,FirstHalf,15,,87.21,48.55,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Callum Hudson-Odoi,34.08,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_0iNfG9,FirstHalf,15,,81.92,40.3,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Benjamin Šeško,41.77,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_3knBBd,FirstHalf,28,,84.06,21.76,0.04,0.24,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Amad Diallo,35.68,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_320etM,FirstHalf,34,,99.02,31.1,0.12,0.69,Goal,True,FromCorner,Header,True,True,Casemiro,36.67,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_17STrk,FirstHalf,40,,86.14,47.29,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Callum Hudson-Odoi,28.37,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_3huCMe,FirstHalf,42,,84.96,30.49,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Amad Diallo,43.72,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_4QEkSJ,FirstHalf,43,,94.29,25.01,0.13,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Morgan Gibbs-White,35.91,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_1jHb2Z,SecondHalf,48,,97.18,37.05,0.14,0.68,Goal,True,RegularPlay,Header,True,True,Morgan Gibbs-White,31.03,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_0qWSBU,SecondHalf,50,,96.51,35.6,0.07,0,AttemptSaved,False,RegularPlay,Header,True,False,Igor Jesus,34.61,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_4Awtms,SecondHalf,50,,101.11,34.61,0.78,0.82,Goal,True,RegularPlay,LeftFoot,True,True,Nicolò Savona,35.14,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_1F0Cks,SecondHalf,56,,89.2,28.62,0.08,0.03,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Bryan Mbeumo,34,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_2wEaUu,SecondHalf,57,,97.18,32.55,0.06,0,Miss,False,FromCorner,Header,True,False,Murillo,33.39,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_0xbPb9,SecondHalf,60,,78.54,22.39,0.02,0,Post,False,RegularPlay,RightFoot,False,False,Bruno Fernandes,37.7,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_3WsWue,SecondHalf,60,,96.22,25.48,0.13,0,Miss,False,RegularPlay,RightFoot,True,False,Casemiro,27.7,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_2BuySz,SecondHalf,65,,102.82,27.87,0.1,0,Miss,False,RegularPlay,Header,True,False,Igor Jesus,29.63,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_0s51fX,SecondHalf,68,,82.03,31.03,0.06,0,Miss,False,FastBreak,RightFoot,False,False,Callum Hudson-Odoi,38.45,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_1oNg8R,SecondHalf,74,,74.26,37.67,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Casemiro,34.61,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_4WVw90,SecondHalf,74,,87,37.95,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Bruno Fernandes,35.07,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_08bNpb,SecondHalf,75,,82.03,30.24,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Matheus Cunha,34.99,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_0R78cS,SecondHalf,75,,93,52.2,0.02,0.06,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Patrick Dorgu,33.77,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_36qKy0,SecondHalf,81,,100.16,34,0.29,0,Miss,False,FromCorner,LeftFoot,True,False,Patrick Dorgu,4.72,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_0swFql,SecondHalf,81,,86.89,31.48,0.03,0.36,Goal,True,FromCorner,LeftFoot,False,True,Amad Diallo,36.9,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_4bhzKJ,SecondHalf,85,,85.49,42.47,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Neco Williams,34.61,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_2e5ZPp,SecondHalf,86,,96.99,36.44,0.06,0,Miss,False,FromCorner,Header,True,False,Nikola Milenković,25.94,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_1kefSy,SecondHalf,87,,81.92,32.7,0.04,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Matheus Cunha,34,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_0CF81I,SecondHalf,88,,101.59,47.43,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Benjamin Šeško,34.08,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_2LjVRJ,SecondHalf,89,,92.9,41.71,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Callum Hudson-Odoi,33.54,False
+m_35NFot,2025-11-01,Manchester United,home,for,t_0msSwp,s_3qvseA,SecondHalf,89,,93.6,42.58,0.11,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Elliot Anderson,34.61,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_452KdE,SecondHalf,90,3,72.24,30.65,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Casemiro,34.38,False
+m_35NFot,2025-11-01,Manchester United,home,against,t_2I313i,s_2svzez,SecondHalf,90,4,95.74,41.95,0.09,0,AttemptSaved,False,FromCorner,LeftFoot,True,True,Amad Diallo,34.23,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_3Wq8VE,FirstHalf,2,,86.25,44.56,0.06,0.7,AttemptSaved,False,RegularPlay,RightFoot,False,True,Morgan Gibbs-White,30.8,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_0MytE3,FirstHalf,3,,83.05,28.29,0.04,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Ibrahim Sangaré,34.84,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_1Bewtg,FirstHalf,11,,97.96,34.92,0.1,0,AttemptSaved,False,FromCorner,Header,True,False,Igor Jesus,33.39,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_1UwWBU,FirstHalf,12,,92.3,33.62,0.02,0,AttemptSaved,False,FromCorner,Header,True,False,Igor Jesus,34.76,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_3sz0w4,FirstHalf,12,,92.3,33.39,0.08,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Igor Jesus,37.05,False
+m_4HzbpQ,2025-11-09,Leeds United,home,against,t_19Nr9K,s_1yzwJ4,FirstHalf,13,,90.4,24.84,0.1,0.77,Goal,True,RegularPlay,RightFoot,True,True,Lukas Nmecha,36.9,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_03Gtfq,FirstHalf,15,,96.03,34.15,0.31,0.8,Goal,True,RegularPlay,RightFoot,True,True,Ibrahim Sangaré,34.76,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_1FeBTh,FirstHalf,17,,85.17,19.87,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Dan Ndoye,28.79,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_0m8430,FirstHalf,19,,94.29,43.04,0.09,0.14,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Dan Ndoye,36.21,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_3CnXv8,FirstHalf,36,,96.22,33.62,0.07,0,Miss,False,RegularPlay,Header,True,False,Igor Jesus,41.71,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_3TnQmO,FirstHalf,45,1,77.3,40.13,0.03,0.03,AttemptSaved,False,RegularPlay,RightFoot,False,True,Morgan Gibbs-White,34.76,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_3aYZ3E,SecondHalf,48,,99.11,33.08,0.33,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Igor Jesus,34.53,False
+m_4HzbpQ,2025-11-09,Leeds United,home,against,t_19Nr9K,s_3eX6gR,SecondHalf,53,,83.72,30.32,0.03,0,Miss,False,SetPiece,RightFoot,False,False,Brenden Aaronson,25.71,False
+m_4HzbpQ,2025-11-09,Leeds United,home,against,t_19Nr9K,s_21HncE,SecondHalf,65,,87.96,30.87,0.02,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Brenden Aaronson,31.94,False
+m_4HzbpQ,2025-11-09,Leeds United,home,against,t_19Nr9K,s_1LUtt1,SecondHalf,65,,98.34,34.69,0.14,0,Miss,False,FromCorner,Header,True,False,Lukas Nmecha,19.8,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_28ABc7,SecondHalf,68,,100.45,33.47,0.55,0.98,Goal,True,RegularPlay,Header,True,True,Morgan Gibbs-White,36.75,False
+m_4HzbpQ,2025-11-09,Leeds United,home,against,t_19Nr9K,s_2SJYFc,SecondHalf,79,,84.96,27.11,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Ethan Ampadu,35.22,False
+m_4HzbpQ,2025-11-09,Leeds United,home,against,t_19Nr9K,s_1qmmdm,SecondHalf,79,,84.62,26.77,0.05,0.41,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Daniel James,36.82,False
+m_4HzbpQ,2025-11-09,Leeds United,home,against,t_19Nr9K,s_0EAOaW,SecondHalf,79,,95.74,49.19,0.02,0,Miss,False,RegularPlay,LeftFoot,True,False,Gabriel Gudmundsson,24.49,False
+m_4HzbpQ,2025-11-09,Leeds United,home,against,t_19Nr9K,s_0pELMb,SecondHalf,80,,84.62,24.96,0.04,0,Miss,False,IndividualPlay,RightFoot,False,False,Daniel James,44.42,False
+m_4HzbpQ,2025-11-09,Leeds United,home,against,t_19Nr9K,s_2sIRCG,SecondHalf,85,,98.05,30.24,0.07,0,Miss,False,FromCorner,Header,True,False,Dominic Calvert-Lewin,27.36,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_2LvDEB,SecondHalf,90,1,94,34,0.79,0.77,Goal,True,Penalty,RightFoot,True,True,Elliot Anderson,36.36,False
+m_4HzbpQ,2025-11-09,Leeds United,home,for,t_0msSwp,s_0lcOYO,SecondHalf,90,2,91.3,21.83,0.05,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Omari Hutchinson,33.16,False
+m_4HzbpQ,2025-11-09,Leeds United,home,against,t_19Nr9K,s_14Ec2b,SecondHalf,90,4,96.12,34.53,0.22,0.05,AttemptSaved,False,RegularPlay,Header,True,True,Dominic Calvert-Lewin,33.31,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_07LOe9,FirstHalf,4,,74.83,39.38,0.03,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Murillo,33.77,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_4FKH20,FirstHalf,4,,83.27,32.32,0.02,0,Miss,False,SetPiece,RightFoot,False,False,Nicolás Dominguez,40.89,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_0xI2ia,FirstHalf,8,,96.22,35.3,0.29,0,AttemptSaved,False,RegularPlay,RightFoot,True,True,Alexis Mac Allister,35.68,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_3nMdiO,FirstHalf,8,,95.93,37.71,0.18,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Alexis Mac Allister,34.31,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_0pA9HR,FirstHalf,12,,94.96,39.71,0.02,0,AttemptSaved,False,FromCorner,Header,True,False,Virgil van Dijk,32.78,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_3kZdnS,FirstHalf,16,,97.38,37.05,0.18,0,Miss,False,RegularPlay,RightFoot,True,False,Miloš Kerkez,35.98,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_3Tb9lO,FirstHalf,24,,97.67,41.23,0.18,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Cody Gakpo,35.14,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_2RRatK,FirstHalf,25,,83.5,28.96,0.04,0,Miss,False,FromCorner,LeftFoot,False,False,Curtis Jones,37.66,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_2IwMDo,FirstHalf,26,,77.42,31.79,0.03,0.1,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Murillo,31.18,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_0YaGtn,FirstHalf,30,,96.61,47.99,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Cody Gakpo,33.62,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_0SUCnP,FirstHalf,30,,81.47,30.27,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Dominik Szoboszlai,34.38,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_0yRYfC,FirstHalf,33,,96.61,29.72,0.13,0.91,Goal,True,FromCorner,LeftFoot,True,True,Murillo,37.2,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_2pPQBX,FirstHalf,42,,95.74,36.67,0.06,0.55,AttemptSaved,False,SetPiece,Header,True,True,Alexis Mac Allister,36.75,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_1gWPts,FirstHalf,45,0,97.67,17.69,0.05,0.11,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Mohamed Salah,30.95,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_3VaBnm,SecondHalf,46,,95.45,35.98,0.44,0.63,Goal,True,RegularPlay,RightFoot,True,True,Nicolò Savona,33.08,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_0CjWCg,SecondHalf,48,,92.2,38.37,0.02,0,Miss,False,RegularPlay,Header,True,False,Alexis Mac Allister,41.31,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_3lPQ55,SecondHalf,53,,93.8,34,0.03,0,Miss,False,FromCorner,Header,True,False,Igor Jesus,47.99,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_09N6Bp,SecondHalf,60,,89.9,17.83,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Mohamed Salah,34.61,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_13kYie,SecondHalf,63,,92.7,28.12,0.06,0,Miss,False,RegularPlay,LeftFoot,True,False,Mohamed Salah,26.4,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_2WtBCY,SecondHalf,64,,94.68,44.42,0.13,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Dan Ndoye,35.83,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_4MJ2x4,SecondHalf,64,,83.61,43.72,0.07,0.05,AttemptSaved,False,FastBreak,RightFoot,False,True,Elliot Anderson,33.24,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_41YvCV,SecondHalf,64,,92.9,30.05,0.19,0,Miss,False,RegularPlay,RightFoot,True,False,Alexander Isak,52.2,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_31puxm,SecondHalf,67,,92,58.75,0.04,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Elliot Anderson,31.64,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_2kHOKB,SecondHalf,72,,78.32,34.08,0.07,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Morgan Gibbs-White,32.78,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_05SxDY,SecondHalf,76,,94.96,35.14,0.03,0.06,AttemptSaved,False,FromCorner,Header,True,True,Igor Jesus,34.92,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_1KpqvO,SecondHalf,77,,74.6,20.57,0.02,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Dominik Szoboszlai,34.53,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_18rZPs,SecondHalf,78,,95.35,25.19,0.17,0.4,AttemptSaved,False,SetPiece,LeftFoot,True,True,Omari Hutchinson,35.98,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_0z0KKR,SecondHalf,78,,92.8,36.14,0.19,0.63,Goal,True,SetPiece,LeftFoot,True,True,Morgan Gibbs-White,31.56,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_4VvBrF,SecondHalf,82,,83.27,37.68,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Alexis Mac Allister,33.16,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_3dtafQ,SecondHalf,82,,90.2,30.22,0.1,0,Miss,False,RegularPlay,RightFoot,True,False,Federico Chiesa,33.7,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_0pizph,SecondHalf,84,,85.6,31.41,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Mohamed Salah,33.62,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_0s2g2l,SecondHalf,84,,97.47,36.67,0.12,0,Miss,False,RegularPlay,Header,True,False,Cody Gakpo,44.35,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_3CROI8,SecondHalf,87,,93.3,16.01,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Omari Hutchinson,42.47,False
+m_4KHNVT,2025-11-22,Liverpool,away,for,t_0msSwp,s_42vs2T,SecondHalf,90,1,94.39,31.25,0.22,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Omari Hutchinson,34.31,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_0Bp773,SecondHalf,90,3,99.02,26.52,0.05,0,Miss,False,RegularPlay,Header,True,False,Federico Chiesa,30.26,False
+m_4KHNVT,2025-11-22,Liverpool,away,against,t_0BrMnM,s_2Ratop,SecondHalf,90,5,95.93,30.22,0.15,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Federico Chiesa,32.02,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_4PuKbt,FirstHalf,5,,98.05,18.95,0.03,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Igor Jesus,31.41,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_0ylVbL,FirstHalf,7,,100.92,26.17,0.12,0,Miss,False,RegularPlay,RightFoot,True,False,Georginio Rutter,30.72,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_0orLGW,FirstHalf,10,,97.09,32.4,0.33,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Georginio Rutter,33.31,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_2oAWdN,FirstHalf,10,,95.93,31.71,0.04,0,AttemptSaved,False,FromCorner,Header,True,False,Georginio Rutter,31.87,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_200Ims,FirstHalf,10,,95.25,26.4,0.09,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Danny Welbeck,32.02,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_3xKuZt,FirstHalf,10,,84.62,38.87,0.04,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Ferdi Kadıoğlu,30.95,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_2AN4Hb,FirstHalf,10,,82.37,42.47,0.02,0,Miss,False,ThrowInSetPiece,RightFoot,False,False,Yasin Ayari,36.59,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_3I70fd,FirstHalf,13,,79.89,21.48,0.02,0,Miss,False,ThrowInSetPiece,LeftFoot,False,False,Georginio Rutter,39.8,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_2ZwEJ1,FirstHalf,14,,98.25,25.42,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Mats Wieffer,31.79,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_3lkNYq,FirstHalf,17,,94.87,23.79,0.09,0,Miss,False,RegularPlay,RightFoot,True,False,Mats Wieffer,41.48,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_0j6CRK,FirstHalf,20,,82.82,30.49,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Morgan Gibbs-White,24.28,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_1WZqxs,FirstHalf,22,,96.8,36.9,0.06,0,AttemptSaved,False,FromCorner,Header,True,False,Igor Jesus,32.17,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_0sNz7q,FirstHalf,22,,85.82,32.7,0.04,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Nicolás Dominguez,32.47,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_3qa4Op,FirstHalf,22,,96.89,33.92,0.07,0.06,AttemptSaved,False,FromCorner,Header,True,True,Igor Jesus,33.77,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_3tL94M,FirstHalf,26,,102.25,40.55,0.08,0,AttemptSaved,False,FromCorner,Header,True,True,Diego Gómez,31.94,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_1rn1Hl,FirstHalf,29,,92.3,37.05,0.12,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,29.13,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_0WeogT,FirstHalf,30,,78.21,24.42,0.02,0.04,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Yankuba Minteh,32.32,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_3Rv3vp,FirstHalf,34,,90.7,31.87,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Dan Ndoye,33.54,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_2x1v2a,FirstHalf,34,,76.52,19.3,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Ibrahim Sangaré,29.13,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_32Ds1X,FirstHalf,45,1,85.6,36.36,0.05,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Danny Welbeck,34.61,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_2kiOgS,FirstHalf,45,1,94.19,30.95,0.56,0.73,Goal,True,RegularPlay,RightFoot,True,True,Maxim De Cuyper,31.18,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_19IsaY,SecondHalf,50,,84.62,30.32,0.07,0,Miss,False,RegularPlay,RightFoot,False,False,Yasin Ayari,42.06,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_1IEeXu,SecondHalf,52,,85.6,24.28,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Omari Hutchinson,33.7,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_3mKqHh,SecondHalf,60,,92.1,23.37,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Elliot Anderson,30.8,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_0gTpoG,SecondHalf,61,,95.64,25.19,0.09,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Morgan Gibbs-White,32.02,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_2mFjBy,SecondHalf,66,,91.6,27.95,0.11,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,32.55,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_0Z21Y1,SecondHalf,67,,97.67,32.17,0.18,0.13,AttemptSaved,False,RegularPlay,OtherBodyParts,True,True,Diego Gómez,34.15,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_1e2TUf,SecondHalf,67,,91.3,38.87,0.14,0.24,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ferdi Kadıoğlu,32.86,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_06zTte,SecondHalf,69,,94.68,23.65,0.07,0.18,AttemptSaved,False,RegularPlay,RightFoot,True,True,Igor Jesus,31.25,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_4e8zXK,SecondHalf,70,,96.89,25.07,0.02,0,AttemptSaved,False,SetPiece,Header,True,False,Nicolò Savona,33.31,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_0IB8Ol,SecondHalf,70,,95.54,33.77,0.04,0,AttemptSaved,False,FromCorner,Header,True,False,Igor Jesus,34.92,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_1VcMwT,SecondHalf,76,,74.71,31.48,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Nikola Milenković,42.99,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_4H9xpw,SecondHalf,80,,101.11,19.02,0.03,0.16,AttemptSaved,False,RegularPlay,RightFoot,True,True,Nicolò Savona,31.1,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_47mf7m,SecondHalf,83,,81.13,52.2,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Callum Hudson-Odoi,29.38,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,for,t_0msSwp,s_2PS7BG,SecondHalf,88,,93.2,39.88,0.01,0,Miss,False,SetPiece,Header,True,False,Nikola Milenković,43.16,False
+m_2ld38x,2025-11-30,Brighton & Hove Albion,home,against,t_3eV7Ev,s_38VZuR,SecondHalf,88,,90.3,31.56,0.09,0.64,Goal,True,RegularPlay,RightFoot,True,True,Stefanos Tzimas,33.54,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,for,t_0msSwp,s_2FnSv8,FirstHalf,8,,78.21,32.02,0.03,0,Miss,False,FromCorner,LeftFoot,False,False,Omari Hutchinson,33.39,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,for,t_0msSwp,s_2tjnIS,FirstHalf,12,,94.96,35.3,0.05,0,Miss,False,RegularPlay,Header,True,False,Igor Jesus,45.26,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,for,t_0msSwp,s_0fKXPP,FirstHalf,23,,95.25,47.71,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Elliot Anderson,35.98,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,for,t_0msSwp,s_0BOu80,FirstHalf,24,,97.67,34.61,0.25,0,Miss,False,FromCorner,Header,True,False,Dan Ndoye,41.31,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,for,t_0msSwp,s_32aLsi,FirstHalf,29,,95.06,33.16,0.03,0,AttemptSaved,False,FromCorner,Header,True,False,Igor Jesus,36.97,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,against,t_18kSmS,s_1S0twv,FirstHalf,32,,80.35,45.4,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Jean-Ricner Bellegarde,31.79,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,for,t_0msSwp,s_2tA4Xv,FirstHalf,36,,102.63,22.6,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Igor Jesus,32.25,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,for,t_0msSwp,s_1ubF2g,FirstHalf,36,,84.96,42,0.03,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Neco Williams,34.69,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,against,t_18kSmS,s_3PHxgw,SecondHalf,49,,101.3,34.69,0.7,0,Miss,False,FastBreak,Header,True,False,Jhon Arias,40.47,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,against,t_18kSmS,s_4dSHsn,SecondHalf,50,,94.39,36.9,0.04,0,AttemptSaved,False,FromCorner,Header,True,False,Emmanuel Agbadou,34.76,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,for,t_0msSwp,s_3Xgmu1,SecondHalf,53,,81.7,42,0.06,0.11,AttemptSaved,False,FreeKick,RightFoot,False,True,Neco Williams,31.79,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,for,t_0msSwp,s_4AKAfz,SecondHalf,60,,99.78,21.69,0.09,0.17,AttemptSaved,False,FastBreak,RightFoot,True,True,Omari Hutchinson,31.41,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,for,t_0msSwp,s_0wDwCo,SecondHalf,72,,97.38,32.93,0.12,0.11,Goal,True,RegularPlay,Header,True,True,Igor Jesus,33.7,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,against,t_18kSmS,s_0Plqi7,SecondHalf,88,,92.7,35.6,0.03,0,Miss,False,RegularPlay,Header,True,False,Tolu Arokodare,25.53,False
+m_3YYbA0,2025-12-03,Wolverhampton Wanderers,away,against,t_18kSmS,s_1xWiEW,SecondHalf,90,1,101.11,45.12,0.09,0.14,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Marshall Munetsi,35.91,False
+m_3sjviS,2025-12-06,Everton,away,against,t_0msSwp,s_2YPVYr,FirstHalf,2,,101.3,36.75,0,,OwnGoal,True,SetPiece,Header,True,True,Nikola Milenković,31.56,True
+m_3sjviS,2025-12-06,Everton,away,for,t_0msSwp,s_1LxZQM,FirstHalf,13,,99.78,42.47,0.03,0,Miss,False,RegularPlay,Header,True,False,Igor Jesus,38.62,False
+m_3sjviS,2025-12-06,Everton,away,against,t_21IR9d,s_2PVQZl,FirstHalf,16,,81.13,43.72,0.04,0.03,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Kiernan Dewsbury-Hall,33.24,False
+m_3sjviS,2025-12-06,Everton,away,against,t_21IR9d,s_1I6M5w,FirstHalf,28,,96.32,27.45,0.08,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Iliman Ndiaye,32.93,False
+m_3sjviS,2025-12-06,Everton,away,for,t_0msSwp,s_0lrHqX,FirstHalf,45,2,95.64,47.71,0.04,0.09,AttemptSaved,False,RegularPlay,RightFoot,True,True,Elliot Anderson,33.31,False
+m_3sjviS,2025-12-06,Everton,away,against,t_21IR9d,s_0p3r6X,FirstHalf,45,3,95.45,37.58,0.36,0.84,Goal,True,FastBreak,RightFoot,True,True,Thierno Barry,31.56,False
+m_3sjviS,2025-12-06,Everton,away,against,t_21IR9d,s_3ysuSi,SecondHalf,50,,85.28,42.06,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Vitaliy Mykolenko,33.92,False
+m_3sjviS,2025-12-06,Everton,away,for,t_0msSwp,s_2xRF2q,SecondHalf,52,,93.2,32.55,0.04,0.35,AttemptSaved,False,RegularPlay,Header,True,True,Igor Jesus,30.87,False
+m_3sjviS,2025-12-06,Everton,away,against,t_21IR9d,s_4apiK3,SecondHalf,56,,77.98,29.21,0.05,0,AttemptSaved,False,FreeKick,RightFoot,False,False,James Garner,32.47,False
+m_3sjviS,2025-12-06,Everton,away,against,t_21IR9d,s_4FbImb,SecondHalf,56,,90.4,36.59,0.11,0.05,AttemptSaved,False,SetPiece,RightFoot,True,True,James Garner,33.54,False
+m_3sjviS,2025-12-06,Everton,away,for,t_0msSwp,s_3SaWqv,SecondHalf,56,,95.93,42.18,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Neco Williams,33.77,False
+m_3sjviS,2025-12-06,Everton,away,for,t_0msSwp,s_4JBnNn,SecondHalf,57,,103.1,26.05,0.03,0,AttemptSaved,False,FromCorner,Header,True,False,Nikola Milenković,34.08,False
+m_3sjviS,2025-12-06,Everton,away,for,t_0msSwp,s_3jDZt9,SecondHalf,66,,95.93,33.92,0.29,0,AttemptSaved,False,RegularPlay,RightFoot,True,True,Nicolás Dominguez,36.21,False
+m_3sjviS,2025-12-06,Everton,away,against,t_21IR9d,s_3zOCC3,SecondHalf,75,,87.96,36.9,0.1,0,Post,False,RegularPlay,LeftFoot,False,False,Kiernan Dewsbury-Hall,37.77,False
+m_3sjviS,2025-12-06,Everton,away,against,t_21IR9d,s_4bg6ia,SecondHalf,78,,90,28.03,0.09,0.79,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Iliman Ndiaye,36.75,False
+m_3sjviS,2025-12-06,Everton,away,against,t_21IR9d,s_3csd5o,SecondHalf,80,,95.06,19.87,0.02,0.08,Goal,True,FromCorner,RightFoot,True,True,Kiernan Dewsbury-Hall,35.22,False
+m_3sjviS,2025-12-06,Everton,away,against,t_21IR9d,s_2U1yl8,SecondHalf,83,,95.16,35.83,0.1,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Beto,34.84,False
+m_3sjviS,2025-12-06,Everton,away,against,t_21IR9d,s_1bjk0p,SecondHalf,87,,97.09,33.62,0.09,0,Miss,False,RegularPlay,Header,True,False,Beto,27.11,False
+m_3sjviS,2025-12-06,Everton,away,for,t_0msSwp,s_13rj8s,SecondHalf,90,4,83.5,56.98,0.03,0,Miss,False,FreeKick,RightFoot,False,False,Callum Hudson-Odoi,26.11,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_2LzRoC,FirstHalf,5,,95.64,34.38,0.09,0,Post,False,RegularPlay,Header,True,False,Ibrahim Sangaré,37.72,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_2uVzDA,FirstHalf,5,,92.6,35.75,0.18,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Igor Jesus,35.22,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_45MgYT,FirstHalf,5,,91.1,36.44,0.09,0.2,AttemptSaved,False,RegularPlay,RightFoot,True,True,Neco Williams,32.78,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,against,t_4A7FfD,s_4Nb2ps,FirstHalf,14,,96.32,31.64,0.06,0,Miss,False,RegularPlay,Header,True,False,Richarlison,28.37,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_3bUPqy,FirstHalf,24,,97.09,35.98,0.07,0,Miss,False,FromCorner,Header,True,False,Nikola Milenković,40.3,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_2FBniz,FirstHalf,28,,101.4,32.32,0.83,0.99,Goal,True,RegularPlay,RightFoot,True,True,Callum Hudson-Odoi,33.92,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,against,t_4A7FfD,s_1P7L4Z,FirstHalf,34,,90.8,40.05,0.05,0.52,AttemptSaved,False,RegularPlay,RightFoot,True,True,Archie Gray,37.36,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_3uJJ53,FirstHalf,37,,102.06,37.77,0.54,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,40.3,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_0DIEcp,FirstHalf,38,,96.89,31.41,0.13,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,40.47,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,against,t_4A7FfD,s_3zxB43,SecondHalf,48,,85.82,33.92,0.03,0,AttemptSaved,False,IndividualPlay,LeftFoot,False,False,Micky van de Ven,36.44,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_24WZ6c,SecondHalf,50,,92.2,60.33,0.02,0.37,Goal,True,RegularPlay,RightFoot,False,True,Callum Hudson-Odoi,30.8,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,against,t_4A7FfD,s_2tBUBE,SecondHalf,52,,95.35,24.42,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Mohammed Kudus,34.38,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,against,t_4A7FfD,s_4ItytX,SecondHalf,52,,97.67,35.6,0.11,0,AttemptSaved,False,RegularPlay,Header,True,False,Djed Spence,35.98,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_2C6FwW,SecondHalf,55,,87.86,30.49,0.08,0,AttemptSaved,False,IndividualPlay,LeftFoot,False,False,Omari Hutchinson,35.14,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_1IdfbN,SecondHalf,61,,93.1,18.95,0.03,0,Miss,False,FastBreak,RightFoot,True,False,Igor Jesus,39.04,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_0oSWEy,SecondHalf,62,,84.51,34.08,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Omari Hutchinson,28.79,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_2SnJB3,SecondHalf,79,,80.35,35.68,0.04,0.37,Goal,True,RegularPlay,RightFoot,False,True,Ibrahim Sangaré,31.25,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_0NsfjY,SecondHalf,82,,92.3,39.46,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Callum Hudson-Odoi,0.79,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_4KhYk5,SecondHalf,88,,81.47,41.48,0.06,0.03,AttemptSaved,False,FreeKick,RightFoot,False,True,Morgan Gibbs-White,33.24,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,for,t_0msSwp,s_3dQrzC,SecondHalf,88,,98.25,21.27,0.03,0.05,AttemptSaved,False,SetPiece,LeftFoot,True,True,Omari Hutchinson,32.78,False
+m_3DK8WI,2025-12-14,Tottenham Hotspur,home,against,t_4A7FfD,s_0T7Z7r,SecondHalf,90,0,96.22,29.97,0.03,0,AttemptSaved,False,FromCorner,Header,True,False,Richarlison,33.92,False
+m_1C0q2j,2025-12-22,Fulham,away,for,t_0msSwp,s_37lYfH,FirstHalf,3,,86.14,31.94,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Igor Jesus,34.99,False
+m_1C0q2j,2025-12-22,Fulham,away,for,t_0msSwp,s_17W4TP,FirstHalf,8,,96.7,36.21,0.21,0,Miss,False,RegularPlay,LeftFoot,True,False,Igor Jesus,37.13,False
+m_1C0q2j,2025-12-22,Fulham,away,for,t_0msSwp,s_0Pp2YL,FirstHalf,10,,92.9,23.16,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Igor Jesus,32.63,False
+m_1C0q2j,2025-12-22,Fulham,away,against,t_1c1ZPD,s_3AqKNe,FirstHalf,16,,90.8,40.97,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Kevin,33.7,False
+m_1C0q2j,2025-12-22,Fulham,away,against,t_1c1ZPD,s_460u25,FirstHalf,17,,93,37.71,0.03,0,AttemptSaved,False,RegularPlay,Header,True,False,Kevin,35.75,False
+m_1C0q2j,2025-12-22,Fulham,away,for,t_0msSwp,s_1l0I6y,FirstHalf,18,,93.5,44.84,0.01,0,Miss,False,SetPiece,Header,True,False,Elliot Anderson,51.29,False
+m_1C0q2j,2025-12-22,Fulham,away,against,t_1c1ZPD,s_3dbq3a,FirstHalf,23,,79.89,31.41,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Raul Jiménez,34.53,False
+m_1C0q2j,2025-12-22,Fulham,away,for,t_0msSwp,s_33DwSV,FirstHalf,33,,73.02,33.85,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Douglas Luiz,22.74,False
+m_1C0q2j,2025-12-22,Fulham,away,against,t_1c1ZPD,s_3cW6PW,FirstHalf,37,,94.29,44.98,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Kevin,32.55,False
+m_1C0q2j,2025-12-22,Fulham,away,against,t_1c1ZPD,s_17ct8G,FirstHalf,38,,77.08,40.72,0.03,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Harry Wilson,35.98,False
+m_1C0q2j,2025-12-22,Fulham,away,against,t_1c1ZPD,s_2P0WPK,FirstHalf,38,,90.8,36.14,0.04,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Raul Jiménez,34.69,False
+m_1C0q2j,2025-12-22,Fulham,away,against,t_1c1ZPD,s_40Dxsh,FirstHalf,39,,89.7,35.83,0.09,0,Miss,False,RegularPlay,LeftFoot,True,False,Saša Lukić,39.29,False
+m_1C0q2j,2025-12-22,Fulham,away,for,t_0msSwp,s_0SRo5F,FirstHalf,40,,93.7,17.97,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Omari Hutchinson,31.25,False
+m_1C0q2j,2025-12-22,Fulham,away,against,t_1c1ZPD,s_2rX2I7,FirstHalf,42,,99.5,40.22,0.11,0,Miss,False,RegularPlay,Header,True,False,Raul Jiménez,40.05,False
+m_1C0q2j,2025-12-22,Fulham,away,against,t_1c1ZPD,s_3PJZ3x,FirstHalf,45,5,94,34,0.79,0.75,Goal,True,Penalty,RightFoot,True,True,Raul Jiménez,36.52,False
+m_1C0q2j,2025-12-22,Fulham,away,for,t_0msSwp,s_0UznZ8,SecondHalf,47,,98.54,42,0.16,0,Miss,False,RegularPlay,RightFoot,True,False,Igor Jesus,26.86,False
+m_1C0q2j,2025-12-22,Fulham,away,for,t_0msSwp,s_4RInzB,SecondHalf,49,,86.46,45.19,0.02,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Neco Williams,33.77,False
+m_1C0q2j,2025-12-22,Fulham,away,for,t_0msSwp,s_3GCnRU,SecondHalf,50,,95.93,42,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,43.3,False
+m_1C0q2j,2025-12-22,Fulham,away,for,t_0msSwp,s_2ydMAZ,SecondHalf,53,,83.95,46.87,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Callum Hudson-Odoi,34,False
+m_1C0q2j,2025-12-22,Fulham,away,for,t_0msSwp,s_497rNK,SecondHalf,62,,75.05,35.14,0.02,0.06,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Murillo,35.98,False
+m_1C0q2j,2025-12-22,Fulham,away,for,t_0msSwp,s_1vzX5f,SecondHalf,62,,74.83,22.81,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Morgan Gibbs-White,40.3,False
+m_1C0q2j,2025-12-22,Fulham,away,against,t_1c1ZPD,s_2FelgD,SecondHalf,72,,79.56,37.05,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Tom Cairney,28.2,False
+m_1C0q2j,2025-12-22,Fulham,away,against,t_1c1ZPD,s_3oi9NB,SecondHalf,84,,99.5,31.25,0.31,0,Miss,False,RegularPlay,Header,True,False,Raul Jiménez,44.07,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_233TzD,FirstHalf,10,,92,37.28,0.06,0,Miss,False,ThrowInSetPiece,RightFoot,True,False,Rayan Cherki,31.87,False
+m_0PY7HY,2025-12-27,Manchester City,home,for,t_0msSwp,s_3Kyjj9,FirstHalf,18,,93.8,28.79,0.03,0,AttemptSaved,False,RegularPlay,Header,True,False,Igor Jesus,31.18,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_3sB34R,FirstHalf,20,,92.9,37.71,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Erling Haaland,35.68,False
+m_0PY7HY,2025-12-27,Manchester City,home,for,t_0msSwp,s_0Bedgv,FirstHalf,26,,82.37,33.92,0.02,0,Miss,False,SetPiece,RightFoot,False,False,Nicolás Dominguez,31.1,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_07vkdF,FirstHalf,35,,84.51,42.06,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Phil Foden,34,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_13vRpB,FirstHalf,40,,86.46,33.01,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Rayan Cherki,34.99,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_2As1Oo,FirstHalf,40,,76.74,24.07,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Matheus Nunes,34.46,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_2mo9BF,FirstHalf,40,,90.5,36.29,0.1,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Phil Foden,33.08,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_2YxkJ1,SecondHalf,48,,96.7,41.48,0.41,0.39,Goal,True,RegularPlay,LeftFoot,True,True,Tijjani Reijnders,33.77,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_3uHWUc,SecondHalf,51,,97.18,23.44,0.09,0.56,AttemptSaved,False,FastBreak,RightFoot,True,True,Rayan Cherki,30.65,False
+m_0PY7HY,2025-12-27,Manchester City,home,for,t_0msSwp,s_3U3evW,SecondHalf,54,,97.67,30.95,0.3,0.27,Goal,True,RegularPlay,LeftFoot,True,True,Omari Hutchinson,34.15,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_1K9NX6,SecondHalf,56,,82.03,32.7,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Tijjani Reijnders,26.11,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_3uHWiH,SecondHalf,58,,79.33,37.78,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Phil Foden,33.16,False
+m_0PY7HY,2025-12-27,Manchester City,home,for,t_0msSwp,s_47zEV5,SecondHalf,62,,92.9,31.87,0.07,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Igor Jesus,32.47,False
+m_0PY7HY,2025-12-27,Manchester City,home,for,t_0msSwp,s_1F0cT4,SecondHalf,66,,81.47,39.97,0.04,0.31,AttemptSaved,False,RegularPlay,RightFoot,False,True,Neco Williams,30.95,False
+m_0PY7HY,2025-12-27,Manchester City,home,for,t_0msSwp,s_2cPjk6,SecondHalf,66,,99.59,20.43,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Nicolò Savona,39.46,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_1P3AGo,SecondHalf,72,,93.4,37.71,0.09,0,Miss,False,RegularPlay,LeftFoot,True,False,Erling Haaland,34.69,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_47SFwD,SecondHalf,73,,95.06,39.63,0.24,0.18,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Phil Foden,33.92,False
+m_0PY7HY,2025-12-27,Manchester City,home,for,t_0msSwp,s_0uVQFW,SecondHalf,76,,90.2,30.32,0.08,0,AttemptSaved,False,SetPiece,RightFoot,True,False,Nikola Milenković,33.85,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_4WksoM,SecondHalf,77,,74.94,41.54,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Nico González,26.4,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_1vn1PW,SecondHalf,83,,91.7,39.38,0.08,0.29,Goal,True,FromCorner,RightFoot,True,True,Rayan Cherki,36.9,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_2eJw6l,SecondHalf,90,1,100.07,20.5,0.04,0.04,AttemptSaved,False,RegularPlay,RightFoot,True,True,Sávio,33.7,False
+m_0PY7HY,2025-12-27,Manchester City,home,against,t_0UCNPX,s_267Gy1,SecondHalf,90,1,85.6,28.29,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Phil Foden,32.02,False
+m_12wEC8,2025-12-30,Everton,home,against,t_21IR9d,s_0JRDvJ,FirstHalf,2,,79.22,31.1,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,James Garner,42,False
+m_12wEC8,2025-12-30,Everton,home,against,t_21IR9d,s_1amzyu,FirstHalf,7,,97.57,32.78,0.09,0.12,AttemptSaved,False,FromCorner,Header,True,True,James Tarkowski,34.61,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_24LFBt,FirstHalf,15,,90.5,49.68,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Callum Hudson-Odoi,35.68,False
+m_12wEC8,2025-12-30,Everton,home,against,t_21IR9d,s_4Z7aun,FirstHalf,19,,94.87,24,0.11,0.15,Goal,True,RegularPlay,RightFoot,True,True,James Garner,35.6,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_0MKtJI,FirstHalf,23,,92,34.31,0.04,0,Miss,False,RegularPlay,Header,True,False,Igor Jesus,42.29,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_09SZRw,FirstHalf,23,,78.99,32.02,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Omari Hutchinson,35.22,False
+m_12wEC8,2025-12-30,Everton,home,against,t_21IR9d,s_0lAXir,FirstHalf,25,,83.84,40.05,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Dwight McNeil,33.16,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_0nzJ1S,FirstHalf,30,,100.64,40.89,0.13,0,Miss,False,RegularPlay,LeftFoot,True,False,Callum Hudson-Odoi,41.14,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_2KDMg7,FirstHalf,44,,75.62,23.44,0.03,0.11,AttemptSaved,False,FreeKick,LeftFoot,False,True,Oleksandr Zinchenko,32.17,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_42CYFx,FirstHalf,45,0,80.8,30.49,0.02,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Neco Williams,34.38,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_1pXoLy,SecondHalf,46,,94.96,35.6,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Igor Jesus,34.92,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_3EzJ7q,SecondHalf,46,,84.85,36.14,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Douglas Luiz,32.47,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_2yWk6R,SecondHalf,48,,84.17,28.79,0.03,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Morgan Gibbs-White,36.59,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_0FG3zE,SecondHalf,50,,80.35,35.98,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Douglas Luiz,21.9,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_0nPUmo,SecondHalf,55,,78.21,31.87,0.04,0.08,AttemptSaved,False,FromCorner,RightFoot,False,True,Douglas Luiz,33.01,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_1UJ7yo,SecondHalf,59,,93.3,31.56,0.1,0,Miss,False,RegularPlay,RightFoot,True,False,Igor Jesus,39.63,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_4Q0fJv,SecondHalf,66,,96.8,32.09,0.16,0,Miss,False,RegularPlay,Header,True,False,Morgan Gibbs-White,43.37,False
+m_12wEC8,2025-12-30,Everton,home,against,t_21IR9d,s_1koSTd,SecondHalf,68,,89.4,43.04,0.05,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Merlin Röhl,32.47,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_1Qmznm,SecondHalf,69,,97.09,25.71,0.07,0.04,AttemptSaved,False,RegularPlay,RightFoot,True,True,Taiwo Awoniyi,33.77,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_2922Y1,SecondHalf,71,,79.89,21.83,0.02,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Neco Williams,33.54,False
+m_12wEC8,2025-12-30,Everton,home,against,t_21IR9d,s_2V1zP6,SecondHalf,73,,84.51,44.42,0.02,0,Miss,False,SetPiece,LeftFoot,False,False,James Garner,47.01,False
+m_12wEC8,2025-12-30,Everton,home,against,t_21IR9d,s_3ZEZVk,SecondHalf,73,,100.83,30.42,0.27,0,Miss,False,FromCorner,Header,True,False,James Tarkowski,27.11,False
+m_12wEC8,2025-12-30,Everton,home,against,t_21IR9d,s_38xeAo,SecondHalf,74,,92.2,44.98,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jack Grealish,36.36,False
+m_12wEC8,2025-12-30,Everton,home,against,t_21IR9d,s_1ts8vt,SecondHalf,77,,91,44.49,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Dwight McNeil,32.4,False
+m_12wEC8,2025-12-30,Everton,home,against,t_21IR9d,s_3fkjNS,SecondHalf,77,,85.6,49.05,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,James Garner,25.13,False
+m_12wEC8,2025-12-30,Everton,home,against,t_21IR9d,s_1VGRRl,SecondHalf,79,,94.48,36.44,0.52,0.58,Goal,True,FastBreak,LeftFoot,True,True,Thierno Barry,31.41,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_1mHDGz,SecondHalf,83,,101.87,36.44,0.27,0.65,AttemptSaved,False,SetPiece,Header,True,True,Morgan Gibbs-White,35.37,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_3UtYvF,SecondHalf,84,,98.82,31.25,0.21,0,Miss,False,RegularPlay,RightFoot,True,False,Taiwo Awoniyi,29.21,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_4TX0wA,SecondHalf,86,,86.46,22.81,0.04,0.06,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Neco Williams,35.45,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_4arOpM,SecondHalf,86,,95.35,33.24,0.09,0,Miss,False,RegularPlay,Header,True,False,Morgan Gibbs-White,21.2,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_1m35NY,SecondHalf,87,,97.57,47.71,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Dilane Bakwa,29.13,False
+m_12wEC8,2025-12-30,Everton,home,for,t_0msSwp,s_12KYVH,SecondHalf,90,4,92.3,35.45,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Murillo,33.54,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,against,t_4RqKpo,s_3tNa0V,FirstHalf,2,,97.96,31.64,0.61,0.47,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ollie Watkins,34.61,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,against,t_4RqKpo,s_0lpaCQ,FirstHalf,8,,95.25,43.44,0.06,0,Miss,False,RegularPlay,LeftFoot,True,False,Ian Maatsen,5.97,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,against,t_4RqKpo,s_2QnUu4,FirstHalf,11,,87.86,35.75,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Emiliano Buendía,33.31,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,against,t_4RqKpo,s_2hP8OO,FirstHalf,17,,80.57,33.08,0.04,0,Miss,False,FromCorner,LeftFoot,False,False,Ian Maatsen,27.53,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,for,t_0msSwp,s_16WvlV,FirstHalf,21,,94.68,23.93,0.02,0,Miss,False,ThrowInSetPiece,Header,True,False,Igor Jesus,28.2,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,against,t_4RqKpo,s_21dX7r,FirstHalf,26,,92.9,36.97,0.1,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Morgan Rogers,33.62,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,for,t_0msSwp,s_3j8K5s,FirstHalf,30,,89.5,24.84,0.03,0.34,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Omari Hutchinson,36.52,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,for,t_0msSwp,s_4JoQVC,FirstHalf,31,,89.6,45.82,0.01,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Neco Williams,32.4,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,against,t_4RqKpo,s_0qj0FQ,FirstHalf,45,1,82.94,42.29,0.04,0.1,Goal,True,RegularPlay,RightFoot,False,True,Ollie Watkins,35.14,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,against,t_4RqKpo,s_0joTs6,SecondHalf,49,,93.2,29.88,0.08,0.16,Goal,True,RegularPlay,LeftFoot,True,True,John McGinn,34.76,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,for,t_0msSwp,s_2WXH3D,SecondHalf,51,,86.46,50.87,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Nicolás Dominguez,35.14,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,for,t_0msSwp,s_2OcVUl,SecondHalf,51,,87.53,10.36,0.01,0,Miss,False,RegularPlay,LeftFoot,False,False,Dilane Bakwa,40.3,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,for,t_0msSwp,s_4RJ5JA,SecondHalf,54,,100.73,28.29,0.21,0,Miss,False,RegularPlay,Header,True,False,Dilane Bakwa,27.95,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,against,t_4RqKpo,s_0lPGsb,SecondHalf,57,,86.78,25.71,0.1,0,Miss,False,FreeKick,RightFoot,False,False,Emiliano Buendía,29.8,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,for,t_0msSwp,s_14l26A,SecondHalf,61,,96.51,24.28,0.4,0.89,Goal,True,RegularPlay,RightFoot,True,True,Morgan Gibbs-White,37.2,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,for,t_0msSwp,s_47LLiC,SecondHalf,64,,74.49,30.29,0.01,0.03,AttemptSaved,False,RegularPlay,RightFoot,False,True,Ola Aina,34.23,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,against,t_4RqKpo,s_0Pydku,SecondHalf,66,,91.1,40.05,0.09,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Morgan Rogers,30.65,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,against,t_4RqKpo,s_0WYy8m,SecondHalf,70,,85.06,44,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Jadon Sancho,32.47,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,against,t_4RqKpo,s_1XdEw6,SecondHalf,73,,74.26,36.21,0.46,0.88,Goal,True,FastBreak,LeftFoot,False,True,John McGinn,36.14,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,for,t_0msSwp,s_1FxxHE,SecondHalf,78,,87.96,36.97,0.1,0.33,AttemptSaved,False,RegularPlay,RightFoot,False,True,Morgan Gibbs-White,32.02,False
+m_2Jf8Sg,2026-01-03,Aston Villa,away,for,t_0msSwp,s_3LvXaA,SecondHalf,90,7,95.64,20.29,0.09,0.08,AttemptSaved,False,RegularPlay,RightFoot,True,True,Arnaud Kalimuendo-Muinga,32.02,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_2UfRCN,FirstHalf,2,,92.9,47.15,0.05,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Valentín Castellanos,34.99,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_1KyMkn,FirstHalf,6,,83.05,43.3,0.03,0.01,AttemptSaved,False,IndividualPlay,RightFoot,False,True,Crysencio Summerville,34.31,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_1mAb0l,FirstHalf,10,,80.46,48.13,0.02,0.37,AttemptSaved,False,RegularPlay,RightFoot,False,True,Neco Williams,31.25,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_4Mcus5,FirstHalf,11,,92.7,44.14,0.03,0,Miss,False,FromCorner,RightFoot,True,False,Neco Williams,42.29,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_0msSwp,s_3IUzJj,FirstHalf,13,,102.82,36.129999999999995,0,,OwnGoal,True,FromCorner,Header,True,True,Murillo,35.07,True
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_4RoFP7,FirstHalf,19,,91.9,26.52,0.1,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Tomás Souček,32.93,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_2UPzvq,FirstHalf,22,,81.81,43.86,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Callum Hudson-Odoi,42.58,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_2TUert,FirstHalf,24,,101.21,20.15,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Igor Jesus,34.76,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_3bP3Cb,FirstHalf,27,,82.03,33.62,0.04,0,Miss,False,FromCorner,LeftFoot,False,False,Mateus Fernandes,27.78,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_2kvw8r,FirstHalf,28,,94.77,37.05,0.15,0,Miss,False,RegularPlay,RightFoot,True,False,Valentín Castellanos,11.81,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_2cK1ef,FirstHalf,42,,94.68,27.78,0.09,0,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,False,Jarrod Bowen,33.24,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_0Q3G9z,FirstHalf,42,,85.92,46.87,0.03,0,Post,False,RegularPlay,RightFoot,False,False,Callum Hudson-Odoi,30.95,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_1yA4t2,FirstHalf,44,,101.4,47.01,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Ola Aina,32.63,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_217TO9,SecondHalf,48,,87.86,43.44,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Jarrod Bowen,35.45,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_1BJpSB,SecondHalf,49,,95.54,43.44,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Nicolás Dominguez,24.35,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_0fUa8I,SecondHalf,55,,101.02,40.22,0.07,0.68,Goal,True,FromCorner,Header,True,True,Nicolás Dominguez,30.8,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_3aRcjI,SecondHalf,58,,86.46,31.41,0.07,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Nicolás Dominguez,33.39,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_4FZtOb,SecondHalf,58,,98.44,35.75,0.13,0.19,AttemptSaved,False,ThrowInSetPiece,Header,True,True,Murillo,35.22,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_291Sfz,SecondHalf,68,,95.45,19.09,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jarrod Bowen,32.17,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_3NHpvx,SecondHalf,70,,86.89,34.38,0.03,0,AttemptSaved,False,ThrowInSetPiece,Header,False,False,Nicolás Dominguez,34.46,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_2vF8DM,SecondHalf,71,,92.9,23.16,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Pablo,39.04,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_3k8viD,SecondHalf,73,,85.6,37.71,0.09,0.25,AttemptSaved,False,RegularPlay,RightFoot,False,True,Nicolás Dominguez,32.4,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_1gHTXl,SecondHalf,75,,100.35,30.33,0.13,0,Miss,False,FromCorner,Header,True,False,Tomás Souček,33.01,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_4SJvsn,SecondHalf,76,,100.92,20.71,0.03,0.08,AttemptSaved,False,RegularPlay,RightFoot,True,True,Kyle Walker-Peters,35.37,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_2x1p67,SecondHalf,76,,101.97,28.71,0.21,0.28,AttemptSaved,False,RegularPlay,RightFoot,True,True,Valentín Castellanos,33.62,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_1oSOV7,SecondHalf,81,,97.18,21.27,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jarrod Bowen,33.85,False
+m_3NHKr9,2026-01-06,West Ham United,away,against,t_4LT5Yy,s_1JQQqg,SecondHalf,82,,95.45,20.71,0.02,0,Miss,False,FromCorner,LeftFoot,True,False,Jarrod Bowen,26.86,False
+m_3NHKr9,2026-01-06,West Ham United,away,for,t_0msSwp,s_1cD62F,SecondHalf,89,,94,34,0.79,0.78,Goal,True,Penalty,RightFoot,True,True,Morgan Gibbs-White,34.92,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_0a591x,FirstHalf,8,,99.78,36.9,0.16,0,AttemptSaved,False,RegularPlay,Header,True,False,Gabriel Martinelli,34.61,False
+m_3mBN1T,2026-01-17,Arsenal,home,for,t_0msSwp,s_0MP44m,FirstHalf,12,,95.35,35.3,0.18,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Nicolás Dominguez,34.76,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_0zgwfs,FirstHalf,17,,101.4,26.57,0.07,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Gabriel Martinelli,33.7,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_2ZSsLK,FirstHalf,19,,101.4,30.27,0.13,0,AttemptSaved,False,FromCorner,Header,True,False,Gabriel Martinelli,33.47,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_1e5clY,FirstHalf,20,,94.58,19.52,0.03,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Noni Madueke,34.15,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_2287g8,FirstHalf,21,,90.2,25.42,0.06,0,Miss,False,FastBreak,LeftFoot,True,False,Ben White,38.45,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_0JRy38,FirstHalf,29,,90.1,23.44,0.03,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Noni Madueke,34.92,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_4N1t5v,FirstHalf,29,,102.44,40.39,0.22,0,Miss,False,FromCorner,LeftFoot,True,False,Gabriel Martinelli,29.97,False
+m_3mBN1T,2026-01-17,Arsenal,home,for,t_0msSwp,s_43xrnG,FirstHalf,39,,87,43.3,0.01,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Callum Hudson-Odoi,34.08,False
+m_3mBN1T,2026-01-17,Arsenal,home,for,t_0msSwp,s_1vu3uk,FirstHalf,39,,80.35,21.13,0.01,0,Miss,False,SetPiece,LeftFoot,False,False,Ola Aina,19.16,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_4M06cv,FirstHalf,41,,86.57,32.02,0.1,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Viktor Gyökeres,36.67,False
+m_3mBN1T,2026-01-17,Arsenal,home,for,t_0msSwp,s_3FmS0d,SecondHalf,56,,86.67,35.75,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Morgan Gibbs-White,22.39,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_1Dwuqb,SecondHalf,59,,91.1,34.31,0.12,0.16,AttemptSaved,False,RegularPlay,RightFoot,True,True,Declan Rice,32.78,False
+m_3mBN1T,2026-01-17,Arsenal,home,for,t_0msSwp,s_0ECmRE,SecondHalf,61,,86.14,42.18,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Nicolás Dominguez,36.14,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_2VstcP,SecondHalf,65,,97.09,31.64,0.13,0.43,AttemptSaved,False,RegularPlay,Header,True,True,Bukayo Saka,36.21,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_1g3ocz,SecondHalf,70,,103.1,32.17,0.51,0.26,AttemptSaved,False,SetPiece,RightFoot,True,True,Gabriel Jesus,33.62,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_1osiRS,SecondHalf,70,,99.02,33.85,0.14,0,AttemptSaved,False,FromCorner,Header,True,False,Gabriel,34.53,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_4XXKPq,SecondHalf,72,,97.67,31.56,0.21,0,Miss,False,SetPiece,Header,True,False,Mikel Merino,28.37,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_06NRJI,SecondHalf,82,,101.21,28.71,0.09,0,AttemptSaved,False,FromCorner,Header,True,False,William Saliba,32.4,False
+m_3mBN1T,2026-01-17,Arsenal,home,for,t_0msSwp,s_0Pk33h,SecondHalf,87,,86.57,41.83,0.07,0,Miss,False,RegularPlay,RightFoot,False,False,Morgan Gibbs-White,23.3,False
+m_3mBN1T,2026-01-17,Arsenal,home,against,t_1gkhxH,s_4fl05x,SecondHalf,90,2,97.67,36.14,0.1,0,Miss,False,RegularPlay,Header,True,False,Jurriën Timber,45.4,False
+m_10Vh2L,2026-01-25,Brentford,away,against,t_2ihyjC,s_2i01Pc,FirstHalf,2,,98.54,34.69,0.38,0,Miss,False,RegularPlay,RightFoot,True,False,Igor Thiago,28.54,False
+m_10Vh2L,2026-01-25,Brentford,away,for,t_0msSwp,s_1XZVO2,FirstHalf,7,,96.89,29.88,0.13,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Igor Jesus,34.38,False
+m_10Vh2L,2026-01-25,Brentford,away,for,t_0msSwp,s_0vuRZP,FirstHalf,9,,82.82,36.29,0.01,0,Miss,False,SetPiece,Header,False,False,Nicolás Dominguez,32.17,False
+m_10Vh2L,2026-01-25,Brentford,away,for,t_0msSwp,s_30BN2j,FirstHalf,12,,101.11,23.44,0.04,0.08,Goal,True,RegularPlay,RightFoot,True,True,Igor Jesus,35.37,False
+m_10Vh2L,2026-01-25,Brentford,away,for,t_0msSwp,s_3cA97j,FirstHalf,19,,79.89,34.69,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Elliot Anderson,34.69,False
+m_10Vh2L,2026-01-25,Brentford,away,for,t_0msSwp,s_0fRSlD,FirstHalf,19,,89.9,33.31,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Ibrahim Sangaré,28.54,False
+m_10Vh2L,2026-01-25,Brentford,away,for,t_0msSwp,s_1Izquk,FirstHalf,39,,92.4,30.49,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Igor Jesus,36.75,False
+m_10Vh2L,2026-01-25,Brentford,away,against,t_2ihyjC,s_1Yaalk,FirstHalf,40,,91.3,39.04,0.65,0.36,AttemptSaved,False,FastBreak,LeftFoot,True,True,Dango Ouattara,34.46,False
+m_10Vh2L,2026-01-25,Brentford,away,against,t_2ihyjC,s_4Zw9th,FirstHalf,40,,86.03,40.81,0.07,0,AttemptSaved,False,FastBreak,LeftFoot,False,False,Vitaly Janelt,34.92,False
+m_10Vh2L,2026-01-25,Brentford,away,against,t_2ihyjC,s_3oLfRr,FirstHalf,45,8,100.35,40.55,0.06,0,Miss,False,ThrowInSetPiece,Header,True,False,Sepp van den Berg,38.37,False
+m_10Vh2L,2026-01-25,Brentford,away,against,t_2ihyjC,s_3YNsvK,SecondHalf,49,,99.78,25.82,0.04,0,AttemptSaved,False,FromCorner,Header,True,False,Dango Ouattara,37.36,False
+m_10Vh2L,2026-01-25,Brentford,away,against,t_2ihyjC,s_1oTPbG,SecondHalf,50,,97.28,32.4,0.13,0,Miss,False,FromCorner,RightFoot,True,False,Yehor Yarmoliuk,42.06,False
+m_10Vh2L,2026-01-25,Brentford,away,against,t_2ihyjC,s_1SNxAV,SecondHalf,56,,95.54,40.97,0.03,0,AttemptSaved,False,ThrowInSetPiece,Header,True,False,Kevin Schade,35.75,False
+m_10Vh2L,2026-01-25,Brentford,away,against,t_2ihyjC,s_2DQZnf,SecondHalf,76,,95.93,44.77,0.06,0,Miss,False,SetPiece,RightFoot,True,False,Igor Thiago,38.87,False
+m_10Vh2L,2026-01-25,Brentford,away,for,t_0msSwp,s_4Jd9OL,SecondHalf,79,,101.21,27.61,0.13,0.51,Goal,True,FastBreak,RightFoot,True,True,Taiwo Awoniyi,34.76,False
+m_10Vh2L,2026-01-25,Brentford,away,against,t_2ihyjC,s_48QOlh,SecondHalf,85,,98.54,35.75,0.25,0,Miss,False,SetPiece,Header,True,False,Dango Ouattara,30.28,False
+m_10Vh2L,2026-01-25,Brentford,away,against,t_2ihyjC,s_3n21Tn,SecondHalf,90,3,101.21,29.13,0.14,0,Miss,False,FromCorner,Header,True,False,Kevin Schade,34.23,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_3gUu5K,FirstHalf,3,,89.7,35.75,0.16,0,AttemptSaved,False,FastBreak,LeftFoot,True,False,Will Hughes,35.83,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_3mWA7a,FirstHalf,3,,85.6,35.14,0.08,0.07,AttemptSaved,False,FastBreak,RightFoot,False,True,Jefferson Lerma,35.37,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,for,t_0msSwp,s_1kihIS,FirstHalf,5,,95.74,37.95,0.21,0.91,Goal,True,ThrowInSetPiece,RightFoot,True,True,Morgan Gibbs-White,37.2,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_1MM1b5,FirstHalf,10,,96.51,35.37,0.05,0,Miss,False,FromCorner,Header,True,False,Maxence Lacroix,32.17,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_0awWMj,FirstHalf,13,,94,22.81,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Daniel Muñoz,32.17,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,for,t_0msSwp,s_4WnZZa,FirstHalf,23,,96.03,21.55,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Igor Jesus,32.02,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_3nXVXZ,FirstHalf,27,,83.16,32.02,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Ismaïla Sarr,30.26,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_3kus9R,FirstHalf,37,,98.63,30.57,0.35,0,Miss,False,RegularPlay,RightFoot,True,False,Ismaïla Sarr,45.75,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_1NvQlK,FirstHalf,45,0,100.16,39.55,0.09,0,AttemptSaved,False,FromCorner,Header,True,True,Jefferson Lerma,31.33,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_0E7pvT,FirstHalf,45,2,94,34,0.79,0.75,Goal,True,Penalty,RightFoot,True,True,Ismaïla Sarr,34.99,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_4JTVjH,FirstHalf,45,5,92.9,31.25,0.03,0,Miss,False,RegularPlay,Header,True,False,Brennan Johnson,52.69,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_0y6Y30,FirstHalf,45,6,85.92,33.31,0.04,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Will Hughes,34.84,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_4aNTXU,SecondHalf,49,,90.9,26,0.08,0,Miss,False,RegularPlay,LeftFoot,True,False,Will Hughes,55.87,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,for,t_0msSwp,s_1Nxxd8,SecondHalf,56,,80.46,29.72,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Igor Jesus,40.05,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,for,t_0msSwp,s_1Ooow0,SecondHalf,58,,78.32,48.06,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Ryan Yates,40.47,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_16MfYC,SecondHalf,62,,94.39,32.47,0.08,0,Miss,False,ThrowInSetPiece,Header,True,False,Brennan Johnson,42.76,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,for,t_0msSwp,s_2h4EMf,SecondHalf,66,,96.61,31.25,0.06,0,Miss,False,FromCorner,Header,True,False,Morgan Gibbs-White,40.89,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,for,t_0msSwp,s_4Ee2rV,SecondHalf,69,,101.02,21.55,0.05,0,Miss,False,FastBreak,RightFoot,True,False,Ola Aina,28.96,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_24EQoX,SecondHalf,71,,79.33,45.61,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Christantus Uche,42.35,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,for,t_0msSwp,s_1Vbtma,SecondHalf,82,,93.8,49.33,0.02,0,Miss,False,RegularPlay,RightFoot,True,False,Dan Ndoye,39.21,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,against,t_4bz4EP,s_0OyN0h,SecondHalf,88,,74.71,22.6,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Will Hughes,34.31,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,for,t_0msSwp,s_4U32ya,SecondHalf,90,0,86.46,45.61,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Morgan Gibbs-White,34.76,False
+m_2FcCqs,2026-02-01,Crystal Palace,home,for,t_0msSwp,s_4KqPO2,SecondHalf,90,0,91.8,34.46,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Elliot Anderson,30.72,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_3R7Ols,FirstHalf,3,,97.38,39.55,0.17,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Brenden Aaronson,35.14,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_46rCHD,FirstHalf,3,,96.03,29.21,0.03,0,AttemptSaved,False,FromCorner,Header,True,False,Joe Rodon,31.48,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_2Ycs3Z,FirstHalf,10,,96.03,45.05,0.11,0.16,AttemptSaved,False,FastBreak,RightFoot,True,True,Callum Hudson-Odoi,35.75,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_08DXa0,FirstHalf,11,,94.19,23.16,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Nicolás Dominguez,32.86,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_0ARvNr,FirstHalf,11,,97.47,25.36,0.15,0.44,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Nicolás Dominguez,35.98,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_0qBXTs,FirstHalf,13,,94.1,36.29,0.02,0.01,AttemptSaved,False,FromCorner,Header,True,True,Igor Jesus,34.46,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_49ZnHm,FirstHalf,21,,97.09,37.05,0.07,0,Miss,False,ThrowInSetPiece,Header,True,False,Igor Jesus,38.79,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_3ml5Kp,FirstHalf,24,,98.34,30.65,0.09,0,Post,False,FromCorner,Header,True,False,Dominic Calvert-Lewin,33.85,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_1t4FKs,FirstHalf,24,,101.59,38.45,0.26,0,Miss,False,FromCorner,LeftFoot,True,False,Noah Okafor,35.83,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_1NUQwo,FirstHalf,26,,96.41,37.72,0.64,0.94,Goal,True,RegularPlay,LeftFoot,True,True,Jayden Bogle,36.75,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_0q3qnj,FirstHalf,30,,97.86,23.16,0.1,0.15,AttemptSaved,False,RegularPlay,RightFoot,True,True,James Justin,32.25,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_38kHK7,FirstHalf,30,,98.44,33.62,0.64,0.99,Goal,True,RegularPlay,RightFoot,True,True,Noah Okafor,36.9,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_0hpcwh,FirstHalf,39,,79.89,33.62,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Ibrahim Sangaré,33.92,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_46Hj8l,FirstHalf,40,,83.84,30.34,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Ibrahim Sangaré,0.2,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_3Mh56A,FirstHalf,42,,80.35,24.21,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Morgan Gibbs-White,32.93,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_48E4Nn,FirstHalf,44,,85.49,30.33,0.06,0.55,AttemptSaved,False,RegularPlay,RightFoot,False,True,Morgan Gibbs-White,31.25,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_4DJgx8,SecondHalf,49,,90,33.08,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Noah Okafor,34,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_3sI75b,SecondHalf,49,,89.2,19.16,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Ilia Gruev,35.07,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_2EqGQ9,SecondHalf,49,,98.63,31.48,0.38,0.88,Goal,True,RegularPlay,OtherBodyParts,True,True,Dominic Calvert-Lewin,30.87,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_17smR4,SecondHalf,63,,94.68,34.23,0.04,0,Miss,False,SetPiece,Header,True,False,James Justin,41.71,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_2b7NbZ,SecondHalf,66,,101.59,29.55,0.11,0,AttemptSaved,False,FromCorner,Header,True,False,Pascal Struijk,32.93,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_4K7q4b,SecondHalf,66,,86.89,32.7,0.04,0,AttemptSaved,False,FromCorner,LeftFoot,False,False,Brenden Aaronson,33.92,False
+m_1C6ALs,2026-02-06,Leeds United,away,against,t_19Nr9K,s_3ezJA6,SecondHalf,66,,101.59,33.92,0.24,0.21,AttemptSaved,False,FromCorner,Header,True,True,Ilia Gruev,33.92,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_2nnvbx,SecondHalf,73,,88.29,47.43,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Ryan Yates,33.47,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_4UOJnD,SecondHalf,75,,89.6,34.92,0.07,0,Miss,False,FromCorner,LeftFoot,True,False,Dan Ndoye,35.37,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_0zxwlr,SecondHalf,78,,99.97,33.85,0.43,0,Miss,False,RegularPlay,Header,True,False,Morato,29.13,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_0lkDcN,SecondHalf,86,,98.54,33.08,0.16,0.24,Goal,True,RegularPlay,Header,True,True,Lorenzo Lucca,33.01,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_0NWG2Q,SecondHalf,89,,82.15,24.63,0.03,0,Miss,False,FromCorner,RightFoot,False,False,Ola Aina,33.92,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_3yWhCO,SecondHalf,90,7,85.17,24.96,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Ola Aina,25.13,False
+m_1C6ALs,2026-02-06,Leeds United,away,for,t_0msSwp,s_0teJVK,SecondHalf,90,9,89.5,37.05,0.05,0.08,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ibrahim Sangaré,33.31,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_3eX606,FirstHalf,2,,93.5,37.51,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Callum Hudson-Odoi,34.61,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_0kBjzh,FirstHalf,3,,78.99,37.36,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Neco Williams,33.39,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_33wq45,FirstHalf,7,,93.4,44.77,0.05,0,Miss,False,RegularPlay,RightFoot,True,False,Callum Hudson-Odoi,23.65,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_1brauM,FirstHalf,10,,76.52,25.48,0.02,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Morgan Gibbs-White,33.08,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_0UGvBD,FirstHalf,12,,84.06,47.29,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Morgan Gibbs-White,34.92,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_3dkLLJ,FirstHalf,13,,79.11,28.45,0.01,0,Miss,False,FromCorner,RightFoot,False,False,Elliot Anderson,25.13,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_4Kj8S9,FirstHalf,14,,101.3,38.28,0.24,0,Miss,False,RegularPlay,Header,True,False,Morgan Gibbs-White,38.45,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_2CcTvF,FirstHalf,18,,94.77,40.97,0.03,0.28,AttemptSaved,False,RegularPlay,Header,True,True,Neco Williams,36.59,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_2ouqOf,FirstHalf,20,,98.05,30.32,0.09,0.28,AttemptSaved,False,RegularPlay,Header,True,True,Elliot Anderson,34.61,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_3kYRjo,FirstHalf,23,,81.13,46.31,0.05,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Elliot Anderson,34.15,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,against,t_18kSmS,s_1eQ8sn,FirstHalf,26,,81.7,29.21,0.04,0,Miss,False,FastBreak,RightFoot,False,False,Angel Gomes,22.04,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_4caCRq,FirstHalf,27,,97.38,36.14,0.09,0,Miss,False,RegularPlay,Header,True,False,Lorenzo Lucca,45.75,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_1gCtJy,FirstHalf,31,,94.1,30.65,0.47,0,Miss,False,FastBreak,RightFoot,True,False,Lorenzo Lucca,29.13,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_36JmYh,FirstHalf,33,,86.89,36.9,0.09,0,Miss,False,RegularPlay,LeftFoot,False,False,Omari Hutchinson,31.64,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_0BMmu0,FirstHalf,36,,80.91,40.05,0.03,0.16,AttemptSaved,False,RegularPlay,RightFoot,False,True,Neco Williams,31.56,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_1k0pol,FirstHalf,39,,83.95,23.02,0.05,0.07,AttemptSaved,False,RegularPlay,RightFoot,False,True,Elliot Anderson,31.64,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,against,t_18kSmS,s_19qTVY,FirstHalf,44,,97.76,34.31,0.12,0,Miss,False,RegularPlay,Header,True,False,Tolu Arokodare,43.16,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_0KZhx8,FirstHalf,45,0,92.7,47.29,0.05,0.09,AttemptSaved,False,FastBreak,RightFoot,True,True,Callum Hudson-Odoi,32.7,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_3d4QCJ,SecondHalf,52,,98.44,25.53,0.02,0,Miss,False,SetPiece,Header,True,False,Morato,41.06,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_3BL2cB,SecondHalf,54,,94.77,46.73,0.08,0.05,AttemptSaved,False,FastBreak,RightFoot,True,True,Callum Hudson-Odoi,34.92,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_4eaURn,SecondHalf,55,,75.16,37.2,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Neco Williams,34.99,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,against,t_18kSmS,s_1Ihic6,SecondHalf,59,,90.8,19.09,0.02,0.04,AttemptSaved,False,RegularPlay,RightFoot,True,True,Mateus Mané,32.32,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_3ZA3Tk,SecondHalf,61,,85.49,45.05,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Neco Williams,32.86,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_2Es7mq,SecondHalf,61,,95.45,19.45,0.04,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,27.11,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,against,t_18kSmS,s_3eJibR,SecondHalf,62,,78.21,24.84,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Mateus Mané,26.29,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_25OFOF,SecondHalf,63,,84.17,41.83,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Neco Williams,33.16,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_4dsSNn,SecondHalf,68,,81.81,42.06,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Elliot Anderson,34.53,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,against,t_18kSmS,s_3cboJa,SecondHalf,70,,75.84,37.67,0.02,0.01,AttemptSaved,False,RegularPlay,RightFoot,False,True,Angel Gomes,34,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_20BEp4,SecondHalf,71,,76.4,26.17,0.03,0,Miss,False,FastBreak,RightFoot,False,False,Dan Ndoye,42.35,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_260r9T,SecondHalf,74,,97.47,42.06,0.07,0.06,AttemptSaved,False,RegularPlay,Header,True,True,Dan Ndoye,34.76,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_0RDPM1,SecondHalf,77,,96.32,31.1,0.08,0,Miss,False,FromCorner,Header,True,False,Morgan Gibbs-White,49.05,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_2FzF5C,SecondHalf,77,,101.59,33.92,0.34,0.53,AttemptSaved,False,FromCorner,RightFoot,True,True,Morato,32.78,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_3O8fpI,SecondHalf,77,,73.36,29.46,0.01,0,Miss,False,FromCorner,LeftFoot,False,False,Ola Aina,25.3,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_0F6XiF,SecondHalf,77,,101.68,35.45,0.33,0.5,AttemptSaved,False,FromCorner,LeftFoot,True,True,Igor Jesus,36.75,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_4KuKOT,SecondHalf,79,,86.14,48.55,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Neco Williams,29.97,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_2f5pWf,SecondHalf,80,,74.04,29.13,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Nikola Milenković,44.7,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_0xygbq,SecondHalf,90,0,87.1,25.48,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Dan Ndoye,19.3,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_0SlNua,SecondHalf,90,1,97.18,30.22,0.06,0,Miss,False,RegularPlay,Header,True,False,Ola Aina,28.71,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_2L0lGn,SecondHalf,90,2,81.13,33.77,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Elliot Anderson,36.59,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,for,t_0msSwp,s_1Cjgr0,SecondHalf,90,2,83.27,36.9,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Elliot Anderson,23.79,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,against,t_18kSmS,s_0c3gsE,SecondHalf,90,2,92.5,44.7,0.14,0.06,AttemptSaved,False,FastBreak,LeftFoot,True,True,Mateus Mané,34.31,False
+m_1YmYH8,2026-02-11,Wolverhampton Wanderers,home,against,t_18kSmS,s_1YCE1O,SecondHalf,90,2,90.1,43.3,0.07,0,Miss,False,FastBreak,LeftFoot,True,False,Jean-Ricner Bellegarde,43.51,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_23jR4K,FirstHalf,3,,97.76,37.68,0.44,0.63,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Callum Hudson-Odoi,35.75,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_3wjePn,FirstHalf,10,,84.17,46.31,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Elliot Anderson,39.63,False
+m_24uci8,2026-02-22,Liverpool,home,against,t_0BrMnM,s_0VKzxx,FirstHalf,14,,94.1,27.95,0.04,0,Miss,False,SetPiece,Header,True,False,Hugo Ekitike,36.14,False
+m_24uci8,2026-02-22,Liverpool,home,against,t_0BrMnM,s_2vAGWQ,FirstHalf,14,,80.35,42,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Cody Gakpo,34.15,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_3c1KQ4,FirstHalf,17,,73.02,36.59,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Murillo,34.53,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_1JQ9lw,FirstHalf,19,,82.48,36.9,0.08,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Murillo,34.61,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_3phJUO,FirstHalf,21,,81.02,22.88,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Elliot Anderson,34.15,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_2PU0nP,FirstHalf,22,,96.7,20.78,0.03,0.03,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Omari Hutchinson,33.7,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_2mpEeC,FirstHalf,23,,83.5,45.4,0.01,0,Miss,False,ThrowInSetPiece,LeftFoot,False,False,Neco Williams,42.58,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_3fVuyD,FirstHalf,31,,77.98,34.76,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Igor Jesus,31.87,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_0BPtsf,FirstHalf,42,,89.9,35.45,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,34.99,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_2eEoaF,FirstHalf,43,,85.92,32.25,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Elliot Anderson,33.92,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_3ZRJd9,FirstHalf,45,0,92.8,49.96,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Elliot Anderson,31.48,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_1ZyhnC,FirstHalf,45,3,80.01,22.25,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Nikola Milenković,35.6,False
+m_24uci8,2026-02-22,Liverpool,home,against,t_0BrMnM,s_4HKLlh,SecondHalf,47,,102.16,39.55,0.11,0,AttemptSaved,False,FromCorner,Header,True,False,Hugo Ekitike,36.06,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_2f4azU,SecondHalf,49,,97.09,37.43,0.05,0,Miss,False,FromCorner,Header,True,False,Nikola Milenković,41.06,False
+m_24uci8,2026-02-22,Liverpool,home,against,t_0BrMnM,s_37wUvw,SecondHalf,52,,86.46,20.57,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Alexis Mac Allister,35.07,False
+m_24uci8,2026-02-22,Liverpool,home,against,t_0BrMnM,s_0J7KlR,SecondHalf,52,,94.68,23.16,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Curtis Jones,34.31,False
+m_24uci8,2026-02-22,Liverpool,home,against,t_0BrMnM,s_1UGE9c,SecondHalf,54,,101.59,31.41,0.26,0.56,AttemptSaved,False,RegularPlay,RightFoot,True,True,Curtis Jones,34.53,False
+m_24uci8,2026-02-22,Liverpool,home,against,t_0BrMnM,s_1F5J4V,SecondHalf,62,,91.6,32.25,0.02,0,Miss,False,SetPiece,Header,True,False,Alexis Mac Allister,43.72,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_1fJa92,SecondHalf,71,,86.25,44.42,0.05,0,Miss,False,FastBreak,LeftFoot,False,False,Dilane Bakwa,22.46,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_1wc9Bq,SecondHalf,86,,92.7,29.88,0.19,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,31.79,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_2QhfF1,SecondHalf,86,,87.21,33.31,0.04,0,Miss,False,RegularPlay,RightFoot,False,False,Ibrahim Sangaré,41.48,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_0bVdXZ,SecondHalf,88,,95.35,45.68,0.05,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Dan Ndoye,33.24,False
+m_24uci8,2026-02-22,Liverpool,home,against,t_0BrMnM,s_24jqOM,SecondHalf,89,,101.3,34.53,0.56,0.8,AttemptSaved,False,RegularPlay,Header,True,True,Hugo Ekitike,35.45,False
+m_24uci8,2026-02-22,Liverpool,home,for,t_0msSwp,s_2Q4Yr9,SecondHalf,90,5,76.07,46.17,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Ibrahim Sangaré,39.8,False
+m_24uci8,2026-02-22,Liverpool,home,against,t_0BrMnM,s_3SIOSr,SecondHalf,90,7,100.16,38.28,0.13,0.24,AttemptSaved,False,ThrowInSetPiece,Header,True,True,Virgil van Dijk,33.47,False
+m_24uci8,2026-02-22,Liverpool,home,against,t_0BrMnM,s_3cZYuZ,SecondHalf,90,7,101.02,33.31,0.59,0.26,Goal,True,ThrowInSetPiece,RightFoot,True,True,Alexis Mac Allister,34.08,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_38YMsl,FirstHalf,2,,92.5,16.01,0.02,0.02,AttemptSaved,False,FromCorner,LeftFoot,True,True,Omari Hutchinson,34.23,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_2b09Yz,FirstHalf,3,,87.64,45.54,0.03,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Kaoru Mitoma,34.38,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_2QVWSS,FirstHalf,6,,92.8,15.66,0.03,0.1,Goal,True,RegularPlay,RightFoot,True,True,Diego Gómez,36.97,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_0jt4YL,FirstHalf,13,,81.36,35.75,0.04,0.23,Goal,True,RegularPlay,RightFoot,False,True,Morgan Gibbs-White,32.09,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_29C7uX,FirstHalf,15,,97.09,29.13,0.23,0.65,Goal,True,RegularPlay,RightFoot,True,True,Danny Welbeck,35.98,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_19jxsI,FirstHalf,18,,95.93,29.38,0.5,0.25,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Kaoru Mitoma,33.39,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_3e3Uft,FirstHalf,25,,85.82,30.95,0.1,0.05,AttemptSaved,False,RegularPlay,RightFoot,False,True,Mats Wieffer,34,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_1sQbBG,FirstHalf,26,,77.87,33.77,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Danny Welbeck,39.04,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_4GWuYi,FirstHalf,35,,89.3,33.85,0.08,0,Miss,False,RegularPlay,RightFoot,True,False,Jack Hinshelwood,21.55,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_45WED1,FirstHalf,37,,94.1,32.25,0.04,0.05,AttemptSaved,False,RegularPlay,Header,True,True,Jack Hinshelwood,32.93,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_10a8Hl,FirstHalf,42,,96.89,49.05,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Callum Hudson-Odoi,35.14,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_2mNKpV,FirstHalf,45,1,82.82,35.68,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Igor Jesus,33.31,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_3Y6CpN,SecondHalf,48,,91.3,32.7,0.12,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Danny Welbeck,34,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_05x3DZ,SecondHalf,49,,91,46.73,0.01,0,Miss,False,FromCorner,RightFoot,True,False,Kaoru Mitoma,39.46,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_0OPSJo,SecondHalf,53,,84.85,50.8,0.02,0.11,AttemptSaved,False,SetPiece,RightFoot,False,True,Pascal Groß,36.59,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_4ZXpkD,SecondHalf,55,,78.66,38.54,0.01,0,Miss,False,FromCorner,RightFoot,False,False,Ferdi Kadıoğlu,51.5,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_2wEuYu,SecondHalf,60,,91.6,34.99,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Igor Jesus,35.68,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_1tgMym,SecondHalf,60,,86.25,32.25,0.08,0.25,AttemptSaved,False,RegularPlay,RightFoot,False,True,Ibrahim Sangaré,35.53,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_2O5ORf,SecondHalf,65,,81.7,27.95,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Diego Gómez,33.16,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_2Xf3Sp,SecondHalf,65,,86.67,23.44,0.06,0,Miss,False,RegularPlay,RightFoot,False,False,Elliot Anderson,42,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_4QKm5e,SecondHalf,73,,97.76,30.95,0.09,0.08,AttemptSaved,False,RegularPlay,Header,True,True,Morgan Gibbs-White,33.47,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,against,t_3eV7Ev,s_3UA4gc,SecondHalf,81,,79.89,29.38,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Ferdi Kadıoğlu,37.28,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_3ja7Yf,SecondHalf,85,,94.39,36.14,0.06,0,Miss,False,SetPiece,Header,True,False,Taiwo Awoniyi,26.4,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_28d9lA,SecondHalf,90,4,87.64,43.58,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Morgan Gibbs-White,39.21,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_1d6uBR,SecondHalf,90,4,92.9,32.7,0.09,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jair Cunha,35.07,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_2JuFAD,SecondHalf,90,4,86.89,22.74,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Dilane Bakwa,34.08,False
+m_3V5utE,2026-03-01,Brighton & Hove Albion,away,for,t_0msSwp,s_2Un7Ys,SecondHalf,90,4,96.03,37.95,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Jair Cunha,34.84,False
+m_456ERm,2026-03-04,Manchester City,away,for,t_0msSwp,s_3STSx5,FirstHalf,1,,87.21,42.35,0.04,0,AttemptSaved,False,ThrowInSetPiece,RightFoot,False,False,Elliot Anderson,32.7,False
+m_456ERm,2026-03-04,Manchester City,away,for,t_0msSwp,s_4KXrS9,FirstHalf,1,,89.5,34.69,0.09,0,AttemptSaved,False,ThrowInSetPiece,LeftFoot,True,False,Morgan Gibbs-White,33.39,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_4P89ot,FirstHalf,7,,93.6,47.29,0.04,0,Miss,False,RegularPlay,LeftFoot,True,False,Antoine Semenyo,39.88,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_1fKW6I,FirstHalf,19,,89.9,28.71,0.05,0.35,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Bernardo Silva,31.79,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_48JV5q,FirstHalf,22,,78.09,25.42,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Phil Foden,48.13,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_2sTTVo,FirstHalf,23,,86.57,26.4,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Bernardo Silva,36.36,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_0feavI,FirstHalf,23,,78.09,31.18,0.03,0.04,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Phil Foden,32.55,False
+m_456ERm,2026-03-04,Manchester City,away,for,t_0msSwp,s_2JO7kS,FirstHalf,26,,93.4,44.21,0.25,0.19,AttemptSaved,False,FastBreak,RightFoot,True,True,Morgan Gibbs-White,32.93,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_3Hk7h5,FirstHalf,31,,95.93,32.86,0.13,0.4,Goal,True,RegularPlay,LeftFoot,True,True,Antoine Semenyo,35.75,False
+m_456ERm,2026-03-04,Manchester City,away,for,t_0msSwp,s_2ebNR2,FirstHalf,34,,92.8,49.96,0.03,0.05,AttemptSaved,False,RegularPlay,RightFoot,True,True,Igor Jesus,35.22,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_0VM7Ng,FirstHalf,43,,102.16,43.51,0.07,0,Miss,False,RegularPlay,LeftFoot,True,False,Erling Haaland,39.29,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_0Q7WfR,SecondHalf,49,,97.76,20.01,0.04,0.13,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Bernardo Silva,36.21,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_2a6gxM,SecondHalf,50,,95.06,25.42,0.01,0,AttemptSaved,False,FromCorner,Header,True,False,Rodri,32.17,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_2fkvqb,SecondHalf,52,,89.9,37.13,0.1,0,Miss,False,RegularPlay,RightFoot,True,False,Rayan Cherki,32.93,False
+m_456ERm,2026-03-04,Manchester City,away,for,t_0msSwp,s_1rtY1C,SecondHalf,56,,100.07,36.75,0.33,0.87,Goal,True,FastBreak,RightFoot,True,True,Morgan Gibbs-White,36.44,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_27p9wV,SecondHalf,58,,88.9,22.6,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Bernardo Silva,35.91,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_2mZypQ,SecondHalf,58,,93.2,32.02,0.2,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Rayan Cherki,32.7,False
+m_456ERm,2026-03-04,Manchester City,away,for,t_0msSwp,s_3IRa8z,SecondHalf,59,,83.05,45.68,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Igor Jesus,35.91,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_1V3g4Z,SecondHalf,61,,92.9,18.88,0.03,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Erling Haaland,34,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_3sAPIM,SecondHalf,62,,101.87,36.29,0.27,0.59,Goal,True,FromCorner,Header,True,True,Rodri,34.38,False
+m_456ERm,2026-03-04,Manchester City,away,for,t_0msSwp,s_3TbNZB,SecondHalf,76,,78.88,37.2,0.04,0.06,Goal,True,RegularPlay,RightFoot,False,True,Elliot Anderson,32.17,False
+m_456ERm,2026-03-04,Manchester City,away,for,t_0msSwp,s_3tMk9I,SecondHalf,81,,92.2,46.03,0.06,0,Miss,False,FastBreak,RightFoot,True,False,Elliot Anderson,0.98,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_43Xr7k,SecondHalf,82,,86.46,44.28,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,Jérémy Doku,39.63,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_34LTqF,SecondHalf,85,,101.49,35.45,0.24,0,Miss,False,FromCorner,Header,True,False,Marc Guéhi,22.04,False
+m_456ERm,2026-03-04,Manchester City,away,for,t_0msSwp,s_2ItJa5,SecondHalf,90,1,99.31,27.61,0.11,0,Miss,False,FromCorner,Header,True,False,Ryan Yates,28.54,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_2CVY6L,SecondHalf,90,3,97.47,32.32,0.1,0,Miss,False,FromCorner,RightFoot,True,False,Rodri,63.47,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_0hu3Go,SecondHalf,90,6,78.21,32.25,0.06,0,Post,False,FreeKick,RightFoot,False,False,Antoine Semenyo,32.55,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_48jtYh,SecondHalf,90,9,96.51,32.4,0.14,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Bernardo Silva,35.3,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_1ALAL6,SecondHalf,90,9,96.8,33.77,0.14,0,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Sávio,35.45,False
+m_456ERm,2026-03-04,Manchester City,away,against,t_0UCNPX,s_1r6GmK,SecondHalf,90,9,96.61,35.14,0.4,0,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Sávio,34.61,False
+m_0vY7UM,2026-03-15,Fulham,home,for,t_0msSwp,s_4EnYkr,FirstHalf,10,,91.9,21.62,0.07,0,Miss,False,FastBreak,LeftFoot,True,False,Elliot Anderson,26.57,False
+m_0vY7UM,2026-03-15,Fulham,home,against,t_1c1ZPD,s_197MWG,FirstHalf,19,,98.63,35.14,0.36,0.29,AttemptSaved,False,SetPiece,Header,True,True,Calvin Bassey,34.31,False
+m_0vY7UM,2026-03-15,Fulham,home,for,t_0msSwp,s_0LyOb9,FirstHalf,22,,95.93,39.38,0.03,0,Miss,False,FromCorner,Header,True,False,Igor Jesus,47.15,False
+m_0vY7UM,2026-03-15,Fulham,home,for,t_0msSwp,s_4WrpaH,FirstHalf,33,,81.13,39.71,0.07,0.07,AttemptSaved,False,FreeKick,RightFoot,False,True,Morgan Gibbs-White,32.09,False
+m_0vY7UM,2026-03-15,Fulham,home,for,t_0msSwp,s_0tlcXe,FirstHalf,37,,85.39,32.55,0.06,0.37,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Nicolás Dominguez,37.13,False
+m_0vY7UM,2026-03-15,Fulham,home,against,t_1c1ZPD,s_4LIieP,FirstHalf,38,,90.7,45.61,0.08,0,Miss,False,RegularPlay,LeftFoot,True,False,Harry Wilson,26.94,False
+m_0vY7UM,2026-03-15,Fulham,home,for,t_0msSwp,s_4LM9RG,FirstHalf,44,,82.15,49.89,0.01,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Neco Williams,35.37,False
+m_0vY7UM,2026-03-15,Fulham,home,for,t_0msSwp,s_153OB5,FirstHalf,45,0,84.51,32.55,0.02,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Murillo,33.47,False
+m_0vY7UM,2026-03-15,Fulham,home,against,t_1c1ZPD,s_25Msqv,FirstHalf,45,3,78.32,33.85,0.07,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Harry Wilson,33.54,False
+m_0vY7UM,2026-03-15,Fulham,home,against,t_1c1ZPD,s_2C0l4U,FirstHalf,45,4,103.86,36.75,0.39,0,Miss,False,FromCorner,Header,True,False,Joshua King,38.62,False
+m_0vY7UM,2026-03-15,Fulham,home,for,t_0msSwp,s_3PTljX,SecondHalf,58,,87,37.86,0.08,0,Post,False,RegularPlay,LeftFoot,False,False,Ola Aina,31.41,False
+m_0vY7UM,2026-03-15,Fulham,home,against,t_1c1ZPD,s_3uHa2v,SecondHalf,65,,89.6,30.26,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Rodrigo Muniz,37.51,False
+m_0vY7UM,2026-03-15,Fulham,home,against,t_1c1ZPD,s_15ZqLV,SecondHalf,66,,90.6,34.76,0.08,0,Miss,False,FromCorner,LeftFoot,True,False,Saša Lukić,38.79,False
+m_0vY7UM,2026-03-15,Fulham,home,for,t_0msSwp,s_2DqpVN,SecondHalf,76,,84.85,17.27,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Ryan Yates,32.47,False
+m_0vY7UM,2026-03-15,Fulham,home,for,t_0msSwp,s_1yTSgi,SecondHalf,88,,91.7,26.94,0.41,0,Miss,False,FastBreak,RightFoot,True,False,Taiwo Awoniyi,41.77,False
+m_0vY7UM,2026-03-15,Fulham,home,for,t_0msSwp,s_2xDDh5,SecondHalf,89,,89.6,36.59,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Neco Williams,35.37,False
+m_0vY7UM,2026-03-15,Fulham,home,for,t_0msSwp,s_1tjU3W,SecondHalf,90,6,92.7,27.11,0.13,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Taiwo Awoniyi,31.56,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_2L1cvZ,FirstHalf,13,,95.54,42.58,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Mathys Tel,34.46,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_29MlbX,FirstHalf,15,,101.11,38.62,0.1,0,Miss,False,FromCorner,Header,True,False,Richarlison,27.28,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,for,t_0msSwp,s_10pGXK,FirstHalf,18,,93.2,16.57,0.03,0.02,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Omari Hutchinson,32.55,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_2Dm0z2,FirstHalf,20,,87.64,48.41,0.01,0,AttemptSaved,False,IndividualPlay,RightFoot,False,False,Pape Sarr,33.54,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,for,t_0msSwp,s_4bcLdu,FirstHalf,45,0,93,34.23,0.04,0.33,AttemptSaved,False,FromCorner,RightFoot,True,True,Igor Jesus,35.6,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,for,t_0msSwp,s_0wmHFx,FirstHalf,45,0,101.3,28.62,0.1,0.39,Goal,True,FromCorner,Header,True,True,Igor Jesus,34.99,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_4XpjfU,FirstHalf,45,2,86.25,36.29,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Pape Sarr,34.69,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_3Ahi19,FirstHalf,45,2,78.54,42.06,0.03,0.32,AttemptSaved,False,RegularPlay,RightFoot,False,True,Mathys Tel,31.41,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,for,t_0msSwp,s_0rrada,SecondHalf,50,,97.18,43.16,0.06,0.06,AttemptSaved,False,RegularPlay,Header,True,True,Neco Williams,35.07,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_0zV12q,SecondHalf,54,,90.8,35.83,0.02,0,Miss,False,SetPiece,Header,True,False,Cristian Romero,25.24,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_47fflk,SecondHalf,56,,87.86,37.72,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Archie Gray,33.08,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_1ipdPR,SecondHalf,56,,86.89,39.55,0.05,0,Miss,False,RegularPlay,LeftFoot,False,False,Archie Gray,39.29,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,for,t_0msSwp,s_06gR42,SecondHalf,60,,83.16,32.32,0.05,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Omari Hutchinson,36.44,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,for,t_0msSwp,s_1SpkKH,SecondHalf,62,,96.8,35.53,0.53,0.53,Goal,True,RegularPlay,RightFoot,True,True,Morgan Gibbs-White,35.6,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_2lL6bE,SecondHalf,68,,98.34,31.48,0.1,0,AttemptSaved,False,FromCorner,Header,True,False,Kevin Danso,37.13,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_0WyrPT,SecondHalf,75,,97.38,34.53,0.38,0,Miss,False,RegularPlay,RightFoot,True,False,Lucas Bergvall,26.52,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_4PG4aX,SecondHalf,77,,87,42.7,0.01,0,AttemptSaved,False,FromCorner,RightFoot,False,False,Pape Sarr,31.56,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,for,t_0msSwp,s_4UAOWa,SecondHalf,85,,76.18,41.95,0.01,0.01,AttemptSaved,False,SetPiece,RightFoot,False,True,Neco Williams,34.31,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,for,t_0msSwp,s_1PYfcW,SecondHalf,87,,100.83,32.63,0.52,0.83,Goal,True,RegularPlay,RightFoot,True,True,Taiwo Awoniyi,32.4,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_3mtVGp,SecondHalf,89,,87,36.21,0.08,0.58,AttemptSaved,False,RegularPlay,RightFoot,False,True,Dominic Solanke,30.57,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_2XVhAS,SecondHalf,89,,97.57,31.03,0.08,0.32,AttemptSaved,False,FromCorner,Header,True,True,Dominic Solanke,35.3,False
+m_3Qp9mi,2026-03-22,Tottenham Hotspur,away,against,t_4A7FfD,s_4XfeL5,SecondHalf,89,,101.68,39.55,0.16,0,Miss,False,FromCorner,Header,True,False,Randal Kolo Muani,39.04,False
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_4RqKpo,s_0zitJb,FirstHalf,5,,83.27,28.29,0.04,0,Miss,False,RegularPlay,LeftFoot,False,False,John McGinn,41.43,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_3DzvJ6,FirstHalf,7,,91.7,20.15,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Morgan Gibbs-White,33.24,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_1jpJzR,FirstHalf,8,,82.6,51.36,0.02,0.18,AttemptSaved,False,RegularPlay,RightFoot,False,True,Neco Williams,37.43,False
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_4RqKpo,s_1ykC0H,FirstHalf,20,,102.25,27.45,0.09,0,Miss,False,FromCorner,Header,True,False,Victor Nilsson Lindelöf,26.57,False
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_0msSwp,s_2gSWJD,FirstHalf,23,,101.68,36.129999999999995,0,,OwnGoal,True,RegularPlay,LeftFoot,True,True,Murillo,35.53,True
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_4RqKpo,s_3GAbXu,FirstHalf,36,,95.93,22.18,0.07,0,Post,False,RegularPlay,RightFoot,True,False,Morgan Rogers,32.25,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_1LTHB5,FirstHalf,38,,87,47.64,0.02,0.2,Goal,True,RegularPlay,RightFoot,False,True,Neco Williams,36.97,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_4E1FsG,FirstHalf,40,,86.89,17.97,0.01,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Elliot Anderson,33.92,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_3PRn41,FirstHalf,42,,80.8,39.8,0.04,0.1,AttemptSaved,False,RegularPlay,RightFoot,False,True,Neco Williams,36.06,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_3Ixqqs,FirstHalf,43,,100.07,30.29,0.13,0,Miss,False,FromCorner,Header,True,False,Murillo,60.92,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_0GeuNR,FirstHalf,44,,94.96,38.03,0.06,0.09,AttemptSaved,False,RegularPlay,Header,True,True,Morgan Gibbs-White,35.91,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_0N3C3y,SecondHalf,49,,100.73,29.13,0.2,0,Miss,False,RegularPlay,Header,True,False,Igor Jesus,29.63,False
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_4RqKpo,s_23ykeG,SecondHalf,50,,81.7,35.91,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Youri Tielemans,26.11,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_0jJ1iV,SecondHalf,53,,80.12,34.23,0.05,0,Miss,False,RegularPlay,RightFoot,False,False,Igor Jesus,34.99,False
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_4RqKpo,s_1G2ek5,SecondHalf,61,,78.54,28.03,0.02,0.08,AttemptSaved,False,RegularPlay,RightFoot,False,True,Amadou Onana,36.44,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_3mwwTd,SecondHalf,62,,93.7,29.97,0.33,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,45.26,False
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_4RqKpo,s_1laCTY,SecondHalf,64,,90,21.55,0.06,0.47,AttemptSaved,False,RegularPlay,LeftFoot,True,True,John McGinn,36.44,False
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_4RqKpo,s_1ANFXI,SecondHalf,66,,91.2,51.5,0.02,0.02,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Ross Barkley,33.77,False
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_4RqKpo,s_4FHzJu,SecondHalf,66,,96.41,36.06,0.11,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Rogers,34.08,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_1qplR2,SecondHalf,67,,87,47.85,0.03,0,Miss,False,SetPiece,RightFoot,False,False,Elliot Anderson,23.65,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_2U3EaQ,SecondHalf,70,,94.29,47.29,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Callum Hudson-Odoi,35.68,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_1mzNSb,SecondHalf,74,,100.35,31.1,0.15,0,Miss,False,FromCorner,Header,True,False,Chris Wood,67.8,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_3w6Fqv,SecondHalf,74,,91.3,48.06,0.03,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Neco Williams,32.17,False
+m_1UInrM,2026-04-12,Aston Villa,home,for,t_0msSwp,s_18nIM6,SecondHalf,77,,94.96,45.05,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Callum Hudson-Odoi,34.15,False
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_4RqKpo,s_41F5RJ,SecondHalf,79,,91.3,31.25,0.26,0,Miss,False,RegularPlay,RightFoot,True,False,Ollie Watkins,34.46,False
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_4RqKpo,s_1RehZ9,SecondHalf,85,,95.06,38.2,0.15,0.19,AttemptSaved,False,FastBreak,LeftFoot,True,True,Ian Maatsen,35.53,False
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_4RqKpo,s_2vB1Xy,SecondHalf,86,,76.29,30.57,0.03,0.02,AttemptSaved,False,RegularPlay,RightFoot,False,True,Matty Cash,35.07,False
+m_1UInrM,2026-04-12,Aston Villa,home,against,t_4RqKpo,s_2RrFoJ,SecondHalf,86,,101.97,37.95,0.16,0,Miss,False,FromCorner,Header,True,False,Victor Nilsson Lindelöf,22.95,False
+m_2Lbg5G,2026-04-19,Burnley,home,against,t_0VMURm,s_0LcXoF,FirstHalf,25,,75.05,23.3,0.04,0.22,AttemptSaved,False,FreeKick,RightFoot,False,True,James Ward-Prowse,37.13,False
+m_2Lbg5G,2026-04-19,Burnley,home,for,t_0msSwp,s_417pOU,FirstHalf,34,,77.75,25.3,0.04,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Neco Williams,34,False
+m_2Lbg5G,2026-04-19,Burnley,home,for,t_0msSwp,s_1NxQWH,FirstHalf,35,,103.1,28.45,0.15,0,Miss,False,ThrowInSetPiece,Header,True,False,Chris Wood,27.11,False
+m_2Lbg5G,2026-04-19,Burnley,home,for,t_0msSwp,s_1aHobp,FirstHalf,45,0,92.3,32.02,0.08,0,Miss,False,RegularPlay,LeftFoot,True,False,Morgan Gibbs-White,37.95,False
+m_2Lbg5G,2026-04-19,Burnley,home,against,t_0VMURm,s_2x0W1s,FirstHalf,45,2,97.38,29.55,0.17,0.68,Goal,True,RegularPlay,LeftFoot,True,True,Zian Flemming,36.9,False
+m_2Lbg5G,2026-04-19,Burnley,home,for,t_0msSwp,s_49o0qI,SecondHalf,53,,86.46,29.38,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Igor Jesus,33.7,False
+m_2Lbg5G,2026-04-19,Burnley,home,for,t_0msSwp,s_23GCUr,SecondHalf,53,,94.29,39.12,0.2,0,Miss,False,RegularPlay,RightFoot,True,False,Morgan Gibbs-White,41.14,False
+m_2Lbg5G,2026-04-19,Burnley,home,for,t_0msSwp,s_0y4a2P,SecondHalf,62,,98.44,40.05,0.34,0.58,Goal,True,RegularPlay,RightFoot,True,True,Morgan Gibbs-White,32.4,False
+m_2Lbg5G,2026-04-19,Burnley,home,against,t_0VMURm,s_1EgDNl,SecondHalf,65,,97.47,43.58,0.07,0.53,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Lyle Foster,37.36,False
+m_2Lbg5G,2026-04-19,Burnley,home,for,t_0msSwp,s_0wd8JM,SecondHalf,69,,96.51,42.81,0.07,0.1,Goal,True,RegularPlay,RightFoot,True,True,Morgan Gibbs-White,34.38,False
+m_2Lbg5G,2026-04-19,Burnley,home,for,t_0msSwp,s_1EtRjT,SecondHalf,77,,92.9,30.22,0.03,0.27,Goal,True,RegularPlay,Header,True,True,Morgan Gibbs-White,37.43,False
+m_2Lbg5G,2026-04-19,Burnley,home,against,t_0VMURm,s_3a2Q9H,SecondHalf,83,,95.16,44.98,0.05,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Maxime Estève,33.54,False
+m_2Lbg5G,2026-04-19,Burnley,home,for,t_0msSwp,s_24iLov,SecondHalf,87,,94.96,49.89,0.03,0,Miss,False,RegularPlay,RightFoot,True,False,Neco Williams,28.2,False
+m_2Lbg5G,2026-04-19,Burnley,home,for,t_0msSwp,s_3e4jjd,SecondHalf,90,8,89.6,31.25,0.19,0.69,Goal,True,FastBreak,RightFoot,True,True,Igor Jesus,36.97,False
+m_1E5opu,2026-04-24,Sunderland,away,for,t_0msSwp,s_2nD4eJ,FirstHalf,3,,83.84,28.29,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Elliot Anderson,32.93,False
+m_1E5opu,2026-04-24,Sunderland,away,for,t_0msSwp,s_11Mc3m,FirstHalf,3,,93.2,44.28,0.03,0,Miss,False,FromCorner,RightFoot,True,False,Neco Williams,42.87,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_33cfgD,FirstHalf,8,,92.3,24.7,0.11,0.06,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Chris Rigg,33.01,False
+m_1E5opu,2026-04-24,Sunderland,away,for,t_0msSwp,s_17RYWQ,FirstHalf,13,,92.6,24.14,0.06,0.16,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Omari Hutchinson,35.75,False
+m_1E5opu,2026-04-24,Sunderland,away,for,t_2xPV6y,s_0vni32,FirstHalf,17,,103.58,38.79,0,,OwnGoal,True,FromCorner,Header,True,True,Trai Hume,35.45,True
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_1kiBZo,FirstHalf,19,,92.6,25.94,0.1,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Noah Sadiki,33.16,False
+m_1E5opu,2026-04-24,Sunderland,away,for,t_0msSwp,s_4VkT1G,FirstHalf,22,,86.57,25.3,0.05,0.05,AttemptSaved,False,RegularPlay,LeftFoot,False,True,Chris Wood,33.08,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_0wpyut,FirstHalf,26,,84.85,22.39,0.07,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Enzo Le Fée,34.15,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_4IgpKT,FirstHalf,26,,93.5,37.78,0.03,0,Miss,False,SetPiece,Header,True,False,Omar Alderete,36.14,False
+m_1E5opu,2026-04-24,Sunderland,away,for,t_0msSwp,s_3gNawg,FirstHalf,28,,81.7,43.16,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Morgan Gibbs-White,33.39,False
+m_1E5opu,2026-04-24,Sunderland,away,for,t_0msSwp,s_3n3FSW,FirstHalf,31,,93,32.4,0.47,0.24,Goal,True,RegularPlay,LeftFoot,True,True,Chris Wood,34.23,False
+m_1E5opu,2026-04-24,Sunderland,away,for,t_0msSwp,s_3fLuXo,FirstHalf,34,,93.5,31.41,0.07,0.31,Goal,True,FromCorner,RightFoot,True,True,Morgan Gibbs-White,35.68,False
+m_1E5opu,2026-04-24,Sunderland,away,for,t_0msSwp,s_45AihI,FirstHalf,37,,87,31.94,0.05,0,Miss,False,SetPiece,LeftFoot,False,False,Ola Aina,28.37,False
+m_1E5opu,2026-04-24,Sunderland,away,for,t_0msSwp,s_3FX6Ek,FirstHalf,37,,97.76,41.95,0.14,0.13,Goal,True,SetPiece,RightFoot,True,True,Igor Jesus,33.01,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_0MT6AV,FirstHalf,40,,83.61,22.88,0.04,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Granit Xhaka,33.7,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_2UO1fe,SecondHalf,57,,91.1,42.18,0.05,0.04,AttemptSaved,False,RegularPlay,RightFoot,True,True,Omar Alderete,34.99,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_3b4zi7,SecondHalf,70,,96.61,38.79,0.04,0,AttemptSaved,False,SetPiece,Header,True,False,Daniel Ballard,33.77,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_3nApTd,SecondHalf,70,,83.95,29.88,0.01,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Enzo Le Fée,34.46,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_3THNwU,SecondHalf,75,,78.66,27.61,0.02,0,Miss,False,RegularPlay,LeftFoot,False,False,Granit Xhaka,26.52,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_4dhrpd,SecondHalf,76,,79.67,34.84,0.02,0,Miss,False,SetPiece,LeftFoot,False,False,Omar Alderete,31.41,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_3xoBCK,SecondHalf,82,,91.7,21.41,0.02,0,AttemptSaved,False,ThrowInSetPiece,RightFoot,True,False,Trai Hume,32.78,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_0m33O4,SecondHalf,85,,85.17,43.3,0.04,0.12,AttemptSaved,False,RegularPlay,RightFoot,False,True,Wilson Isidor,36.44,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_0QtrOd,SecondHalf,87,,82.71,26.94,0.03,0.06,AttemptSaved,False,RegularPlay,RightFoot,False,True,Enzo Le Fée,35.22,False
+m_1E5opu,2026-04-24,Sunderland,away,against,t_2xPV6y,s_2mgLi1,SecondHalf,87,,100.35,30.24,0.12,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Omar Alderete,32.7,False
+m_1E5opu,2026-04-24,Sunderland,away,for,t_0msSwp,s_3ptWre,SecondHalf,90,5,94.68,37.2,0.16,0.44,Goal,True,RegularPlay,RightFoot,True,True,Elliot Anderson,35.45,False
+m_3yiE7V,2026-05-04,Chelsea,away,for,t_0msSwp,s_1Cp8pu,FirstHalf,2,,97.09,36.14,0.21,0.72,Goal,True,RegularPlay,Header,True,True,Taiwo Awoniyi,36.52,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_3U2QIu,FirstHalf,10,,77.19,46.94,0.03,0,AttemptSaved,False,FreeKick,RightFoot,False,False,Enzo Fernández,34.23,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_1JbtGa,FirstHalf,11,,87.86,48.41,0.02,0,Post,False,ThrowInSetPiece,RightFoot,False,False,Enzo Fernández,30.29,False
+m_3yiE7V,2026-05-04,Chelsea,away,for,t_0msSwp,s_25NyFZ,FirstHalf,15,,94,34,0.79,0.82,Goal,True,Penalty,RightFoot,True,True,Igor Jesus,34.08,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_3vXclL,FirstHalf,18,,92.1,17.55,0.03,0,Miss,False,RegularPlay,LeftFoot,True,False,Cole Palmer,40.64,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_2dRjHG,FirstHalf,26,,93.7,42.12,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Jesse Derry,38.03,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_4VbObD,FirstHalf,30,,80.8,27.95,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Roméo Lavia,32.63,False
+m_3yiE7V,2026-05-04,Chelsea,away,for,t_0msSwp,s_2ENlht,FirstHalf,33,,90.9,30.26,0.05,0.1,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Igor Jesus,35.3,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_2occxE,FirstHalf,34,,87.53,35.53,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Enzo Fernández,35.45,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_2CjytR,FirstHalf,35,,93.3,47.29,0.04,0.09,AttemptSaved,False,RegularPlay,RightFoot,True,True,Jesse Derry,36.21,False
+m_3yiE7V,2026-05-04,Chelsea,away,for,t_0msSwp,s_4fgvcc,FirstHalf,36,,91,42.18,0.05,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,James McAtee,32.86,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_3ETQUP,FirstHalf,44,,91,29.21,0.1,0.06,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Malo Gusto,31.41,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_2cOqde,FirstHalf,45,10,94,34,0.79,0.81,AttemptSaved,False,Penalty,LeftFoot,True,True,Cole Palmer,36.59,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_4LFcKQ,SecondHalf,51,,87.53,40.05,0.05,0,Miss,False,FromCorner,LeftFoot,False,False,Marc Cucurella,42.47,False
+m_3yiE7V,2026-05-04,Chelsea,away,for,t_0msSwp,s_0c6D2w,SecondHalf,52,,102.44,35.45,0.9,0.99,Goal,True,RegularPlay,LeftFoot,True,True,Taiwo Awoniyi,36.14,False
+m_3yiE7V,2026-05-04,Chelsea,away,for,t_0msSwp,s_1vX7Tn,SecondHalf,59,,90.5,31.56,0.06,0,Miss,False,RegularPlay,LeftFoot,True,False,James McAtee,45.19,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_1sb0P2,SecondHalf,71,,90.4,45.33,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Andrey Santos,35.6,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_3oeGjr,SecondHalf,73,,93.7,30.3,0.06,0,Miss,False,RegularPlay,RightFoot,True,False,Liam Delap,59.54,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_3gVDfs,SecondHalf,84,,93.6,28.71,0.16,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Liam Delap,33.85,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_0M1AMm,SecondHalf,85,,83.5,40.55,0.03,0.09,AttemptSaved,False,FromCorner,RightFoot,False,True,Cole Palmer,32.4,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_4IhsVj,SecondHalf,86,,101.4,41.37,0.04,0,Miss,False,SetPiece,Header,True,False,João Pedro,23.44,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_2cPPVl,SecondHalf,88,,86.35,28.45,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Cole Palmer,37.2,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_2MHm2D,SecondHalf,88,,91.8,19.23,0.03,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Enzo Fernández,33.16,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_05tHW7,SecondHalf,90,1,79.44,49.82,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Enzo Fernández,26.86,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_3EZP7g,SecondHalf,90,3,83.27,21.9,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Cole Palmer,33.7,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_0eFrrP,SecondHalf,90,3,99.78,36.14,0.42,0.57,Goal,True,RegularPlay,RightFoot,True,True,João Pedro,33.24,False
+m_3yiE7V,2026-05-04,Chelsea,away,against,t_4R934X,s_0fECuX,SecondHalf,90,6,98.15,34.76,0.1,0,Miss,False,FromCorner,Header,True,False,Trevoh Chalobah,33.7,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_3UpETt,FirstHalf,10,,96.22,37.71,0.17,0,Miss,False,RegularPlay,RightFoot,True,False,William Osula,41.77,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_2KAYm2,FirstHalf,17,,93.7,24.35,0.04,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Dilane Bakwa,36.14,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_1BdJKT,FirstHalf,18,,97.57,24.49,0.03,0.03,AttemptSaved,False,FromCorner,Header,True,True,Igor Jesus,33.62,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_2MPMIy,FirstHalf,21,,75.05,29.38,0.01,0,Miss,False,SetPiece,RightFoot,False,False,Sandro Tonali,40.89,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_1zgUWh,FirstHalf,23,,78.09,40.39,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Elliot Anderson,41.6,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_2AqyxG,FirstHalf,27,,87,44.98,0.05,0,AttemptSaved,False,FastBreak,RightFoot,False,False,William Osula,33.24,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_1wgH0S,FirstHalf,28,,84.06,45.33,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Neco Williams,33.47,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_2lOTFo,FirstHalf,34,,97.09,25.3,0.13,0.14,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Jair Cunha,34.46,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_0sMn2s,FirstHalf,41,,80.46,30.27,0.07,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Igor Jesus,34,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_2mvBkA,FirstHalf,43,,94.77,26.69,0.3,0.22,AttemptSaved,False,FastBreak,RightFoot,True,True,William Osula,34.46,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_2kwQTs,FirstHalf,43,,101.68,46.24,0.02,0,Miss,False,RegularPlay,Header,True,False,Joelinton,43.16,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_0TdRyU,FirstHalf,45,2,94.19,12.86,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Elliot Anderson,36.75,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_1frHkQ,SecondHalf,46,,101.97,44.98,0.05,0.15,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Igor Jesus,35.53,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_2uzKdx,SecondHalf,47,,79.22,44.56,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Sandro Tonali,21.06,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_2fCgxb,SecondHalf,51,,72.69,31.25,0.03,0,Miss,False,FreeKick,RightFoot,False,False,Bruno Guimarães,41.14,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_1VnWdS,SecondHalf,55,,81.13,31.56,0.02,0,AttemptSaved,False,SetPiece,RightFoot,False,False,Sandro Tonali,34.46,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_29iD1z,SecondHalf,58,,91.4,32.17,0.15,0.07,AttemptSaved,False,RegularPlay,RightFoot,True,True,Taiwo Awoniyi,34.15,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_1kD40o,SecondHalf,58,,83.84,26.29,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Ryan Yates,42.06,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_0Nixer,SecondHalf,62,,90.1,33.31,0.21,0.08,AttemptSaved,False,RegularPlay,RightFoot,True,True,Bruno Guimarães,33.54,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_0q8n9A,SecondHalf,62,,96.8,24.56,0.11,0.36,AttemptSaved,False,RegularPlay,RightFoot,True,True,Bruno Guimarães,35.37,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_3x0VSW,SecondHalf,67,,76.97,39.71,0.04,0,AttemptSaved,False,FreeKick,RightFoot,False,False,William Osula,34.84,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_3TT5tD,SecondHalf,67,,92.6,42.52,0.06,0.04,AttemptSaved,False,SetPiece,RightFoot,True,True,Bruno Guimarães,34.84,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_2uLxZJ,SecondHalf,72,,85.17,43.3,0.05,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Jacob Ramsey,34.23,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_1nT3GM,SecondHalf,72,,86.25,42.06,0.05,0.04,AttemptSaved,False,FastBreak,LeftFoot,False,True,Joelinton,35.37,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_16MaSH,SecondHalf,73,,92.9,23.86,0.09,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Omari Hutchinson,32.17,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_4AFMrr,SecondHalf,74,,91.1,31.94,0.29,0.51,Goal,True,RegularPlay,RightFoot,True,True,Harvey Barnes,35.83,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_0Ako3Q,SecondHalf,80,,90.8,33.16,0.13,0.09,AttemptSaved,False,RegularPlay,RightFoot,True,True,Igor Jesus,33.24,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_0v1j7G,SecondHalf,83,,92.9,31.64,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Ryan Yates,34.38,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_477AmP,SecondHalf,88,,100.16,42.93,0.08,0.47,Goal,True,RegularPlay,LeftFoot,True,True,Elliot Anderson,32.32,False
+m_1jQlgg,2026-05-10,Newcastle United,home,against,t_2eQl9k,s_4Fe53y,SecondHalf,90,1,74.04,35.98,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Joelinton,39.8,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_0DAS9T,SecondHalf,90,2,93.9,35.22,0.05,0,Miss,False,ThrowInSetPiece,Header,True,False,James McAtee,15.66,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_1kmYML,SecondHalf,90,3,97.18,37.71,0.07,0,Miss,False,ThrowInSetPiece,Header,True,False,Lorenzo Lucca,26.94,False
+m_1jQlgg,2026-05-10,Newcastle United,home,for,t_0msSwp,s_4B2dhp,SecondHalf,90,4,86.46,34.15,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Ryan Yates,36.14,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_1Ut1nu,FirstHalf,5,,93.3,43.58,0.09,0.75,Goal,True,RegularPlay,LeftFoot,True,True,Luke Shaw,31.03,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_1OL8yx,FirstHalf,14,,83.84,46.31,0.02,0.06,AttemptSaved,False,RegularPlay,RightFoot,False,True,Bruno Fernandes,36.14,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_4KfzeJ,FirstHalf,15,,81.47,41.37,0.02,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Matheus Cunha,33.31,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_1NzPCj,FirstHalf,15,,80.46,24.07,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Casemiro,35.83,False
+m_0Dtls8,2026-05-17,Manchester United,away,for,t_0msSwp,s_0kC3Jt,FirstHalf,21,,95.16,40.81,0.45,0.39,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Morgan Gibbs-White,32.93,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_1wKmqV,FirstHalf,21,,101.21,41.66,0.81,0,Post,False,FastBreak,LeftFoot,True,False,Bryan Mbeumo,37.71,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_0B4fbx,FirstHalf,21,,94.68,31.25,0.1,0,Miss,False,FastBreak,RightFoot,True,False,Casemiro,38.87,False
+m_0Dtls8,2026-05-17,Manchester United,away,for,t_0msSwp,s_3vKDYe,FirstHalf,28,,92,30.65,0.02,0,Miss,False,ThrowInSetPiece,OtherBodyParts,True,False,Nikola Milenković,58.95,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_0mZwKk,FirstHalf,31,,81.25,44.63,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Bruno Fernandes,26,False
+m_0Dtls8,2026-05-17,Manchester United,away,for,t_0msSwp,s_0H8tww,FirstHalf,33,,101.87,38.12,0.21,0,Miss,False,SetPiece,Header,True,False,Nicolás Dominguez,37.13,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_2RRtHl,FirstHalf,38,,93.2,42,0.09,0,AttemptSaved,False,FromCorner,LeftFoot,True,False,Lisandro Martínez,34.92,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_2hEbJQ,FirstHalf,42,,99.78,22.11,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Bruno Fernandes,37.13,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_1ETZ8X,FirstHalf,42,,95.54,40.72,0.02,0,Miss,False,FromCorner,Header,True,False,Amad Diallo,37.43,False
+m_0Dtls8,2026-05-17,Manchester United,away,for,t_0msSwp,s_4gLEk4,FirstHalf,44,,101.02,27.36,0.06,0,Miss,False,FromCorner,Header,True,False,Chris Wood,23.23,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_2jsE4C,SecondHalf,47,,98.15,32.47,0.53,0,Miss,False,RegularPlay,RightFoot,True,False,Bryan Mbeumo,33.54,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_4WGJvr,SecondHalf,51,,101.21,21.27,0.05,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Harry Maguire,31.03,False
+m_0Dtls8,2026-05-17,Manchester United,away,for,t_0msSwp,s_2aj09h,SecondHalf,53,,100.73,35.68,0.49,0.78,Goal,True,FromCorner,Header,True,True,Morato,35.53,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_23j3Gc,SecondHalf,55,,94.1,37.36,0.1,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Bryan Mbeumo,35.37,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_3yDU8r,SecondHalf,55,,97.18,39.38,0.14,0.67,Goal,True,RegularPlay,RightFoot,True,True,Matheus Cunha,31.79,False
+m_0Dtls8,2026-05-17,Manchester United,away,for,t_0msSwp,s_1U4SFP,SecondHalf,62,,97.28,25.65,0.09,0.15,AttemptSaved,False,RegularPlay,RightFoot,True,True,Morgan Gibbs-White,34.69,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_4ZxCM1,SecondHalf,63,,96.51,30.34,0.06,0,AttemptSaved,False,SetPiece,Header,True,False,Casemiro,33.39,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_0PkDeM,SecondHalf,64,,91.2,32.7,0.52,0,Miss,False,RegularPlay,RightFoot,True,False,Bryan Mbeumo,33.77,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_3mBBvZ,SecondHalf,67,,94.19,23.16,0.1,0.14,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Amad Diallo,34.23,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_193BAX,SecondHalf,68,,93,43.65,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Matheus Cunha,33.01,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_2UfGvV,SecondHalf,73,,95.93,29.3,0.05,0,AttemptSaved,False,RegularPlay,Header,True,False,Bryan Mbeumo,34.38,False
+m_0Dtls8,2026-05-17,Manchester United,away,for,t_0msSwp,s_2ALRWE,SecondHalf,74,,91.2,19.87,0.02,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Igor Jesus,36.36,False
+m_0Dtls8,2026-05-17,Manchester United,away,for,t_0msSwp,s_1XYBGr,SecondHalf,75,,101.68,42.06,0.12,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Morgan Gibbs-White,34.69,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_2pGMpb,SecondHalf,76,,97.76,34.92,0.56,0.99,Goal,True,RegularPlay,LeftFoot,True,True,Bryan Mbeumo,37.2,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_3Ym7LR,SecondHalf,78,,94.58,37.76,0.1,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Matheus Cunha,34.23,False
+m_0Dtls8,2026-05-17,Manchester United,away,for,t_0msSwp,s_4YG7FL,SecondHalf,78,,91.2,32.55,0.16,0.59,Goal,True,RegularPlay,LeftFoot,True,True,Morgan Gibbs-White,36.29,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_126x7y,SecondHalf,82,,86.78,23.65,0.08,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Bruno Fernandes,33.54,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_3kcDeh,SecondHalf,83,,93.8,43.16,0.15,0.1,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Patrick Dorgu,34.46,False
+m_0Dtls8,2026-05-17,Manchester United,away,for,t_0msSwp,s_4NQy4m,SecondHalf,88,,91.9,29.21,0.08,0,AttemptSaved,False,RegularPlay,LeftFoot,True,False,Morgan Gibbs-White,36.59,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_3tid8g,SecondHalf,89,,88.5,44.63,0.03,0,Miss,False,RegularPlay,RightFoot,False,False,Bruno Fernandes,23.44,False
+m_0Dtls8,2026-05-17,Manchester United,away,for,t_0msSwp,s_3uKiaB,SecondHalf,90,1,92.6,35.68,0.18,0,Miss,False,RegularPlay,RightFoot,True,False,Taiwo Awoniyi,40.22,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_3LjquE,SecondHalf,90,4,81.02,36.52,0.02,0,Miss,False,SetPiece,RightFoot,False,False,Mason Mount,40.05,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_0TdFSs,SecondHalf,90,5,93.9,33.47,0.1,0.24,AttemptSaved,False,RegularPlay,LeftFoot,True,True,Joshua Zirkzee,35.75,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_3TNIHU,SecondHalf,90,6,96.22,43.16,0.3,0,Post,False,RegularPlay,LeftFoot,True,False,Diogo Dalot,30.26,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_0Y0zKV,SecondHalf,90,8,87.64,36.52,0.14,0,AttemptSaved,False,FastBreak,RightFoot,False,False,Joshua Zirkzee,31.64,False
+m_0Dtls8,2026-05-17,Manchester United,away,against,t_2I313i,s_2KEImf,SecondHalf,90,8,92.7,37.95,0.25,0.24,AttemptSaved,False,FastBreak,RightFoot,True,True,Joshua Zirkzee,35.07,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_2BC9Pe,FirstHalf,4,,86.57,26.52,0.05,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Igor Jesus,33.16,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_2sJLpB,FirstHalf,6,,90.2,27.95,0.05,0,Miss,False,RegularPlay,LeftFoot,True,False,Alex Tóth,34.69,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_0q4ZZT,FirstHalf,10,,79.89,43.79,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Tyler Adams,39.21,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_0S7Of0,FirstHalf,12,,81.7,27.7,0.07,0,AttemptSaved,False,FreeKick,LeftFoot,False,False,Marcus Tavernier,33.77,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_4f5lpO,FirstHalf,16,,91.3,33.16,0.14,0,Miss,False,RegularPlay,LeftFoot,True,False,Morgan Gibbs-White,38.62,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_1cVbFk,FirstHalf,18,,85.6,35.14,0.06,0,Miss,False,RegularPlay,RightFoot,False,False,Evanilson,34.31,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_0CP29v,FirstHalf,20,,81.13,43.3,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Junior Kroupi,35.91,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_4cRvfA,FirstHalf,21,,81.81,37.77,0.04,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Junior Kroupi,34.23,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_3DNbN3,FirstHalf,22,,84.17,41.71,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Junior Kroupi,33.92,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_3uN3J6,FirstHalf,23,,92.3,26.05,0.06,0,Miss,False,FromCorner,RightFoot,True,False,Junior Kroupi,32.55,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_0g8NW0,FirstHalf,28,,86.14,36.14,0.03,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Junior Kroupi,33.92,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_20JN7A,FirstHalf,29,,91.6,25.71,0.08,0.16,AttemptSaved,False,FastBreak,LeftFoot,True,True,Igor Jesus,32.47,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_46qaXK,FirstHalf,32,,101.02,35.3,0.54,0,Post,False,FromCorner,Header,True,False,Chris Wood,37.73,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_3eI196,FirstHalf,32,,78.32,39.88,0.02,0,Miss,False,FromCorner,RightFoot,False,False,Neco Williams,30.24,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_3kXYYk,FirstHalf,34,,82.15,37.7,0.08,0.22,Goal,True,FreeKick,RightFoot,False,True,Morgan Gibbs-White,36.52,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_1f1LB7,FirstHalf,44,,85.49,30.34,0.06,0,AttemptSaved,False,RegularPlay,RightFoot,False,False,Igor Jesus,34.08,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_0NvpXp,FirstHalf,45,0,98.63,48.55,0.03,0.04,AttemptSaved,False,FromCorner,RightFoot,True,True,Neco Williams,35.45,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_2Yiz6X,FirstHalf,45,0,97.47,45.89,0.02,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Neco Williams,34.23,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_1VA422,FirstHalf,45,0,93.8,32.55,0.04,0.1,AttemptSaved,False,RegularPlay,Header,True,True,Chris Wood,35.22,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_4G039o,SecondHalf,54,,92.7,42.18,0.15,0.2,Goal,True,RegularPlay,LeftFoot,True,True,Marcus Tavernier,34.76,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_2Ur7ck,SecondHalf,58,,83.84,30.65,0.06,0,AttemptSaved,False,RegularPlay,LeftFoot,False,False,Rayan,33.31,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_24nbo9,SecondHalf,58,,79.33,36.97,0.03,0,Miss,False,RegularPlay,LeftFoot,False,False,Marcus Tavernier,34.23,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_1qFmuW,SecondHalf,60,,93.2,39.88,0.15,0.11,AttemptSaved,False,RegularPlay,RightFoot,True,True,Ben Gannon-Doak,34.92,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_0HBPvo,SecondHalf,60,,76.97,33.7,0.01,0,Miss,False,RegularPlay,RightFoot,False,False,Elliot Anderson,52.34,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_1GXI9U,SecondHalf,62,,93.9,48.55,0.02,0.05,AttemptSaved,False,RegularPlay,RightFoot,True,True,Junior Kroupi,33.24,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_3OL6Hx,SecondHalf,64,,85.17,49.33,0.02,0,Miss,False,RegularPlay,RightFoot,False,False,Ben Gannon-Doak,23.79,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_3uKiGw,SecondHalf,70,,103.01,39.55,0.17,0,Miss,False,FromCorner,Header,True,False,Taiwo Awoniyi,39.88,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_01czA7,SecondHalf,76,,99.59,37.95,0.25,0,AttemptSaved,False,FastBreak,RightFoot,True,False,Morgan Gibbs-White,34,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_0gaett,SecondHalf,79,,97.47,30.8,0.11,0,AttemptSaved,False,FromCorner,RightFoot,True,False,Nicolás Dominguez,32.93,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,for,t_0msSwp,s_4WsYPb,SecondHalf,79,,100.73,30.29,0.15,0,AttemptSaved,False,FromCorner,LeftFoot,True,True,Ryan Yates,32.02,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_0ABn4l,SecondHalf,86,,95.64,43.72,0.07,0,AttemptSaved,False,RegularPlay,RightFoot,True,False,Justin Kluivert,35.07,False
+m_3OoMXE,2026-05-24,AFC Bournemouth,home,against,t_1iaglr,s_3s6yqw,SecondHalf,90,1,79.89,28.12,0.07,0.11,AttemptSaved,False,FreeKick,RightFoot,False,True,Enes Ünal,33.39,False
